@@ -1,0 +1,4 @@
+version	2							
+fnd_small_turret_grenade_launcher.mg_turret01.spMG	sight	pyramid	0.681369 -0.0581841 0.093066	8.8818e-16 0 0 1	0.352203 0.0781008 0.0710057			
+fnd_small_turret_grenade_launcher.man01	man	man	-0.0627467 0.0358196 -0.717521	6.66135e-16 0 0 1	1 1 1			
+fnd_small_turret_grenade_launcher.mg_turret01.spMG02	sight	pyramid	0.681369 0.0618158 0.093066	8.8818e-16 0 0 1	0.352203 0.0781008 0.0710057			

@@ -1,0 +1,2176 @@
+﻿<?xml version="1.0"?>
+<?mso-application progid="Excel.Sheet"?>
+<Workbook xmlns="urn:schemas-microsoft-com:office:spreadsheet"
+ xmlns:o="urn:schemas-microsoft-com:office:office"
+ xmlns:x="urn:schemas-microsoft-com:office:excel"
+ xmlns:ss="urn:schemas-microsoft-com:office:spreadsheet"
+ xmlns:html="http://www.w3.org/TR/REC-html40">
+ <DocumentProperties xmlns="urn:schemas-microsoft-com:office:office">
+  <Author>Павел Гайдуков</Author>
+  <LastAuthor>Артем</LastAuthor>
+  <LastPrinted>2020-05-26T12:45:08Z</LastPrinted>
+  <Created>2005-02-26T16:04:39Z</Created>
+  <LastSaved>2026-05-21T09:11:05Z</LastSaved>
+  <Version>16.00</Version>
+ </DocumentProperties>
+ <OfficeDocumentSettings xmlns="urn:schemas-microsoft-com:office:office">
+  <AllowPNG/>
+ </OfficeDocumentSettings>
+ <ExcelWorkbook xmlns="urn:schemas-microsoft-com:office:excel">
+  <WindowHeight>11925</WindowHeight>
+  <WindowWidth>28800</WindowWidth>
+  <WindowTopX>32767</WindowTopX>
+  <WindowTopY>32767</WindowTopY>
+  <RefModeR1C1/>
+  <ProtectStructure>False</ProtectStructure>
+  <ProtectWindows>False</ProtectWindows>
+ </ExcelWorkbook>
+ <Styles>
+  <Style ss:ID="Default" ss:Name="Normal">
+   <Alignment ss:Vertical="Bottom"/>
+   <Borders/>
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss"/>
+   <Interior/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s62">
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss"/>
+  </Style>
+  <Style ss:ID="s63">
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss" ss:Color="#FFFFFF"/>
+   <Interior ss:Color="#3333CC" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s64">
+   <Font ss:FontName="Arial Unicode MS" x:CharSet="204" x:Family="Swiss"
+    ss:Color="#00FFFF"/>
+   <Interior ss:Color="#3333CC" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s65">
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss" ss:Color="#C0C0C0"/>
+   <Interior ss:Color="#3333CC" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s66">
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss" ss:Color="#C0C0C0"/>
+  </Style>
+  <Style ss:ID="s67">
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss"/>
+   <Interior ss:Color="#FFFF00" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s68">
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss" ss:Color="#FFFFFF"/>
+   <Interior ss:Color="#FF0000" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s69">
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss"/>
+   <Interior ss:Color="#FF0000" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s70">
+   <Alignment ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss"/>
+  </Style>
+  <Style ss:ID="s71">
+   <Alignment ss:Horizontal="Right" ss:Vertical="Bottom"/>
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss"/>
+   <NumberFormat ss:Format="@"/>
+  </Style>
+  <Style ss:ID="s72">
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss"/>
+   <NumberFormat ss:Format="@"/>
+  </Style>
+  <Style ss:ID="s73">
+   <Font ss:FontName="Arial Unicode MS" x:CharSet="204" x:Family="Swiss"/>
+  </Style>
+  <Style ss:ID="s74">
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss" ss:Color="#000000"/>
+   <Interior ss:Color="#FFFF00" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s76">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Top"/>
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss"/>
+  </Style>
+  <Style ss:ID="s77">
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss"/>
+   <NumberFormat ss:Format="Scientific"/>
+  </Style>
+  <Style ss:ID="s78">
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss"/>
+   <NumberFormat/>
+  </Style>
+  <Style ss:ID="s79">
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss"/>
+   <NumberFormat ss:Format="Fixed"/>
+  </Style>
+ </Styles>
+ <Worksheet ss:Name="airplanes">
+  <Table ss:ExpandedColumnCount="13" ss:ExpandedRowCount="401" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s62" ss:DefaultColumnWidth="51"
+   ss:DefaultRowHeight="12.46875">
+   <Column ss:StyleID="s63" ss:AutoFitWidth="0" ss:Width="189"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="365.25"/>
+   <Column ss:StyleID="s62" ss:Width="731.25"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="108"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="101.25"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="311.25"/>
+   <Column ss:StyleID="s62" ss:Width="32.25"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="249"/>
+   <Column ss:StyleID="s62" ss:Width="57"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="102"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="87"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="81"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="140.25"/>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">sysname</Data></Cell>
+    <Cell><Data ss:Type="String">value</Data></Cell>
+    <Cell><Data ss:Type="String">description</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">gravity</Data></Cell>
+    <Cell><Data ss:Type="Number">-10</Data></Cell>
+    <Cell><Data ss:Type="String">Гравитация для снарядов</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">grenadeGravity</Data></Cell>
+    <Cell><Data ss:Type="Number">-25</Data></Cell>
+    <Cell><Data ss:Type="String">Гравитация для гранат</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">roadWidthFactor</Data></Cell>
+    <Cell ss:Formula="=9/512"><Data ss:Type="Number">1.7578125E-2</Data></Cell>
+    <Cell><Data ss:Type="String">Метров на пиксел текстуры дороги</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">treeSwingingAmplitude</Data></Cell>
+    <Cell><Data ss:Type="Number">2</Data></Cell>
+    <Cell><Data ss:Type="String">Амплитуда покачивания деревьев</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">brokenUnitLieTime</Data></Cell>
+    <Cell><Data ss:Type="Number">30</Data><Comment ss:Author="Dmitriy Babkin"><ss:Data
+       xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Face="Tahoma"
+         x:CharSet="204" x:Family="Swiss" html:Size="9" html:Color="#000000">Dmitriy Babkin:</Font></B><Font
+        html:Face="Tahoma" x:CharSet="204" x:Family="Swiss" html:Size="9"
+        html:Color="#000000">&#10;было 300</Font></ss:Data></Comment></Cell>
+    <Cell><Data ss:Type="String">Время в течение которого юнит после смерти лежит на ландшафте</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">brokenUnitFallVelocity</Data></Cell>
+    <Cell><Data ss:Type="Number">0.09</Data><Comment ss:Author="Dmitriy Babkin"><ss:Data
+       xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Face="Tahoma"
+         x:CharSet="204" x:Family="Swiss" html:Size="9" html:Color="#000000">Dmitriy Babkin:</Font></B><Font
+        html:Face="Tahoma" x:CharSet="204" x:Family="Swiss" html:Size="9"
+        html:Color="#000000">&#10;было 0,03</Font></ss:Data></Comment></Cell>
+    <Cell><Data ss:Type="String">Скорость уползания убитых юнитов под землю</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">brokenUnitFallTime</Data></Cell>
+    <Cell><Data ss:Type="Number">10</Data><Comment ss:Author="Dmitriy Babkin"><ss:Data
+       xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Face="Tahoma"
+         x:CharSet="204" x:Family="Swiss" html:Size="9" html:Color="#000000">Dmitriy Babkin:</Font></B><Font
+        html:Face="Tahoma" x:CharSet="204" x:Family="Swiss" html:Size="9"
+        html:Color="#000000">&#10;Было 180</Font></ss:Data></Comment></Cell>
+    <Cell><Data ss:Type="String">Время уползания убитого юнита под землю</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">brokenUnitFlyTime</Data></Cell>
+    <Cell><Data ss:Type="Number">10</Data></Cell>
+    <Cell><Data ss:Type="String">Максимальное время полета убитого летающего юнита</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">roadOscillationFactor</Data></Cell>
+    <Cell><Data ss:Type="Number">0.2</Data></Cell>
+    <Cell><Data ss:Type="String">задает множитель к амплитуде покачивания для юнита. 0.2 будет означать что на дороге юнит покачиваеться на 20% от своего покачивания вне дороге.</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="15">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">piecesLifetime</Data></Cell>
+    <Cell><Data ss:Type="Number">20</Data></Cell>
+    <Cell><Data ss:Type="String">время жизни кусочков разрушенных зданий в секундах</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">debrisFallProbability</Data></Cell>
+    <Cell><Data ss:Type="Number">0.5</Data></Cell>
+    <Cell><Data ss:Type="String">Вероятность проваливания обломков здания. От 0 до 1.</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">debrisFalloffRange</Data></Cell>
+    <Cell><Data ss:Type="Number">100</Data></Cell>
+    <Cell><Data ss:Type="String">Максимальное расстояние на которое отлетают обломки от здания</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">humanFlyGravity</Data></Cell>
+    <Cell><Data ss:Type="Number">-9.8000000000000007</Data></Cell>
+    <Cell><Data ss:Type="String">Гравитация для полета человечков</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">humanFlyVelocityFactor</Data></Cell>
+    <Cell><Data ss:Type="Number">0.1</Data></Cell>
+    <Cell><Data ss:Type="String">Множитель начальной скорости для полета человечков</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">humanFlyMaxDamage</Data></Cell>
+    <Cell><Data ss:Type="Number">100</Data></Cell>
+    <Cell><Data ss:Type="String">Максимальный дамаж для расчета скорости полета человечков по формуле снизу</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">humanFlyVelocitySpread</Data></Cell>
+    <Cell><Data ss:Type="Number">0.3</Data></Cell>
+    <Cell><Data ss:Type="String">Разброс скорости полета человечков</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s65"><Data ss:Type="String">coverSearchDistance</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="Number">20</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">Радиус поиска укрытий</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">pathHackDistance</Data></Cell>
+    <Cell><Data ss:Type="Number">5.5</Data></Cell>
+    <Cell><Data ss:Type="String">Максимальный путь по непроходимости</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">debrisNormalVelocityFactor</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="Number">6</Data></Cell>
+    <Cell><Data ss:Type="String">Коэффициент к начальной скорости обломков в normal-режиме взрыва здания.</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">debrisExplodeVelocityFactor</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="Number">15</Data></Cell>
+    <Cell><Data ss:Type="String">Коэффициент к начальной скорости обломков в explode-режиме взрыва здания.</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">flareReactionRange</Data></Cell>
+    <Cell><Data ss:Type="Number">60</Data></Cell>
+    <Cell><Data ss:Type="String">Расстояние от ракеты до цели при достижении которого цель выпускает ловушки</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">effectiveFlaresRadius</Data></Cell>
+    <Cell><Data ss:Type="Number">100</Data></Cell>
+    <Cell><Data ss:Type="String">В этом радиусе вокруг цели находятся ловушки, на которые могут отвлечься ракеты, метров</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">lastChanceDistance</Data></Cell>
+    <Cell><Data ss:Type="Number">50</Data></Cell>
+    <Cell><Data ss:Type="String">Расстояние до цели, на котором ракета окончательно выбирает куда полетит. Должно быть меньше расстояния, на котором цель предупреждается о ракете.</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">sitDefenceBonus</Data></Cell>
+    <Cell><Data ss:Type="Number">30</Data></Cell>
+    <Cell><Data ss:Type="String">Бонус к защите сидящего юнита от сплэш дамажа %</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">lieDefenceBonus</Data></Cell>
+    <Cell><Data ss:Type="Number">80</Data></Cell>
+    <Cell><Data ss:Type="String">Бонус к защите лежачего юнита от сплэш дамажа %</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">selectionFactorTank</Data></Cell>
+    <Cell><Data ss:Type="Number">1</Data></Cell>
+    <Cell><Data ss:Type="String">Коэфициент увеличения селекшина для танков</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">selectionRadiusUnit</Data></Cell>
+    <Cell><Data ss:Type="Number">1.5</Data></Cell>
+    <Cell><Data ss:Type="String">Радиус селекшина для юнитов</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">selectionZOffsetUnit</Data></Cell>
+    <Cell><Data ss:Type="Number">-0.3</Data></Cell>
+    <Cell><Data ss:Type="String">Смещение по Z для селекшина юнитов</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">selectionHelicopFactor</Data></Cell>
+    <Cell><Data ss:Type="Number">1.2</Data></Cell>
+    <Cell><Data ss:Type="String">Коэфициент увеличения селекшина для вертолетов</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">selectionHelicopZOffset</Data></Cell>
+    <Cell><Data ss:Type="Number">0.5</Data></Cell>
+    <Cell><Data ss:Type="String">Смещение по Z для селекшина вертолетов</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">adjustSpeedFactor</Data></Cell>
+    <Cell><Data ss:Type="Number">5</Data></Cell>
+    <Cell><Data ss:Type="String">Коэффициент на который умножается скорость юнита для отображения её в интерфейсе</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">fragmentFallEffect</Data></Cell>
+    <Cell><Data ss:Type="String">_falling_fragment_2</Data></Cell>
+    <Cell><Data ss:Type="String">Название эффекта, который проигрывается при падении куска здания на землю</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">throwGrenadeDelay</Data></Cell>
+    <Cell><Data ss:Type="Number">3</Data></Cell>
+    <Cell><Data ss:Type="String">Задержка между бросками гранаты, в секундах</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">throwGrenadeDelaySpread</Data></Cell>
+    <Cell><Data ss:Type="Number">2</Data></Cell>
+    <Cell><Data ss:Type="String">Разброс задержки между вероятными бросками гранаты, задержка +/- разброс</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">throwGrenadeProbability</Data></Cell>
+    <Cell><Data ss:Type="Number">0.6</Data></Cell>
+    <Cell><Data ss:Type="String">Вероятность бросить гранату</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s65"><Data ss:Type="String">layerSplitHeight</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="Number">50</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">Значение высоты по которому производится разделение слоев проходимости</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">heliHeight</Data></Cell>
+    <Cell><Data ss:Type="Number">36</Data></Cell>
+    <Cell><Data ss:Type="String">Высота на которой летают вертолеты</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s65"><Data ss:Type="String">couplingLength</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="Number">3.5</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">Длина сцепки для перетаскивания техники на буксире</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">infantryMineRadius</Data></Cell>
+    <Cell><Data ss:Type="Number">2</Data></Cell>
+    <Cell><Data ss:Type="String">Радиус расстановки противопехотных мин на минном поле, метры.</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">vehicleMineRadius</Data></Cell>
+    <Cell><Data ss:Type="Number">3</Data></Cell>
+    <Cell><Data ss:Type="String">Радиус расстановки противотанковых мин на минном поле, метры.</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">selectionBuildingFactor</Data></Cell>
+    <Cell><Data ss:Type="Number">1</Data></Cell>
+    <Cell><Data ss:Type="String">Коэффициент расширения размеров селекшна зданий</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">ropeLength</Data></Cell>
+    <Cell><Data ss:Type="Number">12</Data></Cell>
+    <Cell><Data ss:Type="String">Длина веревки для высадки из вертолета</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">ropeLiftDownTime</Data></Cell>
+    <Cell><Data ss:Type="Number">2</Data></Cell>
+    <Cell><Data ss:Type="String">Время спуска по веревке с вертолета</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">lastSoldierDropTime</Data></Cell>
+    <Cell><Data ss:Type="Number">4</Data></Cell>
+    <Cell><Data ss:Type="String">Задержка на улет вертолета при высадке последнего солдата</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">minFireLineDistance</Data></Cell>
+    <Cell><Data ss:Type="Number">10</Data></Cell>
+    <Cell><Data ss:Type="String">Минимальная дистанция, на которой ищется линия огня</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">unitRadiusFadeTime</Data></Cell>
+    <Cell><Data ss:Type="Number">10</Data></Cell>
+    <Cell><Data ss:Type="String">Задержка, в течение которой радиус обнаружаемости не будет меняться, если изменение идет от большего к меньшему значению. </Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">safeHeliLandingTime</Data></Cell>
+    <Cell><Data ss:Type="Number">30</Data></Cell>
+    <Cell><Data ss:Type="String">Время на посадку вертолета с заканчивающимся топливом, секунд</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">helipadRadius</Data></Cell>
+    <Cell><Data ss:Type="Number">5</Data></Cell>
+    <Cell><Data ss:Type="String">Радиус посадочной площадки вертолета, необходимый для приземления</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">maxHeliObstaclesHeight</Data></Cell>
+    <Cell><Data ss:Type="Number">1</Data></Cell>
+    <Cell><Data ss:Type="String">Максимальная высота препятствий, которые не мешают крутиться винтам сидячего вертолета</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">maxRocketDustCourseShift</Data></Cell>
+    <Cell><Data ss:Type="Number">1</Data></Cell>
+    <Cell><Data ss:Type="String">Максимальное отклонения ракеты от курса на метр полета после попадания в клуб дыма или пыли, метров</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">dustRadius</Data></Cell>
+    <Cell><Data ss:Type="Number">7</Data></Cell>
+    <Cell><Data ss:Type="String">Радиус клуба дыма для пылевой ловушки, метров</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">dustTimeout</Data></Cell>
+    <Cell><Data ss:Type="Number">5</Data></Cell>
+    <Cell><Data ss:Type="String">Время существования клуба дыма, на протяжении которого он препятствует полету ракет, секунд</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s68"><Data ss:Type="String">minDustAmount</Data></Cell>
+    <Cell ss:StyleID="s69"><Data ss:Type="Number">0.3</Data></Cell>
+    <Cell ss:StyleID="s69"><Data ss:Type="String">Минимальная запыленность которая влияет на полет ракет, от 0 до 1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">noMoveUnloadRadius</Data></Cell>
+    <Cell><Data ss:Type="Number">10</Data></Cell>
+    <Cell><Data ss:Type="String">Радиус, ближе которого техника не поедет чтобы высадить кого-либо</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">selectAlpha</Data></Cell>
+    <Cell><Data ss:Type="Number">0.9</Data></Cell>
+    <Cell><Data ss:Type="String">Альфа для рамки селекшена вокруг юнитов</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">preselectAlpha</Data></Cell>
+    <Cell><Data ss:Type="Number">0.2</Data></Cell>
+    <Cell><Data ss:Type="String">Альфа для рамки селекшена вокруг юнитов при преселекте</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">maxBulletFlightTime</Data></Cell>
+    <Cell><Data ss:Type="Number">2</Data></Cell>
+    <Cell><Data ss:Type="String">Максимальное время полета пули</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">maxHeavyBulletFlightTime</Data></Cell>
+    <Cell><Data ss:Type="Number">15</Data></Cell>
+    <Cell><Data ss:Type="String">Максимальное время полета тяжелого снаряда</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">maxGrenadeFlightTime</Data></Cell>
+    <Cell><Data ss:Type="Number">10</Data></Cell>
+    <Cell><Data ss:Type="String">Максимальное время полета гранаты</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">buildingShootingSector</Data></Cell>
+    <Cell><Data ss:Type="Number">2.8</Data></Cell>
+    <Cell><Data ss:Type="String">Сектор обстрела из здания в котором здание не является препятствием, радианы</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">unloadPause</Data></Cell>
+    <Cell><Data ss:Type="Number">0.6</Data></Cell>
+    <Cell><Data ss:Type="String">Пауза между высадкой людей из транспорта, секунды</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">heliDetectionRadiusStayFactor</Data></Cell>
+    <Cell><Data ss:Type="Number">0.6</Data></Cell>
+    <Cell><Data ss:Type="String">Коэффициент обнаружаемости вертолета на земле</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">maxDetectionRadius</Data></Cell>
+    <Cell><Data ss:Type="Number">205</Data></Cell>
+    <Cell><Data ss:Type="String">Максимальный радиус обнаружаемости среди всех юнитов в игре, от которого вычисляется маскировка</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">unitInBuildingDetectionFactor</Data></Cell>
+    <Cell><Data ss:Type="Number">0.4</Data></Cell>
+    <Cell><Data ss:Type="String">Коэффициент обнаружаемости пехоты в здании</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s65"><Data ss:Type="String">wireSimulationTime</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="Number">5</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">Время симуляции физики оторванного провода, секунд</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s65"><Data ss:Type="String">wireRestTime</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="Number">2</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">Время начального устаканивания проводов, сек</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s65"><Data ss:Type="String">wireSimulationDt</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="Number">0.01</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">Дельта времени симуляции оторванного провода, секунд</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s65"><Data ss:Type="String">wireSegmentLength</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="Number">0.7</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">Длина сегмента провода для симуляции, метров</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">maxDistanceToKeepFormation</Data></Cell>
+    <Cell><Data ss:Type="Number">50</Data></Cell>
+    <Cell><Data ss:Type="String">Максимальное расстояние между юнитами, при котором сохраняется формация, метров</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">runAnimFactor</Data></Cell>
+    <Cell><Data ss:Type="Number">1.3</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Коэффициент скорости проигрывания анимации бега.  1,17</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">walkAnimFactor</Data></Cell>
+    <Cell><Data ss:Type="Number">0.8</Data></Cell>
+    <Cell><Data ss:Type="String">Коэффициент скорости проигрывания анимации ходьбы.</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">crouchAnimFactor</Data></Cell>
+    <Cell><Data ss:Type="Number">1.28</Data></Cell>
+    <Cell><Data ss:Type="String">Коэффициент скорости проигрывания анимации &quot;красться&quot;.</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">crawlAnimFactor</Data></Cell>
+    <Cell><Data ss:Type="Number">3</Data></Cell>
+    <Cell><Data ss:Type="String">Коэффициент скорости проигрывания анимации ползания.</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">minDebrisBoxHeight</Data></Cell>
+    <Cell><Data ss:Type="Number">1</Data></Cell>
+    <Cell><Data ss:Type="String">Минимальная высота бокса обломка (используется для вычисления хелса обломка).</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">impactOriginShiftDistance</Data></Cell>
+    <Cell><Data ss:Type="Number">1</Data></Cell>
+    <Cell><Data ss:Type="String">Расстояние по направлению к стреляющему, на которое смещается точка попадания выстрела, при попадании в здание</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">breakEffortFactor</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="Number">0.02</Data></Cell>
+    <Cell><Data ss:Type="String">Коэффициент использующийся при расчете начальной скорости полета кусков разрушаемого здания</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">infantryMinePrototype</Data></Cell>
+    <Cell><Data ss:Type="String">models/other/mina_pihot_1.mld</Data></Cell>
+    <Cell><Data ss:Type="String">Название модели прототипа противопехотной мины.</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">vehicleMinePrototype</Data></Cell>
+    <Cell><Data ss:Type="String">models/other/mina_tank_1.mld</Data></Cell>
+    <Cell><Data ss:Type="String">Название модели прототипа противотанковой мины.</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">detonateMinePrototype</Data></Cell>
+    <Cell><Data ss:Type="String">models/other/vzrivchatka.mld</Data></Cell>
+    <Cell><Data ss:Type="String">Название модели прототипа детонирующей мины</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">constructInfantryMine</Data></Cell>
+    <Cell><Data ss:Type="Number">2</Data></Cell>
+    <Cell><Data ss:Type="String">Время строительства противопехотной мины, в секундах.</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">constructVehicleMine</Data></Cell>
+    <Cell><Data ss:Type="Number">3</Data></Cell>
+    <Cell><Data ss:Type="String">Время строительства противотанковой мины, в секундах.</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">constructDetonatingMine</Data></Cell>
+    <Cell><Data ss:Type="Number">3</Data></Cell>
+    <Cell><Data ss:Type="String">Время строительства детонирующей мины, в секундах.</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">factorMiningDemining</Data></Cell>
+    <Cell><Data ss:Type="Number">0.7</Data></Cell>
+    <Cell><Data ss:Type="String">Коэффициент времени строительства мин.</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">maxInfantryAimingAngle</Data></Cell>
+    <Cell><Data ss:Type="Number">1.5</Data></Cell>
+    <Cell><Data ss:Type="String">Максимальный угол поворота корпуса для прицеливания пехоты, радианы.</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">armorToughnessFactor</Data></Cell>
+    <Cell><Data ss:Type="Number">0.5</Data></Cell>
+    <Cell><Data ss:Type="String">Коэффициент в формуле расчета пробиваемости брони</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">loadingScreenBackgroundColor</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">FFFFFF</Data></Cell>
+    <Cell><Data ss:Type="String">Цвет фона экрана загрузки</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">captainLookDelay </Data></Cell>
+    <Cell><Data ss:Type="Number">2</Data></Cell>
+    <Cell><Data ss:Type="String">Задержка взгляда командира танка</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">lazyTimeInterval</Data></Cell>
+    <Cell><Data ss:Type="Number">50</Data></Cell>
+    <Cell><Data ss:Type="String">Интервал времени в течении которого один раз проиграется анимация Lazy, секунд.</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">vehicleIdleTimeInterval</Data></Cell>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">60-120</Data></Cell>
+    <Cell><Data ss:Type="String">Интервал времени в диапазоне которого техника игрыает звук idle. (секунд)</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">minTraceTreeNodeSize</Data></Cell>
+    <Cell><Data ss:Type="Number">16</Data></Cell>
+    <Cell><Data ss:Type="String">Минимальный размер узла в дереве трассировки. Можно указывать только числа, являющимися степенями 2.</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s65"><Data ss:Type="String">shotLightFlashIntensity</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="Number">0.4</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">Интенсивность вспышки при выстреле</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s65"><Data ss:Type="String">hitLightFlashIntensity</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">Интенсивность вспышки при попадании</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s65"><Data ss:Type="String">flyLightFlashIntensity</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="Number">0.3</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">Интенсивность вспышки при полете</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s68"><Data ss:Type="String">accelerationRoadFactor</Data></Cell>
+    <Cell ss:StyleID="s69"><Data ss:Type="Number">1.21</Data></Cell>
+    <Cell ss:StyleID="s69"><Data ss:Type="String">Коэффициент ускорения юнитов на дорогах.</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">heliVisionRadiusStayFactor</Data></Cell>
+    <Cell><Data ss:Type="Number">0.4</Data></Cell>
+    <Cell><Data ss:Type="String">Коэффициент к радиусу видимости вертолета на земле</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">deadSilhouetteLifeTime</Data></Cell>
+    <Cell><Data ss:Type="Number">1.5</Data></Cell>
+    <Cell><Data ss:Type="String">Время жизни силуета мертвого юнита, секунд</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">humanSitDetectionFactor</Data></Cell>
+    <Cell><Data ss:Type="Number">0.7</Data></Cell>
+    <Cell><Data ss:Type="String">Коэффициент обнаружаемости сидящего солдата</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">humanLieDetectionFactor</Data></Cell>
+    <Cell><Data ss:Type="Number">0.5</Data></Cell>
+    <Cell><Data ss:Type="String">Коэффициент обнаружаемости лежащего солдата</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s65"><Data ss:Type="String">grassHidePercent</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="Number">0.1</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">Процент травяного покрытия, необходимый для того чтобы в нем могла спрятаться пехота</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s65"><Data ss:Type="String">grassDetectionRadiusFactor</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="Number">0.2</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">Коэффициент обнаружаемости пехоты в траве</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">absorptionFactor</Data></Cell>
+    <Cell><Data ss:Type="Number">0.5</Data></Cell>
+    <Cell><Data ss:Type="String">Коэффициент гашения скорости снаряда при рикошете</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">lieAngleVelocityFactor</Data></Cell>
+    <Cell><Data ss:Type="Number">0.5</Data></Cell>
+    <Cell><Data ss:Type="String">Множитель угловой скорости поворота пехотинца в лежачем положении.</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">passiveRechargeTimeInterval</Data></Cell>
+    <Cell><Data ss:Type="Number">420</Data></Cell>
+    <Cell><Data ss:Type="String">Интервал времени по истечении которого происходит дозарядка пассивно накопленной амуницией(сек) - раньше был 60 </Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">rocketReactRadius</Data></Cell>
+    <Cell><Data ss:Type="Number">10</Data></Cell>
+    <Cell><Data ss:Type="String">Радиус реакции защиты на приближаюуюся ракету, метров.</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">minVehicleVelocity</Data></Cell>
+    <Cell><Data ss:Type="Number">0.5</Data></Cell>
+    <Cell><Data ss:Type="String">Минимальная скорость транспортного средства, м/с.</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">vehicleVelocityInRotation</Data></Cell>
+    <Cell><Data ss:Type="Number">3</Data></Cell>
+    <Cell><Data ss:Type="String">линейная скорость машинки в повороте</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">stayBeforeHealTime</Data></Cell>
+    <Cell><Data ss:Type="Number">3</Data></Cell>
+    <Cell><Data ss:Type="String">Время, которое солдаты ждут перед тем как начать лечиться после остановки(сек)</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">humanHealSpeed</Data></Cell>
+    <Cell><Data ss:Type="Number">1</Data></Cell>
+    <Cell><Data ss:Type="String">Скорость восстановления здоровья у солдат(хп/сек)</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">alteredHumanHealSpeed</Data></Cell>
+    <Cell><Data ss:Type="Number">8</Data></Cell>
+    <Cell><Data ss:Type="String">Альтернативная скорость восстановления здоровья у солдат(хп/сек)</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">healTimeInterval</Data></Cell>
+    <Cell><Data ss:Type="Number">10</Data></Cell>
+    <Cell><Data ss:Type="String">Интервал времени в течении которого один раз проиграется анимация Heal</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">timeRechargeAmmoCost</Data></Cell>
+    <Cell><Data ss:Type="Number">5.0000000000000001E-3</Data></Cell>
+    <Cell><Data ss:Type="String">Время зарядки одной единицы стоимости патронов транспорта, сек</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">coverMissProbability</Data></Cell>
+    <Cell><Data ss:Type="Number">0.3</Data></Cell>
+    <Cell><Data ss:Type="String">Вероятность промаха по солдату который находится под прикрытием cover'а или лежит</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s68"><Data ss:Type="String">coverDefenceBonus</Data></Cell>
+    <Cell ss:StyleID="s69"><Data ss:Type="Number">30</Data></Cell>
+    <Cell ss:StyleID="s69"><Data ss:Type="String">Бонус к защите юнита находящегося под прикрытием cover'а.</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">zoneMoveTrueTexture</Data></Cell>
+    <Cell><Data ss:Type="String">materials\triggers\escort_move.material</Data></Cell>
+    <Cell><Data ss:Type="String">Название текстуры для зоны через которую может проехать конвой</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">zoneMoveFalseTexture</Data></Cell>
+    <Cell><Data ss:Type="String">materials\triggers\escort_stop.material</Data></Cell>
+    <Cell><Data ss:Type="String">Название текстуры для зоны через которую конвой проехать не может</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s65"><Data ss:Type="String">backgroundOverlapGap</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="Number">6</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">Ширина полос цвета фона по краю карты, в которые переходит туман войны</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s65"><Data ss:Type="String">fogStartDistance</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="Number">10</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">Расстояние начала видимости тумана</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s65"><Data ss:Type="String">fogEndDistance</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="Number">400</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">Расстояние полной затуманенности</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s65"><Data ss:Type="String">accurateRenderDistance</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="Number">100</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">Маскимальное расстояние, на котором используется точный режим отображения</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s65"><Data ss:Type="String">accurateRenderDistanceHuman</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="Number">30</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">Маскимальное расстояние, на котором используется точный режим отображения для людей, в метрах.</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">fadeTextFloatSpeed</Data></Cell>
+    <Cell><Data ss:Type="Number">10</Data></Cell>
+    <Cell><Data ss:Type="String">Скорость движения всплывающих сообщений над юнитами</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">fadeTextBaseOffset</Data></Cell>
+    <Cell><Data ss:Type="Number">15</Data></Cell>
+    <Cell><Data ss:Type="String">Начальное смещение по высоте всплывающих сообщений над юнитами</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s65"><Data ss:Type="String">fowAmbient</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="Number">0.5</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">Амбиент тумана войны</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">damagedUnitBlockTime</Data></Cell>
+    <Cell><Data ss:Type="Number">60</Data></Cell>
+    <Cell><Data ss:Type="String">Время блокировки посадки в поврежденный юнит, также является временем проигрывания эффекта дымления отсека. В секундах.</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">moduleBurnSpeed</Data></Cell>
+    <Cell><Data ss:Type="Number">1</Data></Cell>
+    <Cell><Data ss:Type="String">Скорость сжигания подбитого отсека hit points per second.</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">camouflageAttackDistance</Data></Cell>
+    <Cell><Data ss:Type="Number">10</Data></Cell>
+    <Cell><Data ss:Type="String">Дистанция сверх радиуса обнаружаемости с которой начинается атака в режиме засады.</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">minDispayShootRadius</Data></Cell>
+    <Cell><Data ss:Type="Number">5</Data></Cell>
+    <Cell><Data ss:Type="String">Минимальный радиус стрельбы, который отображается с помощью интерфейса.</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">visibilityEyeVerticalShift</Data></Cell>
+    <Cell><Data ss:Type="Number">1.5</Data></Cell>
+    <Cell><Data ss:Type="String">Высота в метрах, на которую нужно поднимать положение юнита при определении видимости (положение глаз)</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">unitFadeTime</Data></Cell>
+    <Cell><Data ss:Type="Number">10</Data></Cell>
+    <Cell><Data ss:Type="String">Время в течении которого юнит остается видимым после выхода из радиуса обнаружения (сек.)</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s65"><Data ss:Type="String">speedRechargeSpares</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="Number">100</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">Скорость зарядки машин запчастями, например 1.6 запчастей в секунду.</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">artilleryShootTime</Data></Cell>
+    <Cell><Data ss:Type="Number">5</Data></Cell>
+    <Cell><Data ss:Type="String">Время отображения на миникарте вражеского выстрела артилерией, секунд.</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">artilleryShootTexture</Data></Cell>
+    <Cell><Data ss:Type="String">textures/ui/pictures/artillery_shoot.tga</Data></Cell>
+    <Cell><Data ss:Type="String">Название картинки отображающейся на миникарте при вражеском выстреле артилерии.</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">artilleryShootRandPos</Data></Cell>
+    <Cell><Data ss:Type="Number">20</Data></Cell>
+    <Cell><Data ss:Type="String">Случайное смещение позици от выстрела, метров.</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">artilleryShootRadius</Data></Cell>
+    <Cell><Data ss:Type="Number">30</Data></Cell>
+    <Cell><Data ss:Type="String">Радиус картинки отображающейся на миникарте при вражеском выстреле артилерии.</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">attackDistanceTexture</Data></Cell>
+    <Cell><Data ss:Type="String">textures/ui/pictures/field_of_fire.tga</Data></Cell>
+    <Cell><Data ss:Type="String">Имя текступы для отображения на миникарте растояния стрельбы.</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">approachRadius</Data></Cell>
+    <Cell><Data ss:Type="Number">140</Data></Cell>
+    <Cell><Data ss:Type="String">Радиус разворота при заходе.</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">approachDistance</Data></Cell>
+    <Cell><Data ss:Type="Number">320</Data></Cell>
+    <Cell><Data ss:Type="String">Расстояние, с которого делается заход.</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">findPathDelayStep</Data></Cell>
+    <Cell><Data ss:Type="Number">500</Data></Cell>
+    <Cell><Data ss:Type="String">Шаг, с которым растет задержка перед поиском пути [мс].</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">maxFindPathDelay</Data></Cell>
+    <Cell><Data ss:Type="Number">5000</Data></Cell>
+    <Cell><Data ss:Type="String">Максимальная задержка перед поиском пути [мс].</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">maxFindPathTries</Data></Cell>
+    <Cell><Data ss:Type="Number">10</Data></Cell>
+    <Cell><Data ss:Type="String">Максимальное количество попыток поиска пути.</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">invalidatePathDelay</Data></Cell>
+    <Cell><Data ss:Type="Number">1000</Data></Cell>
+    <Cell><Data ss:Type="String">Начальная задержка перед поиском пути, когда юнит наткнулся на препятствие [мс].</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">minimapTriggerIconSize</Data></Cell>
+    <Cell><Data ss:Type="Number">30</Data></Cell>
+    <Cell><Data ss:Type="String">Размер триггерной иконки на миникарте</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="15">
+    <Cell><Data ss:Type="String">weaponInheritDelay</Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="Number">10</Data></Cell>
+    <Cell><Data ss:Type="String">Задержка перехода пушки внутри здания, секунд.</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">tooltipAppearTime</Data></Cell>
+    <Cell><Data ss:Type="Number">0.3</Data></Cell>
+    <Cell><Data ss:Type="String">Задержка перед появлением тултипа при наведении курсора на виджет, сек</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">boundRadiusColorMinShoot</Data></Cell>
+    <Cell><Data ss:Type="String">0xFFBB0000</Data></Cell>
+    <Cell><Data ss:Type="String">Цвет минимального радиуса стрельбы</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">boundRadiusColorMaxShoot</Data></Cell>
+    <Cell><Data ss:Type="String">0xFF00FF00</Data></Cell>
+    <Cell><Data ss:Type="String">Цвет максимального радиуса стрельбы</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">boundRadiusColorUnload</Data></Cell>
+    <Cell><Data ss:Type="String">0xFF0000BB</Data></Cell>
+    <Cell><Data ss:Type="String">Цвет радиуса высадки</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">boundRadiusColorFlare</Data></Cell>
+    <Cell><Data ss:Type="String">0xFF0000BB</Data></Cell>
+    <Cell><Data ss:Type="String">Цвет радиуса бросания дымовой завесы</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">boundRadiusColorSupply</Data></Cell>
+    <Cell><Data ss:Type="String">0xFFFF5500</Data></Cell>
+    <Cell><Data ss:Type="String">Цвет радиуса заправки/пополнения амуниции</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">boundRadiusColorAirstrike</Data></Cell>
+    <Cell><Data ss:Type="String">0xFF006600</Data></Cell>
+    <Cell><Data ss:Type="String">Цвет радиуса вызова самолета</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">reinforcementZoneTexture</Data></Cell>
+    <Cell><Data ss:Type="String">ui/pictures/field_of_fire</Data></Cell>
+    <Cell><Data ss:Type="String">Текстура для отображения зоны появления подкрепления на миникарте</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">attackUnitBlinkColor</Data></Cell>
+    <Cell><Data ss:Type="String">0xFFFFCC00</Data></Cell>
+    <Cell><Data ss:Type="String">Цвет мигания атакованного юнита</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">attackUnitBlinkingTime</Data></Cell>
+    <Cell><Data ss:Type="Number">3</Data></Cell>
+    <Cell><Data ss:Type="String">Время мигания на миникарте атакованного юнита, сек.</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">attackUnitBlinkingPeriod</Data></Cell>
+    <Cell><Data ss:Type="String">0.2</Data></Cell>
+    <Cell><Data ss:Type="String">Периодичность мигания на миникарте атакованного юнита, сек.</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">fragmentFallSound</Data></Cell>
+    <Cell ss:Index="3"><Data ss:Type="String">Название звука, который проигрывается при падении куска здания на землю</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">fragmentDestructionSound</Data></Cell>
+    <Cell ss:Index="3"><Data ss:Type="String">Название звука, который проигрывается при выбивании куска здания</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">airstrikeCallRadius</Data></Cell>
+    <Cell><Data ss:Type="Number">120</Data></Cell>
+    <Cell><Data ss:Type="String">Радиус вызова самолетов</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">underAttackStateTimeout</Data></Cell>
+    <Cell><Data ss:Type="Number">8000</Data></Cell>
+    <Cell><Data ss:Type="String">Время таймаута на состояние &quot;Под атакой&quot; в милисекундах</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">visibilityGridStep</Data></Cell>
+    <Cell><Data ss:Type="Number">125</Data></Cell>
+    <Cell><Data ss:Type="String">Шаг сетки менеджера видимости</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">timeRefuel</Data></Cell>
+    <Cell><Data ss:Type="Number">0.05</Data></Cell>
+    <Cell><Data ss:Type="String">Время заправки одной единицы топлива, сек.</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">grassHideDistanceStartHigh</Data></Cell>
+    <Cell><Data ss:Type="Number">220</Data></Cell>
+    <Cell><Data ss:Type="String">Расстояние в метрах начиная с которого прячется трава на высоких настройках графики</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">grassHideDistanceStartLow</Data></Cell>
+    <Cell><Data ss:Type="Number">120</Data></Cell>
+    <Cell><Data ss:Type="String">Расстояние в метрах начиная с которого прячется трава на низких настройках графики</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">consoleMessageLifeTime</Data></Cell>
+    <Cell><Data ss:Type="Number">20000</Data></Cell>
+    <Cell><Data ss:Type="String">Время жизни консольного сообщения [мс]</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">maxConsoleMessages</Data></Cell>
+    <Cell><Data ss:Type="Number">6</Data></Cell>
+    <Cell><Data ss:Type="String">Максимальное кол-во консольных сообщений</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">fastStartAccelerationFactor</Data></Cell>
+    <Cell><Data ss:Type="Number">6</Data></Cell>
+    <Cell><Data ss:Type="String">Коэффициент к ускорению, применяемый в зависимости от скорости.</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">closeHatchesDelay</Data></Cell>
+    <Cell><Data ss:Type="Number">1</Data></Cell>
+    <Cell><Data ss:Type="String">Задержка закрытия люков, чтобы не придавливало пулеметчиков</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">deadMachineGunnerLifeTime</Data></Cell>
+    <Cell><Data ss:Type="Number">3</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Время которое существует труп пулеметчика</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">buyUnitPriceColor</Data></Cell>
+    <Cell><Data ss:Type="String">0xFDFA06</Data></Cell>
+    <Cell><Data ss:Type="String">Цвет стоимости юнита при покупке</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">triggerIconBuildingZShift</Data></Cell>
+    <Cell><Data ss:Type="Number">0</Data></Cell>
+    <Cell><Data ss:Type="String">Сдвиг вверх тригерной иконки над зданиями (метры)</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">triggerIconUnitZShift</Data></Cell>
+    <Cell><Data ss:Type="Number">6.5</Data></Cell>
+    <Cell><Data ss:Type="String">Сдвиг вверх тригерной иконки над всеми сущностями не явл. зданиями (метры)</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">triggerIconYOffset</Data></Cell>
+    <Cell><Data ss:Type="Number">50</Data></Cell>
+    <Cell><Data ss:Type="String">Сдвиг вверх тригерной иконки (пиксели)</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">ambushOffset</Data></Cell>
+    <Cell><Data ss:Type="Number">0.5</Data></Cell>
+    <Cell><Data ss:Type="String">Вертикальное смещение прицеливания в танк, который в окопе</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">defaultDifficulty</Data></Cell>
+    <Cell><Data ss:Type="String">easy</Data></Cell>
+    <Cell><Data ss:Type="String">Сложность игры по умолчанию</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">soundListenerOffset</Data></Cell>
+    <Cell><Data ss:Type="Number">0.1</Data></Cell>
+    <Cell><Data ss:Type="String">Коэффициент смещения (0-1) по высоте зависящий от расстояния между зрителем и точкой в которую смотрим (0..1)</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s74"><Data ss:Type="String">maxHumanHealth</Data></Cell>
+    <Cell><Data ss:Type="String">250</Data></Cell>
+    <Cell><Data ss:Type="String">Максимальное здоровье хумана</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s74"><Data ss:Type="String">minHumanHealth</Data></Cell>
+    <Cell><Data ss:Type="Number">14</Data></Cell>
+    <Cell><Data ss:Type="String">Минимальное здоровье хумана</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s74"><Data ss:Type="String">maxFightSkill</Data></Cell>
+    <Cell><Data ss:Type="Number">4</Data></Cell>
+    <Cell><Data ss:Type="String">Максимальное значение рукопашной</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s74"><Data ss:Type="String">maxVisionRadius</Data></Cell>
+    <Cell><Data ss:Type="String">150.0</Data></Cell>
+    <Cell><Data ss:Type="String">Максимальный радиус видимости</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s74"><Data ss:Type="String">minVisionRadius</Data></Cell>
+    <Cell><Data ss:Type="Number">70</Data></Cell>
+    <Cell><Data ss:Type="String">Минимальные радиус видимости</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s74"><Data ss:Type="String">maxCamoRadius</Data></Cell>
+    <Cell><Data ss:Type="String">180.0</Data></Cell>
+    <Cell><Data ss:Type="String">Maксимальное значение среднего detection_radius_move и detection_radius_stay</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s74"><Data ss:Type="String">minCamoRadius</Data></Cell>
+    <Cell><Data ss:Type="Number">30</Data></Cell>
+    <Cell><Data ss:Type="String">Минимальное значение среднего detection_radius_move и detection_radius_stay</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s74"><Data ss:Type="String">maxVelocity</Data></Cell>
+    <Cell><Data ss:Type="String">17</Data></Cell>
+    <Cell><Data ss:Type="String">Максимальное значение max_velocity</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s74"><Data ss:Type="String">minVelocity</Data></Cell>
+    <Cell><Data ss:Type="Number">2</Data></Cell>
+    <Cell><Data ss:Type="String">Минимальное значение max_velocity</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s74"><Data ss:Type="String">maxDecelerationFactor</Data></Cell>
+    <Cell><Data ss:Type="Number">1.4</Data></Cell>
+    <Cell><Data ss:Type="String">Максимальное значение deceleration_factor</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s74"><Data ss:Type="String">minDecelerationFactor</Data></Cell>
+    <Cell><Data ss:Type="String">0.38</Data></Cell>
+    <Cell><Data ss:Type="String">Минимальное значение deceleration_factor</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s74"><Data ss:Type="String">maxSupply</Data></Cell>
+    <Cell><Data ss:Type="Number">9600</Data></Cell>
+    <Cell><Data ss:Type="String">Максимальное значение capacity_ammo_recharger</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s74"><Data ss:Type="String">minSupply</Data></Cell>
+    <Cell><Data ss:Type="Number">499</Data></Cell>
+    <Cell><Data ss:Type="String">Минимальное значение capacity_ammo_recharger</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">statsSteps</Data></Cell>
+    <Cell><Data ss:Type="Number">10</Data></Cell>
+    <Cell><Data ss:Type="String">количество делений шкал характеристик</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">baseUnitInfoTooltipIndent</Data></Cell>
+    <Cell><Data ss:Type="Number">5</Data></Cell>
+    <Cell><Data ss:Type="String">Отступ по вертикали для виджетов базовых характеристик в тултипе</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">trackLifeTime</Data></Cell>
+    <Cell><Data ss:Type="Number">30</Data></Cell>
+    <Cell><Data ss:Type="String">Время жизни следа от техники в сек</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">terrainSpotLifetime</Data></Cell>
+    <Cell><Data ss:Type="Number">30</Data></Cell>
+    <Cell><Data ss:Type="String">Время жизни следа от взрыва на земле/камнях/воде</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">taskIconPriority</Data></Cell>
+    <Cell><Data ss:Type="String">task-red</Data></Cell>
+    <Cell><Data ss:Type="String">Имя иконки для отображения приоритетной задачи</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">taskIconAdditional</Data></Cell>
+    <Cell><Data ss:Type="String">task-yellow</Data></Cell>
+    <Cell><Data ss:Type="String">Имя иконки для отображения дополнительной задачи</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">fragmentFallMinSize</Data></Cell>
+    <Cell><Data ss:Type="Number">0.5</Data></Cell>
+    <Cell><Data ss:Type="String">Минимальный размер осколка, падение которого приведет к спавну эффекта (в метрах?)</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">fragmentFallSkips</Data></Cell>
+    <Cell><Data ss:Type="Number">2</Data></Cell>
+    <Cell><Data ss:Type="String">Количество пропускаемых осколков для спавна эффекта (0 - спавнят все, 1 - спавнит через один и т.д.)</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">messagesXOffset</Data></Cell>
+    <Cell><Data ss:Type="Number">10</Data></Cell>
+    <Cell><Data ss:Type="String">Смещение относительно левого верхнего угла по Х для всплывающих сообщений</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">messagesYOffset</Data></Cell>
+    <Cell><Data ss:Type="Number">260</Data></Cell>
+    <Cell><Data ss:Type="String">Смещение относительно левого верхнего угла по Y для всплывающих сообщений</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">saveMessageColor</Data></Cell>
+    <Cell><Data ss:Type="String">0xFF00FF00</Data></Cell>
+    <Cell><Data ss:Type="String">Цвет всплывающего сообщения о сохранении игры</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">callCrewTimeout</Data></Cell>
+    <Cell><Data ss:Type="Number">30</Data></Cell>
+    <Cell><Data ss:Type="String">Время через которое брошеная техника будет призывать экипаж (сек)</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">callCrewAttempts</Data></Cell>
+    <Cell><Data ss:Type="Number">15</Data></Cell>
+    <Cell><Data ss:Type="String">Количество попыток позвать экипаж в брошеную технику</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">callCrewDelayBetweenAttempts</Data></Cell>
+    <Cell><Data ss:Type="Number">30</Data></Cell>
+    <Cell><Data ss:Type="String">Задержка между попытками позвать экипаж в брошеную технику</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">callCrewRadius</Data></Cell>
+    <Cell><Data ss:Type="Number">30</Data></Cell>
+    <Cell><Data ss:Type="String">Радиус в котором будет искаться экипаж для брошенной техники (метры)</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s68"><Data ss:Type="String">callCrewRepairTimeout</Data></Cell>
+    <Cell ss:StyleID="s69"><Data ss:Type="Number">7</Data></Cell>
+    <Cell ss:StyleID="s69"><Data ss:Type="String">Время через которое техника будет ремонтироваться после того как ее займет экипах по призыву (сек)</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s68"><Data ss:Type="String">shootRepairTimeout</Data></Cell>
+    <Cell ss:StyleID="s69"><Data ss:Type="Number">15</Data></Cell>
+    <Cell ss:StyleID="s69"><Data ss:Type="String">Время через которое техника будет ремонтироваться если сломан модуль shoot (сек)</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">moveRepairTimeout</Data></Cell>
+    <Cell><Data ss:Type="Number">60</Data></Cell>
+    <Cell><Data ss:Type="String">Время через которое техника будет ремонтироваться если сломан модуль move (сек)</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">animationPath</Data></Cell>
+    <Cell><Data ss:Type="String">animations/</Data></Cell>
+    <Cell><Data ss:Type="String">Путь до папки с анимациями</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">skeletalAnimationPath</Data></Cell>
+    <Cell><Data ss:Type="String">animations/new/anim/</Data></Cell>
+    <Cell><Data ss:Type="String">Путь где лежат скелетные анимации </Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">vehicleAnimationPath</Data></Cell>
+    <Cell><Data ss:Type="String">animations/vehicles/</Data></Cell>
+    <Cell><Data ss:Type="String">Путь до папки с анимациями для техники</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">defaultDecalZPoint</Data></Cell>
+    <Cell><Data ss:Type="Number">0.03</Data></Cell>
+    <Cell><Data ss:Type="String">Дефолтное значение высоты декали над землей</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">editorCameraInertionSpeed</Data></Cell>
+    <Cell><Data ss:Type="Number">15</Data></Cell>
+    <Cell><Data ss:Type="String">Скорость с которой editor камера будет преодолевать инерцию по горизонтали</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">gameCameraInertionSpeed</Data></Cell>
+    <Cell><Data ss:Type="Number">5</Data></Cell>
+    <Cell><Data ss:Type="String">Скорость с которой game камера будет преодолевать инерцию по горизонтали</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">editorHeightCameraInertionSpeed</Data></Cell>
+    <Cell><Data ss:Type="Number">2</Data></Cell>
+    <Cell><Data ss:Type="String">Скорость с которой editor камера будет преодолевать инерцию по вертикакли</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">gameHeightCameraInertionSpeed</Data></Cell>
+    <Cell><Data ss:Type="Number">2</Data></Cell>
+    <Cell><Data ss:Type="String">Скорость с которой game камера будет преодолевать инерцию по вертикакли</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">gameRotationCameraInertionSpeed</Data></Cell>
+    <Cell><Data ss:Type="Number">8</Data></Cell>
+    <Cell><Data ss:Type="String">Скорость с которой game камера будет преодолевать инерцию поворота</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">cameraMoveSpeed</Data></Cell>
+    <Cell><Data ss:Type="String">0.13</Data></Cell>
+    <Cell><Data ss:Type="String">скорость движения камеры</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">cameraRotateSpeed</Data></Cell>
+    <Cell><Data ss:Type="String">0.005</Data></Cell>
+    <Cell><Data ss:Type="String">скорость поворота камеры</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">minInfantryHorizontalAimingAngleStand</Data></Cell>
+    <Cell><Data ss:Type="Number">-60</Data></Cell>
+    <Cell><Data ss:Type="String">Минимальный горизонтальный угол поворота корпуса для прицеливания пехоты в положении стоя</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">maxInfantryHorizontalAimingAngleStand</Data></Cell>
+    <Cell><Data ss:Type="Number">60</Data></Cell>
+    <Cell><Data ss:Type="String">Максимальный горизонтальный  угол поворота корпуса для прицеливания пехоты в положении стоя.</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">minInfantryVerticalAimingAngleStand</Data></Cell>
+    <Cell><Data ss:Type="Number">-45</Data></Cell>
+    <Cell><Data ss:Type="String">Минимальный вертикальный угол поворота корпуса для прицеливания пехоты в положении стоя (вверх)</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">maxInfantryVerticalAimingAngleStand</Data></Cell>
+    <Cell><Data ss:Type="Number">60</Data></Cell>
+    <Cell><Data ss:Type="String">Максимальный вертикальный угол поворота корпуса для прицеливания пехоты в положении стоя.</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">minInfantryHorizontalAimingAngleSit</Data></Cell>
+    <Cell><Data ss:Type="Number">-60</Data></Cell>
+    <Cell><Data ss:Type="String">Минимальный горизонтальный угол поворота корпуса для прицеливания пехоты в положении сидя</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">maxInfantryHorizontalAimingAngleSit</Data></Cell>
+    <Cell><Data ss:Type="Number">60</Data></Cell>
+    <Cell><Data ss:Type="String">Максимальный горизонтальный  угол поворота корпуса для прицеливания пехоты в положении сидя.</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">minInfantryVerticalAimingAngleSit</Data></Cell>
+    <Cell><Data ss:Type="Number">-35</Data></Cell>
+    <Cell><Data ss:Type="String">Минимальный вертикальный угол поворота корпуса для прицеливания пехоты в положении сидя (вверх)</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">maxInfantryVerticalAimingAngleSit</Data></Cell>
+    <Cell><Data ss:Type="Number">60</Data></Cell>
+    <Cell><Data ss:Type="String">Максимальный вертикальный угол поворота корпуса для прицеливания пехоты в положении сидя.</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">minInfantryHorizontalAimingAngleLie</Data></Cell>
+    <Cell><Data ss:Type="Number">-60</Data></Cell>
+    <Cell><Data ss:Type="String">Минимальный горизонтальный угол поворота корпуса для прицеливания пехоты в положении лежа</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">maxInfantryHorizontalAimingAngleLie</Data></Cell>
+    <Cell><Data ss:Type="Number">60</Data></Cell>
+    <Cell><Data ss:Type="String">Максимальный горизонтальный  угол поворота корпуса для прицеливания пехоты в положении лежа.</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">minInfantryVerticalAimingAngleLie</Data></Cell>
+    <Cell><Data ss:Type="Number">-25</Data></Cell>
+    <Cell><Data ss:Type="String">Минимальный вертикальный угол поворота корпуса для прицеливания пехоты в положении лежа (вверх)</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">maxInfantryVerticalAimingAngleLie</Data></Cell>
+    <Cell><Data ss:Type="Number">50</Data></Cell>
+    <Cell><Data ss:Type="String">Максимальный вертикальный угол поворота корпуса для прицеливания пехоты в положении лежа.</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">flyingUnitsHeight</Data></Cell>
+    <Cell><Data ss:Type="Number">2</Data></Cell>
+    <Cell><Data ss:Type="String">высота над землей для летающих юнитов</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">defaultTransparency</Data></Cell>
+    <Cell><Data ss:Type="Number">1</Data></Cell>
+    <Cell><Data ss:Type="String">Прозрачность</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">checkEscortDistanceTimer</Data></Cell>
+    <Cell><Data ss:Type="Number">0.5</Data></Cell>
+    <Cell><Data ss:Type="String">Таймер проверки расстояния между участниками эскорта (в том числе и позции лидера)</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">animationBlendingTime</Data></Cell>
+    <Cell><Data ss:Type="Number">0.5</Data></Cell>
+    <Cell><Data ss:Type="String">Время блендинга анимаций</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">humanOscillationFactor</Data></Cell>
+    <Cell><Data ss:Type="Number">5.0000000000000001E-3</Data></Cell>
+    <Cell><Data ss:Type="String"> множитель отклонения юнитов при стрельбе</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">humanOscillationRestoreSpeed</Data></Cell>
+    <Cell><Data ss:Type="Number">60</Data></Cell>
+    <Cell><Data ss:Type="String">скорость восстановления отклонения при стрельбе (градусов в секунду)</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">humanMaxOscillationAngle</Data></Cell>
+    <Cell><Data ss:Type="Number">20</Data></Cell>
+    <Cell><Data ss:Type="String">макс. угол отклонения от отдачи при стрельбе</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">soundHearOne</Data></Cell>
+    <Cell><Data ss:Type="Number">120</Data></Cell>
+    <Cell><Data ss:Type="String">дистанция на которой звук сойдет на 50</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">soundHearMax</Data></Cell>
+    <Cell><Data ss:Type="Number">650</Data></Cell>
+    <Cell><Data ss:Type="String">дистанция на которой звук сойдет на 0</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">soundFilterStart</Data></Cell>
+    <Cell><Data ss:Type="Number">50</Data></Cell>
+    <Cell><Data ss:Type="String">дистанция начала применения частотного фильтра</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">soundFilterEnd</Data></Cell>
+    <Cell><Data ss:Type="Number">250</Data></Cell>
+    <Cell><Data ss:Type="String">дистанция на которой частотный фильтр выкручивается на макс</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">jumpStartEffect</Data></Cell>
+    <Cell><Data ss:Type="String">wolfpack_jump_start</Data></Cell>
+    <Cell><Data ss:Type="String">эффект начала прыжка</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">jumpEndEffect</Data></Cell>
+    <Cell><Data ss:Type="String">wolfpack_jump_end</Data></Cell>
+    <Cell><Data ss:Type="String">эффект приземления</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">talkRadius</Data></Cell>
+    <Cell><Data ss:Type="Number">20</Data></Cell>
+    <Cell><Data ss:Type="String">радиус круга для появления иконки разговора</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">dialogIconOffset</Data></Cell>
+    <Cell><Data ss:Type="Number">5</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">globalMapInactiveCityNameTransparency</Data></Cell>
+    <Cell><Data ss:Type="Number">50</Data></Cell>
+    <Cell><Data ss:Type="String">прозрачность плашки названия неактивных городов на глобальной карте (в процентах)</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">supplyForManpower</Data></Cell>
+    <Cell><Data ss:Type="Number">75</Data></Cell>
+    <Cell><Data ss:Type="String">коэфициент потребления supply за единицу manpower у игрока</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">pathMediumRoadCost</Data></Cell>
+    <Cell><Data ss:Type="Number">4</Data></Cell>
+    <Cell><Data ss:Type="String">цена проезда по дороге для средней техники [1..10]</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">pathHeavyRoadCost</Data></Cell>
+    <Cell><Data ss:Type="Number">6</Data></Cell>
+    <Cell><Data ss:Type="String">цена проезда по дороге для тяжелой техники [1..10]</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">goodwillPerManpower</Data></Cell>
+    <Cell><Data ss:Type="Number">10</Data></Cell>
+    <Cell><Data ss:Type="String">количество goodwill за 1 manpower</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">supplyPerGoodwill</Data></Cell>
+    <Cell><Data ss:Type="Number">10</Data></Cell>
+    <Cell><Data ss:Type="String">количество supply за 1 goodwill</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">maxReverseSectorAngle</Data></Cell>
+    <Cell><Data ss:Type="Number">60</Data></Cell>
+    <Cell><Data ss:Type="String">Максимальный угол сектора для приказа движения задом, градусы</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">maxReverseDistance</Data></Cell>
+    <Cell><Data ss:Type="Number">40</Data></Cell>
+    <Cell><Data ss:Type="String">Максимальное расстояние движения задним ходом, метры.</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="Default"><Data ss:Type="String">detonateIconOffset</Data></Cell>
+    <Cell><Data ss:Type="Number">10</Data></Cell>
+    <Cell><Data ss:Type="String">Смещение иконки управляемой мины</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">humanShotOffset</Data></Cell>
+    <Cell><Data ss:Type="Number">1</Data></Cell>
+    <Cell><Data ss:Type="String">Расстояние смещения для проверки наличия линии стрельбы у человека.</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">weaponAutoPickupDistance</Data></Cell>
+    <Cell><Data ss:Type="Number">20</Data></Cell>
+    <Cell><Data ss:Type="String">Радиус автоподбора оружия.</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">unitSetOrder</Data></Cell>
+    <Cell><Data ss:Type="String">helicopter, artillery, tank, combat_vehicle, armored_transport, supply, light_vehicle, infantry</Data></Cell>
+    <Cell><Data ss:Type="String">сортировка на экране менеджмента</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">unitSetOrderReinforcement</Data></Cell>
+    <Cell><Data ss:Type="String">helicopter, artillery, tank, combat_vehicle, armored_transport, supply, light_vehicle, infantry</Data></Cell>
+    <Cell><Data ss:Type="String">сортировка на экране вызова подкреплений</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">randomSlopeImpulseTime</Data></Cell>
+    <Cell><Data ss:Type="Number">2</Data></Cell>
+    <Cell><Data ss:Type="String">время применения случайного импульса для покачивания транспорта</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">randomSlopePauseTime</Data></Cell>
+    <Cell><Data ss:Type="Number">1</Data></Cell>
+    <Cell><Data ss:Type="String">время между импульсами для покачивания транспорта</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">randomSlopeMultiplier</Data></Cell>
+    <Cell><Data ss:Type="Number">0.3</Data></Cell>
+    <Cell><Data ss:Type="String">модификатор импульса для покачивания транспорта</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">maxGunnerOscillationAngle</Data></Cell>
+    <Cell><Data ss:Type="Number">15</Data></Cell>
+    <Cell><Data ss:Type="String">максимальный угол на который отклоняется стрелок в технике во воремя качания техники (градусы)</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">hackTime</Data></Cell>
+    <Cell><Data ss:Type="Number">4</Data></Cell>
+    <Cell><Data ss:Type="String">время взлома</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">stickyTime</Data></Cell>
+    <Cell><Data ss:Type="Number">4</Data></Cell>
+    <Cell><Data ss:Type="String">время минирования техники</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">buildingOutlineRadius</Data></Cell>
+    <Cell><Data ss:Type="Number">5</Data></Cell>
+    <Cell><Data ss:Type="String">максимальный радиус аутлайна для зданий</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">buildingOutlineThickness</Data></Cell>
+    <Cell><Data ss:Type="Number">0.2</Data></Cell>
+    <Cell><Data ss:Type="String">толщина аутлайна</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">buildingOutlinePreShowAlpha</Data></Cell>
+    <Cell><Data ss:Type="Number">0.3</Data></Cell>
+    <Cell><Data ss:Type="String">степень прозрачности для аутлайна здания</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">jumpOverFenceLength</Data></Cell>
+    <Cell><Data ss:Type="Number">2</Data></Cell>
+    <Cell><Data ss:Type="String">на сколько будут разнесены точки перелезания через забор</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">damageColors</Data></Cell>
+    <Cell><Data ss:Type="String">10:b31212,20:ba2814,30:c23f17,40:c9591c,50:d17321,60:d98f27,70:e0aa2b,80:e6c72e,90:539982,100:539499</Data></Cell>
+    <Cell><Data ss:Type="String">индексированные цвета для отображение полученного урона брони. Список. Значения задаются в формате процент оставшейся тощины (верхняя граница):цвет</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">reinforcementOffset</Data></Cell>
+    <Cell><Data ss:Type="String">240, 0</Data></Cell>
+    <Cell><Data ss:Type="String">смещение для кнопки подкрепления в любую сторону</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">modulesDamageColors</Data></Cell>
+    <Cell><Data ss:Type="String">e3c15b:20-35,d16864:30-45,33100f:85-100,000000:92-96</Data></Cell>
+    <Cell><Data ss:Type="String">цвета для повреждений модулей. Задаются списком. Фиксированно 4 цвета, от наименьших повреждений к наибольшим. Формат цвет:min_процент_прозрачности - max_процент_прозрачности</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">modulesPulseFrequency</Data></Cell>
+    <Cell><Data ss:Type="String">0.75</Data></Cell>
+    <Cell><Data ss:Type="String">частота пульсации поврежденных модулей</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">repairEffect</Data></Cell>
+    <Cell><Data ss:Type="String">lgn_repair</Data></Cell>
+    <Cell><Data ss:Type="String">название эффекта который проиигрывается когда дроны ремонтируют технику</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">globalMapRoadWidth</Data></Cell>
+    <Cell><Data ss:Type="Number">0.6</Data></Cell>
+    <Cell><Data ss:Type="String">ширина дорог на глобальной карте</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">globalMapRoadOffset</Data></Cell>
+    <Cell><Data ss:Type="Number">3</Data></Cell>
+    <Cell><Data ss:Type="String">Смещение отображение дороги от позиции маркера игрока</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">healthStatRanges</Data></Cell>
+    <Cell><Data ss:Type="String">60,65,70,80,90,100,105,110,220,350</Data></Cell>
+    <Cell><Data ss:Type="String">диапазоны отображения характеристики Health</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">minimapCameraBorderSize</Data></Cell>
+    <Cell><Data ss:Type="Number">2</Data></Cell>
+    <Cell><Data ss:Type="String">размер рамки вокруг камеры на миникарте</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">minimapCameraBorderColor</Data></Cell>
+    <Cell><Data ss:Type="String">5ea4aa</Data></Cell>
+    <Cell><Data ss:Type="String">цвет рамки вокруг камеры на миникарте</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">minimalAnswerHeight</Data></Cell>
+    <Cell><Data ss:Type="Number">46</Data></Cell>
+    <Cell><Data ss:Type="String">Минимальная высота ячейки ответа</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">commandPointsWarningColor</Data></Cell>
+    <Cell ss:StyleID="s76"><Data ss:Type="String">cc9d52</Data></Cell>
+    <Cell><Data ss:Type="String">цвет command points для предупреждения переполнения</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">commandPointsNegativeColor</Data></Cell>
+    <Cell ss:StyleID="s76"><Data ss:Type="String">b32424</Data></Cell>
+    <Cell><Data ss:Type="String">цвет command points при максимуме или отрицательных значения</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">commandPointsMutedColor</Data></Cell>
+    <Cell ss:StyleID="s76"><Data ss:Type="String">9ca4aa</Data></Cell>
+    <Cell><Data ss:Type="String">цвет command points на юнитах которые являются экипажем или пассажирами</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">resourceNegativeColor</Data></Cell>
+    <Cell ss:StyleID="s76"><Data ss:Type="String">b32424</Data></Cell>
+    <Cell><Data ss:Type="String">цвет ресурсов при их нехватке или избытке и т.п.</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">playerTeamColor</Data></Cell>
+    <Cell ss:StyleID="s76"><Data ss:Type="String">00ff95</Data></Cell>
+    <Cell><Data ss:Type="String">цвет команды игрока (скирмиш)</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">enemyTeamColor</Data></Cell>
+    <Cell ss:StyleID="s76"><Data ss:Type="String">DF0915</Data></Cell>
+    <Cell><Data ss:Type="String">цвет команды врагов игрока (скирмиш)</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">neutralTeamColor</Data></Cell>
+    <Cell ss:StyleID="s76"><Data ss:Type="Number">808080</Data></Cell>
+    <Cell><Data ss:Type="String">цвет нейтральных объектов (скирмиш)</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">controlZoneMessageLifeTime</Data></Cell>
+    <Cell><Data ss:Type="Number">5</Data></Cell>
+    <Cell><Data ss:Type="String">время жизни сообщений таблицы скирмиша</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">zoneOutlineThickness</Data></Cell>
+    <Cell><Data ss:Type="Number">0.2</Data></Cell>
+    <Cell><Data ss:Type="String">толщина аутлайна зоны</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">saveMessageUiFilename</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">scripts/ui/messages/msg_saveload.txt</Data></Cell>
+    <Cell><Data ss:Type="String">ссылка на виджет всплывающего сообщения о сохранении</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">messageFadeOut</Data></Cell>
+    <Cell><Data ss:Type="Number">2</Data></Cell>
+    <Cell><Data ss:Type="String">время затухания всплывающего сообщения над юнитом</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">delayedReinforcementFinishSound</Data></Cell>
+    <Cell><Data ss:Type="String">ui\reinforcement.wav </Data></Cell>
+    <Cell><Data ss:Type="String">звук окончания времени отложенного подкрепления</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">nonZeroReinforcementSlotColor</Data></Cell>
+    <Cell><Data ss:Type="String">9FC0C0</Data></Cell>
+    <Cell><Data ss:Type="String">цвет для не нулевых слотов подкрепления</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">attackRadiusSettings</Data></Cell>
+    <Cell ss:StyleID="s77"><Data ss:Type="String">00e5ac,1f997a,991717,330808, 2, 10, 40</Data></Cell>
+    <Cell><Data ss:Type="String">цвет внешней обводки, цвет внешнего градиента, цвет внутренней обводки, цвет внутреннего градиента, толщина обводки, минимальный процент прозрачности, максимальный процент прозрачности</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">minefieldCallRadius</Data></Cell>
+    <Cell><Data ss:Type="Number">350</Data></Cell>
+    <Cell><Data ss:Type="String">радиус призыва для разминирования</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">callThrowEmpTimeout</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">7</Data></Cell>
+    <Cell><Data ss:Type="String">задержка между попытками позвать кинуть Emp гранату (сек)</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">callThrowEmpTimeoutAfterSuspend</Data></Cell>
+    <Cell><Data ss:Type="Number">90</Data></Cell>
+    <Cell><Data ss:Type="String">задержка между попытками позвать кинуть Emp гранату после того как юнит был в состоянии suspended (сек)</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">callThrowEmpRadius</Data></Cell>
+    <Cell><Data ss:Type="Number">40</Data></Cell>
+    <Cell><Data ss:Type="String">радиус, в котором ищется тот кто может кинуть Emp гранату</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">suspendedInterval</Data></Cell>
+    <Cell><Data ss:Type="Number">7</Data></Cell>
+    <Cell><Data ss:Type="String">интервал призыва для действий (минирования или взлома) в suspended</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">suspendedCallRadius</Data></Cell>
+    <Cell><Data ss:Type="Number">60</Data></Cell>
+    <Cell><Data ss:Type="String">радиус призыва для действий в suspended</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">callRemoteDetonateRadius</Data></Cell>
+    <Cell><Data ss:Type="Number">30</Data></Cell>
+    <Cell><Data ss:Type="String">радиус проверки детонации заминированной техники</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">callRemoteDetonateTimeout</Data></Cell>
+    <Cell><Data ss:Type="Number">5</Data></Cell>
+    <Cell><Data ss:Type="String">таймер проверки детонации заминированной техники</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">callDetonateEnemyCount</Data></Cell>
+    <Cell><Data ss:Type="Number">3</Data></Cell>
+    <Cell><Data ss:Type="String">число юнитов противника в радиусе заминированной техники для того чтобы ее взорвать</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">smokeReactRadius</Data></Cell>
+    <Cell><Data ss:Type="Number">100</Data></Cell>
+    <Cell><Data ss:Type="String">Радиус реакции кидания дыма на приближаюуюся ракету.</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">throwSmokeTimeout</Data></Cell>
+    <Cell><Data ss:Type="Number">5</Data></Cell>
+    <Cell><Data ss:Type="String">Таймаут для техники ИИ между киданием дыма (сек)</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">demineEffectName</Data></Cell>
+    <Cell><Data ss:Type="String">lgn_demine</Data></Cell>
+    <Cell><Data ss:Type="String">Эффект который проигрывается когда дрон разминирует мину</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">experiencedDriverSpeedMultiplier</Data></Cell>
+    <Cell><Data ss:Type="Number">1.2</Data></Cell>
+    <Cell><Data ss:Type="String">модификатор скорости для экипажа с перком experiencedDriver</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">acceleratedRepairingMultiplier</Data></Cell>
+    <Cell><Data ss:Type="Number">1.3</Data></Cell>
+    <Cell><Data ss:Type="String">модификатор скорости ремонта техники для отрядов с перком acceleratedRepairing</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">wreckFallVelocity</Data></Cell>
+    <Cell><Data ss:Type="Number">0.09</Data></Cell>
+    <Cell><Data ss:Type="String">Скорость уползания обломков техники под землю</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">wreckLieTime</Data></Cell>
+    <Cell><Data ss:Type="Number">15</Data></Cell>
+    <Cell><Data ss:Type="String">Время в течение которого обломок техники лежит на ландшафте</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">wreckImpulseModifier</Data></Cell>
+    <Cell><Data ss:Type="Number">0.08</Data></Cell>
+    <Cell><Data ss:Type="String">Модификатор импульса обломка</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">wreckMaxImpulse</Data></Cell>
+    <Cell><Data ss:Type="Number">17</Data></Cell>
+    <Cell><Data ss:Type="String">Максимально допустимый импульс применяемый к обломку</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">wreckBreakProbabilityWhenExplode</Data></Cell>
+    <Cell><Data ss:Type="Number">0.6</Data></Cell>
+    <Cell><Data ss:Type="String">Вероятность отрывания обломков от техники во время ее взрыва</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">wreckFallEffect</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">falling_armor</Data></Cell>
+    <Cell><Data ss:Type="String">Название эффекта, который проигрывается при падении обломка на землю</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">wreckFallEffectMinImpulse</Data></Cell>
+    <Cell><Data ss:Type="Number">80</Data></Cell>
+    <Cell><Data ss:Type="String">Минимальный импульс контаката обломка с землей требуемый для рождения эффекта столкновения с землей</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">wreckFlyEffects</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">tracer_armor_1,tracer_armor_1a,tracer_armor_2,tracer_armor_2a,tracer_armor_2b,</Data></Cell>
+    <Cell><Data ss:Type="String">Список эффектов из которых выбирается эффект, который проигрывается при полете обломка</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">wreckFlyEffectProbability</Data></Cell>
+    <Cell><Data ss:Type="Number">0.5</Data></Cell>
+    <Cell><Data ss:Type="String">Вероятность рождения эффекта для полета обломка</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">wreckFlyEffectMinDamage</Data></Cell>
+    <Cell><Data ss:Type="String">cm:399, he:49, therm:260</Data></Cell>
+    <Cell><Data ss:Type="String">Минимальный дамаж по типу требуемый для рождения эффекта полета обломка</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">shakeCameraStringPower</Data></Cell>
+    <Cell><Data ss:Type="Number">10</Data></Cell>
+    <Cell><Data ss:Type="String">Скорость возврата камеры к исходному положение при тряске</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">shakeCameraDampingPower</Data></Cell>
+    <Cell><Data ss:Type="Number">12</Data></Cell>
+    <Cell><Data ss:Type="String">Скорость затухания колебаний камеры при тряске</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">shakeCameraExplosionSpeed</Data></Cell>
+    <Cell><Data ss:Type="Number">465</Data></Cell>
+    <Cell><Data ss:Type="String">Скорость распространения взрывной волны (метры в секунду)</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">glitchCameraExplosionDuration</Data></Cell>
+    <Cell><Data ss:Type="Number">0.25</Data></Cell>
+    <Cell><Data ss:Type="String">Длительность глитча по время взрыва техники и работы EMP</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">rushCombatRadius</Data></Cell>
+    <Cell><Data ss:Type="Number">10</Data></Cell>
+    <Cell><Data ss:Type="String">радиус в котором юниты дерутся в ближнем бою при рывке</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">rushMovingRadius</Data></Cell>
+    <Cell><Data ss:Type="Number">60</Data></Cell>
+    <Cell><Data ss:Type="String">радиус в котором можно применить рывок</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">rushMovingRadiusUpgraded</Data></Cell>
+    <Cell><Data ss:Type="Number">80</Data></Cell>
+    <Cell><Data ss:Type="String">радиус в котором можно применить рывок(улучшение)</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">rushSpeedFactor</Data></Cell>
+    <Cell><Data ss:Type="Number">1.9</Data></Cell>
+    <Cell><Data ss:Type="String">коэфициент к обычной скорости юнитов при рывке</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">rushTimeout</Data></Cell>
+    <Cell><Data ss:Type="Number">30</Data></Cell>
+    <Cell><Data ss:Type="String">кулдаун рывка</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">rushTimeElapsed</Data></Cell>
+    <Cell><Data ss:Type="Number">1</Data></Cell>
+    <Cell><Data ss:Type="String">задержка перед исчезновением рывка в случае если нет врагов в радиусе поражения</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">damagedUpgradeRepairCost</Data></Cell>
+    <Cell><Data ss:Type="Number">100</Data></Cell>
+    <Cell><Data ss:Type="String">Стоимость ремонта Damaged апгрейдов (удаление их)</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">airstrikeAbilitySpotter1Timeout</Data></Cell>
+    <Cell><Data ss:Type="Number">30</Data></Cell>
+    <Cell><Data ss:Type="String">время перезарядки способности авиаудар</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">airstrikeAbilitySpotter2Timeout</Data></Cell>
+    <Cell><Data ss:Type="Number">30</Data></Cell>
+    <Cell><Data ss:Type="String">время перезарядки способности авиаудар</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">trailTypes</Data></Cell>
+    <Cell><Data ss:Type="String">earth,asphalt,mud,grass,rubble,scorched,clay,empty</Data></Cell>
+    <Cell><Data ss:Type="String">список типов следов</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">trailLifeTime</Data></Cell>
+    <Cell><Data ss:Type="Number">15</Data></Cell>
+    <Cell><Data ss:Type="String">время исчезновение следов в секундах</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">trailGapOpacity</Data></Cell>
+    <Cell><Data ss:Type="String">0.7</Data></Cell>
+    <Cell><Data ss:Type="String">Коэфицент непрозрачности промежутков в следах</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">guiFrameAmplitude</Data></Cell>
+    <Cell><Data ss:Type="Number">10</Data></Cell>
+    <Cell><Data ss:Type="String">амплитуда колебаний рамки наведения птура при авиаударах (максимальное колличество пикселей на которые может сместиться объект)</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">guiFrameFrequency</Data></Cell>
+    <Cell><Data ss:Type="Number">5</Data></Cell>
+    <Cell><Data ss:Type="String">частота колебаний рамки наведения птура при авиаударах (число колебаний в секунду)</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">maxDecalSizeX</Data></Cell>
+    <Cell><Data ss:Type="Number">100</Data></Cell>
+    <Cell><Data ss:Type="String">Максимальный размер скейленной декали по X</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">maxDecalSizeY</Data></Cell>
+    <Cell><Data ss:Type="Number">100</Data></Cell>
+    <Cell><Data ss:Type="String">Максимальный размер скейленной декали по Y</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">ammoPanelDirection</Data></Cell>
+    <Cell><Data ss:Type="String">column_right</Data></Cell>
+    <Cell><Data ss:Type="String">Направление расположения виждетов аммуниции (line_left, line_right, column_left, column_right)</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">minimapAttentionMarkerLifeTime</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">5</Data></Cell>
+    <Cell><Data ss:Type="String">время жизни анимированного маркера на миникарте</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">minimapAttentionMarkerIntensity</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">2.5</Data></Cell>
+    <Cell><Data ss:Type="String">интенсивность анимации анимированного маркера на миникарте</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">minimapAttentionMarkerImage</Data></Cell>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">ui/pictures/tech_pic/icon_objective_update</Data></Cell>
+    <Cell><Data ss:Type="String">название текстуры анимированного маркера</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">minimapAttentionIconSize</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">45</Data></Cell>
+    <Cell><Data ss:Type="String">размер анимированного маркера</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">taskAttentionLifeTime</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">4.5</Data></Cell>
+    <Cell><Data ss:Type="String">время жизни оповещения о новой задаче</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">taskAttentionSound</Data></Cell>
+    <Cell><Data ss:Type="String">ui/reinforcement.wav</Data></Cell>
+    <Cell><Data ss:Type="String">звук при оповещении о новой задаче</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">introtextFadeTime</Data></Cell>
+    <Cell><Data ss:Type="Number">2</Data></Cell>
+    <Cell><Data ss:Type="String">время за которое исчезает интротекст</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">airplaneBladeRotationSpeed</Data></Cell>
+    <Cell><Data ss:Type="Number">7200</Data></Cell>
+    <Cell><Data ss:Type="String">Угловая скорость вращение винта у самолетов (градусов в секунду)</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">weaponOnGroundHeight</Data></Cell>
+    <Cell><Data ss:Type="Number">0.5</Data></Cell>
+    <Cell><Data ss:Type="String">Высота на которой лежит Special оружие на земле (в метрах)</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">hoverIconOffset</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">5</Data></Cell>
+    <Cell><Data ss:Type="String"> высота ховер иконок над юнитами</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">defaultLoadingScreens</Data></Cell>
+    <Cell><Data ss:Type="String">LoadingScreen/loading_screen,LoadingScreen/loading_screen_02,LoadingScreen/loading_screen_03,LoadingScreen/loading_screen_04,LoadingScreen/loading_screen_05,LoadingScreen/loading_screen_06,LoadingScreen/loading_screen_07,LoadingScreen/loading_screen_08,LoadingScreen/loading_screen_11</Data></Cell>
+    <Cell><Data ss:Type="String">дефолтный скрин при загруске уровней</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">musicVolumeMutedCoefficient</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">0.5</Data></Cell>
+    <Cell><Data ss:Type="String">кэффициент приглущённого звука музыки в диалогах</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">musicVolumeDelay</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">1</Data></Cell>
+    <Cell><Data ss:Type="String">время задержки приглушения звука при старте диалоги или окончании</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">changeToFormationDistance</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">10</Data></Cell>
+    <Cell><Data ss:Type="String">Расстояние на которое нужно отодвинуть курсор мыши чтобы расположение юнитов изменилось на формацию (при правом клике)</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">playerChatColors</Data></Cell>
+    <Cell><Data ss:Type="String">37bac4,  a63531, bd7a37, 34944e</Data></Cell>
+    <Cell><Data ss:Type="String">цвета ников игроков в чате мультиплеера</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">infantryRadius</Data></Cell>
+    <Cell><Data ss:Type="String">0.3</Data></Cell>
+    <Cell><Data ss:Type="String">радиус пехоты</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">playerDisconnectNotificationLifeTime</Data></Cell>
+    <Cell><Data ss:Type="String">5.0f</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">playerDisconnectNotificationSound</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">forceUseFormationDistance</Data></Cell>
+    <Cell><Data ss:Type="Number">80</Data></Cell>
+    <Cell><Data ss:Type="String">Расстояние на котором должны находиться юниты от точки клика, чтобы принудительно включилась формация</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">emptyAmmoColor</Data></Cell>
+    <Cell ss:StyleID="s76"><Data ss:Type="String">DF0915</Data></Cell>
+    <Cell><Data ss:Type="String">цвет закончившейся аммуниции</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">skipFirstMissionsSaveFile</Data></Cell>
+    <Cell><Data ss:Type="String">predefinedSaves/globalMap.sav</Data></Cell>
+    <Cell><Data ss:Type="String">путь к сейву, относительно папки basis,  который нужно загрузить если игрок решил проигнорировать первые миссии</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">networkTimeOut</Data></Cell>
+    <Cell><Data ss:Type="Number">240</Data></Cell>
+    <Cell><Data ss:Type="String">время ожидания ответа от клиентов/сервера в сетевом режиме (сек.) </Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">mapTypeOrder</Data></Cell>
+    <Cell><Data ss:Type="String">domination, capture and hold, assault, scavenger</Data></Cell>
+    <Cell><Data ss:Type="String">порядок отображения карт по типу в скирмише и мультиплеере</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">throwGrenadeTime</Data></Cell>
+    <Cell><Data ss:Type="String">1.8; 1.8; 2.35</Data></Cell>
+    <Cell><Data ss:Type="String">Время для броска гранаты из различных положений (Stay, Sit, Lie)</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">loadCapacityReserve</Data></Cell>
+    <Cell><Data ss:Type="Number">10000</Data></Cell>
+    <Cell><Data ss:Type="String">Запас грузоподъемности для Легионовского транспорта</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">droneSpawnSmokeSysname</Data></Cell>
+    <Cell><Data ss:Type="String">drone_smoke</Data></Cell>
+    <Cell><Data ss:Type="String">сиснейм облака дыма из таблицы smoking_flares.xml</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">droneSpawnSmokeCooldown</Data></Cell>
+    <Cell><Data ss:Type="Number">60</Data></Cell>
+    <Cell><Data ss:Type="String">перезарядка способности сброса дымов</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">selfDetonationTimer</Data></Cell>
+    <Cell><Data ss:Type="Number">3</Data></Cell>
+    <Cell><Data ss:Type="String">таймер на самоуничтожение от взрыва реактора</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">transitionCylinder</Data></Cell>
+    <Cell><Data ss:Type="String">3.0; 0.5</Data></Cell>
+    <Cell><Data ss:Type="String">Зона в форме цилиндра, в пределах которой должна находиться пара точек перехода для перехода между двумя building (Радиус, Высота)</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">poisonedDroneSpawnSmokeSysname</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">drone_smoke_poison</Data></Cell>
+    <Cell><Data ss:Type="String">сиснейм облака дыма из таблицы smoking_flares.xml</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">poisonedDroneSpawnSmokeCooldown</Data></Cell>
+    <Cell><Data ss:Type="Number">60</Data></Cell>
+    <Cell><Data ss:Type="String">перезарядка способности сброса дымов</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">maxEnergy</Data></Cell>
+    <Cell><Data ss:Type="Number">9000</Data></Cell>
+    <Cell><Data ss:Type="String">стартовое максимальное значение энергии</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">playerMarkerRotationSpeed</Data></Cell>
+    <Cell><Data ss:Type="Number">45</Data></Cell>
+    <Cell><Data ss:Type="String">скорость вращения маркера игрока на карте во время движения (град/сек)</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">useAlternativeCarrier</Data></Cell>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">true</Data></Cell>
+    <Cell><Data ss:Type="String">использовать альтернативное окно кэрриера?</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">highlightOutlineAlpha </Data></Cell>
+    <Cell><Data ss:Type="String">0.47</Data></Cell>
+    <Cell><Data ss:Type="String">прозрачность огранки при наведении (от 0.1 до 1)</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">selectOutlineAlpha</Data></Cell>
+    <Cell><Data ss:Type="String">0.9</Data></Cell>
+    <Cell><Data ss:Type="String">прозрачность огранки при выборе (от 0.1 до 1)</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">outlineWidth </Data></Cell>
+    <Cell><Data ss:Type="String">0.15</Data></Cell>
+    <Cell><Data ss:Type="String">ширина огранки (от 0.1 до 5)</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">buildingEntranceModel</Data></Cell>
+    <Cell><Data ss:Type="String">models/building_entrance.model</Data></Cell>
+    <Cell><Data ss:Type="String">модель для отображения входов в здание</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">rushDamageResistance</Data></Cell>
+    <Cell><Data ss:Type="String">0.7</Data></Cell>
+    <Cell><Data ss:Type="String">сопротивление урону при рывке</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">buildingTransitionModel</Data></Cell>
+    <Cell><Data ss:Type="String">models/building_transition.model</Data></Cell>
+    <Cell><Data ss:Type="String">модель для отображения переходов между зданиями</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">modifiedPointsColor</Data></Cell>
+    <Cell><Data ss:Type="String">EBBE77</Data></Cell>
+    <Cell><Data ss:Type="String">Цвет стоимости модифицированных юнитов</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">modifiedPointsMutedColor</Data></Cell>
+    <Cell><Data ss:Type="String">bfb199</Data></Cell>
+    <Cell><Data ss:Type="String">Цвет стоимости модифицированных юнитов, находящихся в технике</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">armyPresetNameMaxLength</Data></Cell>
+    <Cell><Data ss:Type="Number">24</Data></Cell>
+    <Cell><Data ss:Type="String">Максимальная длина имени пресета армии</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">resistanceTeamDamageDivisor</Data></Cell>
+    <Cell><Data ss:Type="Number">1000</Data></Cell>
+    <Cell><Data ss:Type="String">делитель урона для атакующего и защищающегося на тактической карте в длц Resistance</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">reduceFlareDamageCoeff</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">0.5</Data></Cell>
+    <Cell><Data ss:Type="String">коэффициент уменьшения урона c типом FL по врагам с unit_type = robot</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">hunterSearchTargetRadius</Data></Cell>
+    <Cell><Data ss:Type="Number">120</Data></Cell>
+    <Cell><Data ss:Type="String">радиус в котором hunter ищет себе жертву </Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">hunterSpeedFactor</Data></Cell>
+    <Cell><Data ss:Type="Number">1.9</Data></Cell>
+    <Cell><Data ss:Type="String">коэфициент к скорости hard_target при использовании абилки hunting</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">hunterDamageResistance</Data></Cell>
+    <Cell><Data ss:Type="String">0.7</Data></Cell>
+    <Cell><Data ss:Type="String">сопротивление урону при использовании абилки hunting при наличии перка hunterDamageResistance</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">hunterUpgradedDamageResistance</Data></Cell>
+    <Cell><Data ss:Type="String">0.5</Data></Cell>
+    <Cell><Data ss:Type="String">сопротивление урону при использовании абилки hunting при наличии перка hunterUpgradedDamageResistance</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">hardTargetAttackRadius</Data></Cell>
+    <Cell><Data ss:Type="Number">10</Data></Cell>
+    <Cell><Data ss:Type="String">радиус действия абилки hard_target</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">hardTargetMoveRadius</Data></Cell>
+    <Cell><Data ss:Type="Number">50</Data></Cell>
+    <Cell><Data ss:Type="String">радиус в котором hard_target ищет жертву</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">hardTargetMoveRadiusFirstUpgrade</Data></Cell>
+    <Cell><Data ss:Type="Number">75</Data></Cell>
+    <Cell><Data ss:Type="String">радиус в котором hard_target ищет жертву при наличии перка distance multiplier</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">hardTargetMoveRadiusSecondUpgrade</Data></Cell>
+    <Cell><Data ss:Type="Number">85</Data></Cell>
+    <Cell><Data ss:Type="String">радиус в котором hard_target ищет жертву при наличии перка upgraded distance multiplier</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">hunterVehicleDamage</Data></Cell>
+    <Cell><Data ss:Type="String">ap91</Data></Cell>
+    <Cell><Data ss:Type="String">дамаг который наносит хантер технике</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">hunterVehicleDamageEffect</Data></Cell>
+    <Cell ss:Index="3"><Data ss:Type="String">эффект который проигрывается когда хантер наносит дамаг технике</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">hunterVehicleDamageRate</Data></Cell>
+    <Cell><Data ss:Type="Number">1</Data></Cell>
+    <Cell><Data ss:Type="String">частота нанесения дамага в секунду</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">hunterVehicleDamageJumpAnimation</Data></Cell>
+    <Cell><Data ss:Type="String">lgn_rev_5_jump_on_machine_NO_RootMotion</Data></Cell>
+    <Cell><Data ss:Type="String">анимация хантера в прыжке на технику, незацикленная</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">hunterVehicleDamageAnimation</Data></Cell>
+    <Cell><Data ss:Type="String">lgn_rev_5_attack_machine</Data></Cell>
+    <Cell><Data ss:Type="String">анимация хантера в процессе нанесения дамага технике, зацикленная</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">hunterVehicleDamageJumpSpeed</Data></Cell>
+    <Cell><Data ss:Type="Number">5</Data></Cell>
+    <Cell><Data ss:Type="String">скорость прыжка хантера на технику</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">hardTargetWinProbabilityBoost</Data></Cell>
+    <Cell><Data ss:Type="String">0.2</Data></Cell>
+    <Cell><Data ss:Type="String">повышающая вероятность</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">hardTargetProbabilityResetCooldown</Data></Cell>
+    <Cell><Data ss:Type="Number">5</Data></Cell>
+    <Cell><Data ss:Type="String">кулдаун повышенной вероятности</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">hardTargetAttackAbilityTimeout</Data></Cell>
+    <Cell><Data ss:Type="Number">30</Data></Cell>
+    <Cell><Data ss:Type="String">кулдаун атаки хард тарджита</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">hunterAttackInfantryTimeout</Data></Cell>
+    <Cell><Data ss:Type="Number">5</Data></Cell>
+    <Cell><Data ss:Type="String">время через которое сбрасывается &quot;накапливание&quot; аттак по хантеру пехотой, когда он бежит за техникой</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">hunterAttackInfantryCount</Data></Cell>
+    <Cell><Data ss:Type="Number">10</Data></Cell>
+    <Cell><Data ss:Type="String">количество аттак пехотой по хантеру когда он бежит за техникой, чтобы он отвелкся на пехоту</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Header x:Data="&amp;Я"/>
+    <Footer x:Data="Page &amp;С"/>
+    <PageMargins x:Bottom="0.984251969" x:Left="0.78740157499999996"
+     x:Right="0.78740157499999996" x:Top="0.984251969"/>
+   </PageSetup>
+   <Unsynced/>
+   <Print>
+    <ValidPrinterInfo/>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>600</VerticalResolution>
+    <Gridlines/>
+   </Print>
+   <Selected/>
+   <FreezePanes/>
+   <FrozenNoSplit/>
+   <SplitHorizontal>2</SplitHorizontal>
+   <TopRowBottomPane>366</TopRowBottomPane>
+   <SplitVertical>1</SplitVertical>
+   <LeftColumnRightPane>1</LeftColumnRightPane>
+   <ActivePane>0</ActivePane>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+    </Pane>
+    <Pane>
+     <Number>1</Number>
+    </Pane>
+    <Pane>
+     <Number>2</Number>
+     <ActiveRow>1</ActiveRow>
+    </Pane>
+    <Pane>
+     <Number>0</Number>
+     <ActiveRow>401</ActiveRow>
+     <ActiveCol>2</ActiveCol>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+</Workbook>

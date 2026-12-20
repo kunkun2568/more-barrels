@@ -1,0 +1,1479 @@
+<?xml version="1.0"?>
+<?mso-application progid="Excel.Sheet"?>
+<Workbook xmlns="urn:schemas-microsoft-com:office:spreadsheet"
+ xmlns:o="urn:schemas-microsoft-com:office:office"
+ xmlns:x="urn:schemas-microsoft-com:office:excel"
+ xmlns:ss="urn:schemas-microsoft-com:office:spreadsheet"
+ xmlns:html="http://www.w3.org/TR/REC-html40">
+ <DocumentProperties xmlns="urn:schemas-microsoft-com:office:office">
+  <LastAuthor>Test</LastAuthor>
+  <Created>2005-02-26T16:04:39Z</Created>
+  <LastSaved>2025-02-18T12:40:55Z</LastSaved>
+  <Version>16.00</Version>
+ </DocumentProperties>
+ <OfficeDocumentSettings xmlns="urn:schemas-microsoft-com:office:office">
+  <Colors>
+   <Color>
+    <Index>16</Index>
+    <RGB>#8080FF</RGB>
+   </Color>
+   <Color>
+    <Index>17</Index>
+    <RGB>#802060</RGB>
+   </Color>
+   <Color>
+    <Index>18</Index>
+    <RGB>#FFFFC0</RGB>
+   </Color>
+   <Color>
+    <Index>19</Index>
+    <RGB>#A0E0E0</RGB>
+   </Color>
+   <Color>
+    <Index>20</Index>
+    <RGB>#600080</RGB>
+   </Color>
+   <Color>
+    <Index>22</Index>
+    <RGB>#0080C0</RGB>
+   </Color>
+   <Color>
+    <Index>23</Index>
+    <RGB>#C0C0FF</RGB>
+   </Color>
+   <Color>
+    <Index>33</Index>
+    <RGB>#69FFFF</RGB>
+   </Color>
+   <Color>
+    <Index>36</Index>
+    <RGB>#A6CAF0</RGB>
+   </Color>
+   <Color>
+    <Index>37</Index>
+    <RGB>#CC9CCC</RGB>
+   </Color>
+   <Color>
+    <Index>39</Index>
+    <RGB>#E3E3E3</RGB>
+   </Color>
+   <Color>
+    <Index>42</Index>
+    <RGB>#339933</RGB>
+   </Color>
+   <Color>
+    <Index>43</Index>
+    <RGB>#999933</RGB>
+   </Color>
+   <Color>
+    <Index>44</Index>
+    <RGB>#996633</RGB>
+   </Color>
+   <Color>
+    <Index>45</Index>
+    <RGB>#996666</RGB>
+   </Color>
+   <Color>
+    <Index>48</Index>
+    <RGB>#3333CC</RGB>
+   </Color>
+   <Color>
+    <Index>49</Index>
+    <RGB>#336666</RGB>
+   </Color>
+   <Color>
+    <Index>52</Index>
+    <RGB>#663300</RGB>
+   </Color>
+   <Color>
+    <Index>55</Index>
+    <RGB>#424242</RGB>
+   </Color>
+  </Colors>
+ </OfficeDocumentSettings>
+ <ExcelWorkbook xmlns="urn:schemas-microsoft-com:office:excel">
+  <WindowHeight>5923</WindowHeight>
+  <WindowWidth>16457</WindowWidth>
+  <WindowTopX>32767</WindowTopX>
+  <WindowTopY>32767</WindowTopY>
+  <RefModeR1C1/>
+  <ProtectStructure>False</ProtectStructure>
+  <ProtectWindows>False</ProtectWindows>
+ </ExcelWorkbook>
+ <Styles>
+  <Style ss:ID="Default" ss:Name="Normal">
+   <Alignment ss:Vertical="Bottom"/>
+   <Borders/>
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss"/>
+   <Interior/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s62">
+   <Borders/>
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss"/>
+  </Style>
+  <Style ss:ID="s63">
+   <Borders/>
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss" ss:Color="#FFFFFF"/>
+   <Interior ss:Color="#3333CC" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s64">
+   <Borders/>
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss" ss:Color="#CC99FF"/>
+   <Interior ss:Color="#000000" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s65">
+   <Borders>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="2"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss" ss:Color="#CC99FF"/>
+   <Interior ss:Color="#000000" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s66">
+   <Borders/>
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss" ss:Color="#CC99FF"/>
+   <Interior ss:Color="#000000" ss:Pattern="Solid"/>
+   <NumberFormat ss:Format="@"/>
+  </Style>
+  <Style ss:ID="s67">
+   <Borders/>
+   <Interior ss:Color="#00B050" ss:Pattern="Solid"/>
+   <NumberFormat ss:Format="@"/>
+  </Style>
+  <Style ss:ID="s69">
+   <Borders/>
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss"/>
+   <Interior/>
+   <NumberFormat ss:Format="Fixed"/>
+  </Style>
+  <Style ss:ID="s70">
+   <Borders/>
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss" ss:Color="#FFFF00"/>
+   <Interior ss:Color="#3333CC" ss:Pattern="Solid"/>
+   <NumberFormat ss:Format="@"/>
+  </Style>
+  <Style ss:ID="s71">
+   <Borders/>
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss" ss:Color="#000000"/>
+   <Interior ss:Color="#3366FF" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s72">
+   <Borders/>
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss"/>
+   <Interior/>
+  </Style>
+  <Style ss:ID="s73">
+   <Borders/>
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss"/>
+   <Interior ss:Color="#CCFFCC" ss:Pattern="Solid"/>
+   <NumberFormat ss:Format="Fixed"/>
+  </Style>
+  <Style ss:ID="s74">
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss"/>
+  </Style>
+  <Style ss:ID="s75">
+   <NumberFormat ss:Format="@"/>
+  </Style>
+  <Style ss:ID="s76">
+   <Borders/>
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss" ss:Color="#FFFFFF"/>
+   <Interior ss:Color="#002060" ss:Pattern="Solid"/>
+   <NumberFormat ss:Format="@"/>
+  </Style>
+ </Styles>
+ <Worksheet ss:Name="tanks">
+  <Table ss:ExpandedColumnCount="23" ss:ExpandedRowCount="108" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s62" ss:DefaultColumnWidth="51"
+   ss:DefaultRowHeight="12.535714285714285">
+   <Column ss:StyleID="s63" ss:Width="159.85714285714286"/>
+   <Column ss:StyleID="s63" ss:AutoFitWidth="0" ss:Width="138"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="33"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="84" ss:Span="1"/>
+   <Column ss:Index="6" ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="63"/>
+   <Column ss:StyleID="s62" ss:Width="91.714285714285708"/>
+   <Column ss:StyleID="s62" ss:Width="103.71428571428571" ss:Span="1"/>
+   <Column ss:Index="10" ss:StyleID="s62" ss:Width="75" ss:Span="2"/>
+   <Column ss:Index="13" ss:StyleID="s62" ss:Width="82.714285714285708"/>
+   <Column ss:StyleID="s62" ss:Width="92.142857142857139" ss:Span="2"/>
+   <Column ss:Index="17" ss:StyleID="s62" ss:Width="87" ss:Span="1"/>
+   <Column ss:Index="19" ss:StyleID="s62" ss:Width="210"/>
+   <Column ss:StyleID="s62" ss:Width="76.714285714285708"/>
+   <Column ss:StyleID="s62" ss:Width="228"/>
+   <Column ss:StyleID="s62" ss:Width="70.714285714285708"/>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s64">
+    <Cell><Data ss:Type="String">sysname</Data></Cell>
+    <Cell><Data ss:Type="String">unit_sysname</Data></Cell>
+    <Cell><Data ss:Type="String">mass</Data></Cell>
+    <Cell><Data ss:Type="String">max_acceleration</Data></Cell>
+    <Cell><Data ss:Type="String">max_deceleration</Data></Cell>
+    <Cell><Data ss:Type="String">max_velocity</Data></Cell>
+    <Cell><Data ss:Type="String">deceleration_factor</Data></Cell>
+    <Cell><Data ss:Type="String">max_reverse_velocity</Data></Cell>
+    <Cell><Data ss:Type="String">max_oscillation_angle</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">max_vert_angle</Data></Cell>
+    <Cell><Data ss:Type="String">angle_accel</Data></Cell>
+    <Cell><Data ss:Type="String">angle_velocity</Data></Cell>
+    <Cell><Data ss:Type="String">fuel_consumption</Data></Cell>
+    <Cell><Data ss:Type="String">supply_consumption</Data></Cell>
+    <Cell><Data ss:Type="String">perks</Data></Cell>
+    <Cell><Data ss:Type="String">spares</Data></Cell>
+    <Cell><Data ss:Type="String">fuel_tank_capacity</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">supply_cost</Data><Comment
+      ss:Author="Dmitriy Babkin"><ss:Data
+       xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Face="Tahoma"
+         x:CharSet="204" x:Family="Swiss" html:Size="9" html:Color="#000000">Dmitriy Babkin:</Font></B><Font
+        html:Face="Tahoma" x:CharSet="204" x:Family="Swiss" html:Size="9"
+        html:Color="#000000">&#10;Сколько суплая получит игрок, если разберет юнит</Font></ss:Data></Comment></Cell>
+    <Cell><Data ss:Type="String">mesh</Data></Cell>
+    <Cell><Data ss:Type="String">voices</Data></Cell>
+    <Cell><Data ss:Type="String">exhaust_points</Data></Cell>
+    <Cell><Data ss:Type="String">exhaust_effect</Data></Cell>
+    <Cell><Data ss:Type="String">sound_chassis</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">lgn_spider_speed_upgrade</Data></Cell>
+    <Cell><Data ss:Type="String">Lgn_spider</Data></Cell>
+    <Cell ss:Index="6" ss:StyleID="s67"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:Index="8" ss:StyleID="s67"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:Index="17" ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">lgn_spider_speed_slow</Data></Cell>
+    <Cell><Data ss:Type="String">Lgn_spider</Data></Cell>
+    <Cell ss:Index="6" ss:StyleID="s67"><Data ss:Type="String">*0.5</Data></Cell>
+    <Cell ss:Index="8" ss:StyleID="s67"><Data ss:Type="String">*0.5</Data></Cell>
+    <Cell ss:Index="11" ss:StyleID="s67"><Data ss:Type="String">*0.5</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">*0.5</Data></Cell>
+    <Cell ss:Index="17" ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+    <Cell ss:Index="23"><Data ss:Type="String">tech/robot.wav&lt;20-60;30-150&gt;</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">lgn_tank_speed_upgrade</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Lgn_tank</Data></Cell>
+    <Cell ss:Index="6" ss:StyleID="s67"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:Index="8" ss:StyleID="s67"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:Index="17" ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">lgn_artillery_speed_upgrade</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Lgn_artillery</Data></Cell>
+    <Cell ss:Index="6" ss:StyleID="s67"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:Index="8" ss:StyleID="s67"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:Index="17" ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">lgn_tank_old</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Lgn_tank</Data></Cell>
+    <Cell ss:Index="13" ss:StyleID="s72"/>
+    <Cell ss:StyleID="s72"/>
+    <Cell ss:StyleID="s72"/>
+    <Cell ss:StyleID="s72"/>
+    <Cell ss:Index="19" ss:StyleID="s73"><Data ss:Type="String">models/vehicles/lgn_tank_chassis_damaged.model</Data></Cell>
+    <Cell ss:StyleID="s69"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">lgn_artillery_old</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Lgn_artillery</Data></Cell>
+    <Cell ss:Index="13" ss:StyleID="s72"/>
+    <Cell ss:StyleID="s72"/>
+    <Cell ss:StyleID="s72"/>
+    <Cell ss:StyleID="s72"/>
+    <Cell ss:Index="19" ss:StyleID="s73"><Data ss:Type="String">models/vehicles/lgn_artillery_chassis_damaged.model</Data></Cell>
+    <Cell ss:StyleID="s69"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">fnd_m113_damaged</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Fnd_m113</Data></Cell>
+    <Cell ss:Index="4"><Data ss:Type="String">*0.5</Data></Cell>
+    <Cell><Data ss:Type="String">*0.5</Data></Cell>
+    <Cell><Data ss:Type="String">*0.5</Data></Cell>
+    <Cell ss:Index="8"><Data ss:Type="String">*0.5</Data></Cell>
+    <Cell ss:Index="11"><Data ss:Type="String">*0.5</Data></Cell>
+    <Cell><Data ss:Type="String">*0.5</Data></Cell>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">*1.5</Data></Cell>
+    <Cell ss:StyleID="s72"/>
+    <Cell ss:StyleID="s72"/>
+    <Cell ss:StyleID="s72"/>
+    <Cell ss:Index="19" ss:StyleID="s73"><Data ss:Type="String">models/vehicles/fnd_m113_chassis_damaged.model</Data></Cell>
+    <Cell ss:StyleID="s69"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">fnd_m113_old_camo</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Fnd_m113</Data></Cell>
+    <Cell ss:Index="13" ss:StyleID="s72"/>
+    <Cell ss:StyleID="s72"/>
+    <Cell ss:StyleID="s72"/>
+    <Cell ss:StyleID="s72"/>
+    <Cell ss:Index="19" ss:StyleID="s73"><Data ss:Type="String">models/vehicles/fnd_m113_chassis_desert.model</Data></Cell>
+    <Cell ss:StyleID="s69"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">bradley_damaged</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Fnd_bradley</Data></Cell>
+    <Cell ss:Index="4"><Data ss:Type="String">*0.5</Data></Cell>
+    <Cell><Data ss:Type="String">*0.5</Data></Cell>
+    <Cell><Data ss:Type="String">*0.5</Data></Cell>
+    <Cell ss:Index="8"><Data ss:Type="String">*0.5</Data></Cell>
+    <Cell ss:Index="11"><Data ss:Type="String">*0.5</Data></Cell>
+    <Cell><Data ss:Type="String">*0.5</Data></Cell>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">*1.5</Data></Cell>
+    <Cell ss:StyleID="s72"/>
+    <Cell ss:StyleID="s72"/>
+    <Cell ss:StyleID="s72"/>
+    <Cell ss:Index="19" ss:StyleID="s73"><Data ss:Type="String">models/vehicles/fnd_bradley_chassis_damaged.model</Data></Cell>
+    <Cell ss:StyleID="s69"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">abrams_damaged</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Fnd_abrams</Data></Cell>
+    <Cell ss:Index="4"><Data ss:Type="String">*0.5</Data></Cell>
+    <Cell><Data ss:Type="String">*0.5</Data></Cell>
+    <Cell><Data ss:Type="String">*0.5</Data></Cell>
+    <Cell ss:Index="8"><Data ss:Type="String">*0.5</Data></Cell>
+    <Cell ss:Index="11"><Data ss:Type="String">*0.5</Data></Cell>
+    <Cell><Data ss:Type="String">*0.5</Data></Cell>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">*1.5</Data></Cell>
+    <Cell ss:StyleID="s72"/>
+    <Cell ss:StyleID="s72"/>
+    <Cell ss:StyleID="s72"/>
+    <Cell ss:Index="19" ss:StyleID="s73"><Data ss:Type="String">models/vehicles/fnd_abrams_chassis_damaged.model</Data></Cell>
+    <Cell ss:StyleID="s69"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">bradley_old_camo</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Fnd_bradley</Data></Cell>
+    <Cell ss:Index="13" ss:StyleID="s72"/>
+    <Cell ss:StyleID="s72"/>
+    <Cell ss:StyleID="s72"/>
+    <Cell ss:StyleID="s72"/>
+    <Cell ss:Index="19" ss:StyleID="s73"><Data ss:Type="String">models/vehicles/fnd_bradley_chassis_desert.model</Data></Cell>
+    <Cell ss:StyleID="s69"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">abrams_old_camo</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Fnd_abrams</Data></Cell>
+    <Cell ss:Index="13" ss:StyleID="s72"/>
+    <Cell ss:StyleID="s72"/>
+    <Cell ss:StyleID="s72"/>
+    <Cell ss:StyleID="s72"/>
+    <Cell ss:Index="19" ss:StyleID="s73"><Data ss:Type="String">models/vehicles/fnd_abrams_chassis_desert.model</Data></Cell>
+    <Cell ss:StyleID="s69"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">bradley_engine_upgrade</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_bradley</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s74"><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell ss:Index="19" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">bradley_engine_upgrade_2</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_bradley</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s74"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell ss:Index="13"><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell ss:Index="19" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">bradley_engine_upgrade_3</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_bradley</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s74"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:Index="13"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell ss:Index="19" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">bradley_engine_efficiency_upgrade</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_bradley</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:Index="13" ss:StyleID="s75"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s75"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s75"/>
+    <Cell ss:StyleID="s75"/>
+    <Cell ss:Index="19" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">bradley_engine_efficiency_upgrade_2</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_bradley</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s74"><Data ss:Type="String">*0.95</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*0.95</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*0.95</Data></Cell>
+    <Cell ss:Index="13" ss:StyleID="s75"><Data ss:Type="String">*0.75</Data></Cell>
+    <Cell ss:StyleID="s75"><Data ss:Type="String">*0.75</Data></Cell>
+    <Cell ss:StyleID="s75"/>
+    <Cell ss:StyleID="s75"/>
+    <Cell ss:Index="19" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">bradley_engine_efficiency_upgrade_3</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_bradley</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s74"><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell ss:Index="13" ss:StyleID="s75"><Data ss:Type="String">*0.7</Data></Cell>
+    <Cell ss:StyleID="s75"><Data ss:Type="String">*0.7</Data></Cell>
+    <Cell ss:StyleID="s75"/>
+    <Cell ss:StyleID="s75"/>
+    <Cell ss:Index="19" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">abrams_engine_upgrade</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Fnd_abrams</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s74"><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell ss:Index="19" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">abrams_engine_upgrade_2</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Fnd_abrams</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s74"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell ss:Index="13"><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell ss:Index="19" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">abrams_engine_upgrade_3</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Fnd_abrams</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s74"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:Index="13"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell ss:Index="19" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">abrams_engine_efficiency_upgrade</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Fnd_abrams</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:Index="13" ss:StyleID="s75"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s75"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s75"/>
+    <Cell ss:StyleID="s75"/>
+    <Cell ss:Index="19" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">abrams_engine_efficiency_upgrade_2</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Fnd_abrams</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s74"><Data ss:Type="String">*0.95</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*0.95</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*0.95</Data></Cell>
+    <Cell ss:Index="13" ss:StyleID="s75"><Data ss:Type="String">*0.75</Data></Cell>
+    <Cell ss:StyleID="s75"><Data ss:Type="String">*0.75</Data></Cell>
+    <Cell ss:StyleID="s75"/>
+    <Cell ss:StyleID="s75"/>
+    <Cell ss:Index="19" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">abrams_engine_efficiency_upgrade_3</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Fnd_abrams</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s74"><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell ss:Index="13" ss:StyleID="s75"><Data ss:Type="String">*0.7</Data></Cell>
+    <Cell ss:StyleID="s75"><Data ss:Type="String">*0.7</Data></Cell>
+    <Cell ss:StyleID="s75"/>
+    <Cell ss:StyleID="s75"/>
+    <Cell ss:Index="19" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">m113_engine_upgrade</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Fnd_m113</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s74"><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell ss:Index="19" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">m113_engine_upgrade_2</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Fnd_m113</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s74"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell ss:Index="13"><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell ss:Index="19" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">m113_engine_upgrade_3</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Fnd_m113</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s74"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:Index="13"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell ss:Index="19" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">m113_engine_efficiency_upgrade</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Fnd_m113</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:Index="13" ss:StyleID="s75"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s75"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s75"/>
+    <Cell ss:StyleID="s75"/>
+    <Cell ss:Index="19" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">m113_engine_efficiency_upgrade_2</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Fnd_m113</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s74"><Data ss:Type="String">*0.95</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*0.95</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*0.95</Data></Cell>
+    <Cell ss:Index="13" ss:StyleID="s75"><Data ss:Type="String">*0.75</Data></Cell>
+    <Cell ss:StyleID="s75"><Data ss:Type="String">*0.75</Data></Cell>
+    <Cell ss:StyleID="s75"/>
+    <Cell ss:StyleID="s75"/>
+    <Cell ss:Index="19" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">m113_engine_efficiency_upgrade_3</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Fnd_m113</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s74"><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell ss:Index="13" ss:StyleID="s75"><Data ss:Type="String">*0.7</Data></Cell>
+    <Cell ss:StyleID="s75"><Data ss:Type="String">*0.7</Data></Cell>
+    <Cell ss:StyleID="s75"/>
+    <Cell ss:StyleID="s75"/>
+    <Cell ss:Index="19" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">m109_engine_upgrade</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Fnd_m109</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s74"><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell ss:Index="19" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">m109_engine_upgrade_2</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Fnd_m109</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s74"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell ss:Index="13"><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell ss:Index="19" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">m109_engine_upgrade_3</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Fnd_m109</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s74"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:Index="13"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell ss:Index="19" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">m109_engine_efficiency_upgrade</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Fnd_m109</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:Index="13" ss:StyleID="s75"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s75"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s75"/>
+    <Cell ss:StyleID="s75"/>
+    <Cell ss:Index="19" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">m109_engine_efficiency_upgrade_2</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Fnd_m109</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s74"><Data ss:Type="String">*0.95</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*0.95</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*0.95</Data></Cell>
+    <Cell ss:Index="13" ss:StyleID="s75"><Data ss:Type="String">*0.75</Data></Cell>
+    <Cell ss:StyleID="s75"><Data ss:Type="String">*0.75</Data></Cell>
+    <Cell ss:StyleID="s75"/>
+    <Cell ss:StyleID="s75"/>
+    <Cell ss:Index="19" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">m109_engine_efficiency_upgrade_3</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Fnd_m109</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s74"><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell ss:Index="13" ss:StyleID="s75"><Data ss:Type="String">*0.7</Data></Cell>
+    <Cell ss:StyleID="s75"><Data ss:Type="String">*0.7</Data></Cell>
+    <Cell ss:StyleID="s75"/>
+    <Cell ss:StyleID="s75"/>
+    <Cell ss:Index="19" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">m109_old_camo</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Fnd_m109</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:Index="19" ss:StyleID="s73"><Data ss:Type="String">models/vehicles/fnd_m109_chassis_desert.model</Data></Cell>
+    <Cell ss:StyleID="s69"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">dozer_engine_upgrade</Data></Cell>
+    <Cell ss:StyleID="s76"><Data ss:Type="String">Res_dozer</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s74"><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell ss:Index="19" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">dozer_engine_upgrade_2</Data></Cell>
+    <Cell ss:StyleID="s76"><Data ss:Type="String">Res_dozer</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s74"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell ss:Index="13"><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell ss:Index="19" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">dozer_engine_upgrade_3</Data></Cell>
+    <Cell ss:StyleID="s76"><Data ss:Type="String">Res_dozer</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s74"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:Index="13"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell ss:Index="19" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">dozer_engine_efficiency_upgrade</Data></Cell>
+    <Cell ss:StyleID="s76"><Data ss:Type="String">Res_dozer</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:Index="13" ss:StyleID="s75"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s75"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s75"/>
+    <Cell ss:StyleID="s75"/>
+    <Cell ss:Index="19" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">dozer_engine_efficiency_upgrade_2</Data></Cell>
+    <Cell ss:StyleID="s76"><Data ss:Type="String">Res_dozer</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s74"><Data ss:Type="String">*0.95</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*0.95</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*0.95</Data></Cell>
+    <Cell ss:Index="13" ss:StyleID="s75"><Data ss:Type="String">*0.75</Data></Cell>
+    <Cell ss:StyleID="s75"><Data ss:Type="String">*0.75</Data></Cell>
+    <Cell ss:StyleID="s75"/>
+    <Cell ss:StyleID="s75"/>
+    <Cell ss:Index="19" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">dozer_engine_efficiency_upgrade_3</Data></Cell>
+    <Cell ss:StyleID="s76"><Data ss:Type="String">Res_dozer</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s74"><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell ss:Index="13" ss:StyleID="s75"><Data ss:Type="String">*0.7</Data></Cell>
+    <Cell ss:StyleID="s75"><Data ss:Type="String">*0.7</Data></Cell>
+    <Cell ss:StyleID="s75"/>
+    <Cell ss:StyleID="s75"/>
+    <Cell ss:Index="19" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">int_tank_engine_upgrade</Data></Cell>
+    <Cell><Data ss:Type="String">Int_tank</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s74"><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*1.1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">int_tank_engine_upgrade_2</Data></Cell>
+    <Cell><Data ss:Type="String">Int_tank</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s74"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell ss:Index="13"><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell><Data ss:Type="String">*1.1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">int_tank_engine_upgrade_3</Data></Cell>
+    <Cell><Data ss:Type="String">Int_tank</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s74"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:Index="13"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell><Data ss:Type="String">*1.15</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">Int_tank_engine_efficiency_upgrade</Data></Cell>
+    <Cell><Data ss:Type="String">Int_tank</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:Index="13" ss:StyleID="s75"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s75"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s75"/>
+    <Cell ss:StyleID="s75"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">Int_tank_engine_efficiency_upgrade_2</Data></Cell>
+    <Cell><Data ss:Type="String">Int_tank</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s74"><Data ss:Type="String">*0.95</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*0.95</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*0.95</Data></Cell>
+    <Cell ss:Index="13" ss:StyleID="s75"><Data ss:Type="String">*0.75</Data></Cell>
+    <Cell ss:StyleID="s75"><Data ss:Type="String">*0.75</Data></Cell>
+    <Cell ss:StyleID="s75"/>
+    <Cell ss:StyleID="s75"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">Int_tank_engine_efficiency_upgrade_3</Data></Cell>
+    <Cell><Data ss:Type="String">Int_tank</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s74"><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell ss:Index="13" ss:StyleID="s75"><Data ss:Type="String">*0.7</Data></Cell>
+    <Cell ss:StyleID="s75"><Data ss:Type="String">*0.7</Data></Cell>
+    <Cell ss:StyleID="s75"/>
+    <Cell ss:StyleID="s75"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">heavy_guntruck_engine_upgrade</Data></Cell>
+    <Cell><Data ss:Type="String">Int_heavy_guntruck</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s74"><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*1.1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">heavy_guntruck_engine_upgrade_2</Data></Cell>
+    <Cell><Data ss:Type="String">Int_heavy_guntruck</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s74"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell ss:Index="13"><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell><Data ss:Type="String">*1.1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">heavy_guntruck_engine_upgrade_3</Data></Cell>
+    <Cell><Data ss:Type="String">Int_heavy_guntruck</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s74"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:Index="13"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell><Data ss:Type="String">*1.15</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">heavy_guntruck_engine_efficiency_upgrade</Data></Cell>
+    <Cell><Data ss:Type="String">Int_heavy_guntruck</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:Index="13" ss:StyleID="s75"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s75"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s75"/>
+    <Cell ss:StyleID="s75"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">heavy_guntruck_engine_efficiency_upgrade_2</Data></Cell>
+    <Cell><Data ss:Type="String">Int_heavy_guntruck</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s74"><Data ss:Type="String">*0.95</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*0.95</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*0.95</Data></Cell>
+    <Cell ss:Index="13" ss:StyleID="s75"><Data ss:Type="String">*0.75</Data></Cell>
+    <Cell ss:StyleID="s75"><Data ss:Type="String">*0.75</Data></Cell>
+    <Cell ss:StyleID="s75"/>
+    <Cell ss:StyleID="s75"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">heavy_guntruck_engine_efficiency_upgrade_3</Data></Cell>
+    <Cell><Data ss:Type="String">Int_heavy_guntruck</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s74"><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell ss:Index="13" ss:StyleID="s75"><Data ss:Type="String">*0.7</Data></Cell>
+    <Cell ss:StyleID="s75"><Data ss:Type="String">*0.7</Data></Cell>
+    <Cell ss:StyleID="s75"/>
+    <Cell ss:StyleID="s75"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">guntruck_tractor_engine_upgrade</Data></Cell>
+    <Cell><Data ss:Type="String">Int_heavy_guntruck_tractor</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s74"><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*1.1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">guntruck_tractor_engine_upgrade_2</Data></Cell>
+    <Cell><Data ss:Type="String">Int_heavy_guntruck_tractor</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s74"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell ss:Index="13"><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell><Data ss:Type="String">*1.1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">guntruck_tractor_engine_upgrade_3</Data></Cell>
+    <Cell><Data ss:Type="String">Int_heavy_guntruck_tractor</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s74"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:Index="13"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell><Data ss:Type="String">*1.15</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">guntruck_tractor_engine_efficiency_upgrade</Data></Cell>
+    <Cell><Data ss:Type="String">Int_heavy_guntruck_tractor</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:Index="13" ss:StyleID="s75"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s75"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s75"/>
+    <Cell ss:StyleID="s75"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">guntruck_tractor_engine_efficiency_upgrade_2</Data></Cell>
+    <Cell><Data ss:Type="String">Int_heavy_guntruck_tractor</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s74"><Data ss:Type="String">*0.95</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*0.95</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*0.95</Data></Cell>
+    <Cell ss:Index="13" ss:StyleID="s75"><Data ss:Type="String">*0.75</Data></Cell>
+    <Cell ss:StyleID="s75"><Data ss:Type="String">*0.75</Data></Cell>
+    <Cell ss:StyleID="s75"/>
+    <Cell ss:StyleID="s75"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">guntruck_tractor_engine_efficiency_upgrade_3</Data></Cell>
+    <Cell><Data ss:Type="String">Int_heavy_guntruck_tractor</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s74"><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell ss:Index="13" ss:StyleID="s75"><Data ss:Type="String">*0.7</Data></Cell>
+    <Cell ss:StyleID="s75"><Data ss:Type="String">*0.7</Data></Cell>
+    <Cell ss:StyleID="s75"/>
+    <Cell ss:StyleID="s75"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">int_dozer_engine_upgrade</Data></Cell>
+    <Cell><Data ss:Type="String">Int_dozer</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s74"><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*1.1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">int_dozer_engine_upgrade_2</Data></Cell>
+    <Cell><Data ss:Type="String">Int_dozer</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s74"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell ss:Index="13"><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell><Data ss:Type="String">*1.1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">int_dozer_engine_upgrade_3</Data></Cell>
+    <Cell><Data ss:Type="String">Int_dozer</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s74"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:Index="13"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell><Data ss:Type="String">*1.15</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">int_dozer_engine_efficiency_upgrade</Data></Cell>
+    <Cell><Data ss:Type="String">Int_dozer</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:Index="13" ss:StyleID="s75"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s75"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s75"/>
+    <Cell ss:StyleID="s75"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">int_dozer_engine_efficiency_upgrade_2</Data></Cell>
+    <Cell><Data ss:Type="String">Int_dozer</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s74"><Data ss:Type="String">*0.95</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*0.95</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*0.95</Data></Cell>
+    <Cell ss:Index="13" ss:StyleID="s75"><Data ss:Type="String">*0.75</Data></Cell>
+    <Cell ss:StyleID="s75"><Data ss:Type="String">*0.75</Data></Cell>
+    <Cell ss:StyleID="s75"/>
+    <Cell ss:StyleID="s75"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">int_dozer_engine_efficiency_upgrade_3</Data></Cell>
+    <Cell><Data ss:Type="String">Int_dozer</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s74"><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell ss:Index="13" ss:StyleID="s75"><Data ss:Type="String">*0.7</Data></Cell>
+    <Cell ss:StyleID="s75"><Data ss:Type="String">*0.7</Data></Cell>
+    <Cell ss:StyleID="s75"/>
+    <Cell ss:StyleID="s75"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">int_tank_hybrid_engine_upgrade</Data></Cell>
+    <Cell><Data ss:Type="String">Int_tank</Data></Cell>
+    <Cell><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell ss:Index="6"><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell ss:Index="8"><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell ss:Index="14" ss:StyleID="s75"><Data ss:Type="String">*0.7</Data></Cell>
+    <Cell><Data ss:Type="String">REMOVE noRefuel</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">int_dozer_hybrid_engine_upgrade</Data></Cell>
+    <Cell><Data ss:Type="String">Int_dozer</Data></Cell>
+    <Cell><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell ss:Index="6"><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell ss:Index="8"><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell ss:Index="14" ss:StyleID="s75"><Data ss:Type="String">*0.7</Data></Cell>
+    <Cell><Data ss:Type="String">REMOVE noRefuel</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">int_heavy_guntruck_hybrid_engine_upgrade</Data></Cell>
+    <Cell><Data ss:Type="String">Int_heavy_guntruck</Data></Cell>
+    <Cell><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell ss:Index="6"><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell ss:Index="8"><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell ss:Index="14" ss:StyleID="s75"><Data ss:Type="String">*0.7</Data></Cell>
+    <Cell><Data ss:Type="String">REMOVE noRefuel</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">int_heavy_guntruck_tractor_hybrid_engine_upgrade</Data></Cell>
+    <Cell><Data ss:Type="String">Int_heavy_guntruck_tractor</Data></Cell>
+    <Cell><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell ss:Index="6"><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell ss:Index="8"><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell ss:Index="14" ss:StyleID="s75"><Data ss:Type="String">*0.7</Data></Cell>
+    <Cell><Data ss:Type="String">REMOVE noRefuel</Data></Cell>
+   </Row>
+   <Row ss:Index="74" ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">abrams_spares_upgrade</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_abrams</Data></Cell>
+    <Cell ss:Index="16"><Data ss:Type="Number">3125</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">bradley_spares_upgrade</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_bradley</Data></Cell>
+    <Cell ss:Index="16"><Data ss:Type="Number">2500</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">m109_spares_upgrade</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_m109</Data></Cell>
+    <Cell ss:Index="16"><Data ss:Type="Number">1250</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">m113_spares_upgrade</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_m113</Data></Cell>
+    <Cell ss:Index="16" ss:StyleID="s72"><Data ss:Type="Number">1875</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">dozer_spares_upgrade</Data></Cell>
+    <Cell><Data ss:Type="String">Res_dozer</Data></Cell>
+    <Cell ss:Index="16" ss:StyleID="s72"><Data ss:Type="Number">2500</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">int_tank_spares_upgrade</Data></Cell>
+    <Cell><Data ss:Type="String">Int_tank</Data></Cell>
+    <Cell ss:Index="16" ss:StyleID="s72"><Data ss:Type="Number">3125</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">int_heavy_guntruck_spares_upgrade</Data></Cell>
+    <Cell><Data ss:Type="String">Int_heavy_guntruck</Data></Cell>
+    <Cell ss:Index="16" ss:StyleID="s72"><Data ss:Type="Number">1875</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">int_heavy_guntruck_tractor_spares_upgrade</Data></Cell>
+    <Cell><Data ss:Type="String">Int_heavy_guntruck_tractor</Data></Cell>
+    <Cell ss:Index="16" ss:StyleID="s72"><Data ss:Type="Number">1875</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">int_dozer_spares_upgrade</Data></Cell>
+    <Cell><Data ss:Type="String">Int_dozer</Data></Cell>
+    <Cell ss:Index="16" ss:StyleID="s72"><Data ss:Type="Number">2500</Data></Cell>
+   </Row>
+<Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">abrams_spares_upgrade_v9</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_abrams</Data></Cell>
+    <Cell ss:Index="16"><Data ss:Type="Number">7500</Data></Cell>
+   </Row>
+<Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">bradley_spares_upgrade_v9</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_bradley</Data></Cell>
+    <Cell ss:Index="16"><Data ss:Type="Number">6000</Data></Cell>
+   </Row>
+<Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">m109_spares_upgrade_v9</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_m109</Data></Cell>
+    <Cell ss:Index="16"><Data ss:Type="Number">3000</Data></Cell>
+   </Row>
+<Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">m113_spares_upgrade_v9</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_m113</Data></Cell>
+    <Cell ss:Index="16" ss:StyleID="s72"><Data ss:Type="Number">4500</Data></Cell>
+   </Row>
+<Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">dozer_spares_upgrade_v9</Data></Cell>
+    <Cell><Data ss:Type="String">Res_dozer</Data></Cell>
+    <Cell ss:Index="16" ss:StyleID="s72"><Data ss:Type="Number">6000</Data></Cell>
+   </Row>
+<Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">int_tank_spares_upgrade_v9</Data></Cell>
+    <Cell><Data ss:Type="String">Int_tank</Data></Cell>
+    <Cell ss:Index="16" ss:StyleID="s72"><Data ss:Type="Number">7500</Data></Cell>
+   </Row>
+<Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">int_heavy_guntruck_spares_upgrade_v9</Data></Cell>
+    <Cell><Data ss:Type="String">Int_heavy_guntruck</Data></Cell>
+    <Cell ss:Index="16" ss:StyleID="s72"><Data ss:Type="Number">4500</Data></Cell>
+   </Row>
+<Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">int_heavy_guntruck_tractor_spares_upgrade_v9</Data></Cell>
+    <Cell><Data ss:Type="String">Int_heavy_guntruck_tractor</Data></Cell>
+    <Cell ss:Index="16" ss:StyleID="s72"><Data ss:Type="Number">4500</Data></Cell>
+   </Row>
+<Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">int_dozer_spares_upgrade_v9</Data></Cell>
+    <Cell><Data ss:Type="String">Int_dozer</Data></Cell>
+    <Cell ss:Index="16" ss:StyleID="s72"><Data ss:Type="Number">6000</Data></Cell>
+   </Row>
+<Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">bradley_engine_upgrade_boost1v9</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_bradley</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s74"><Data ss:Type="String">*1.8</Data></Cell>
+    <Cell ss:Index="5" ss:StyleID="s74"><Data ss:Type="String">*1.8</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*1.8</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*1.8</Data></Cell>
+    <Cell ss:Index="13"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell ss:Index="19" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+   </Row>
+<Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">bradley_engine_upgrade_boost2v9</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_bradley</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s74"><Data ss:Type="String">*2.4</Data></Cell>
+    <Cell ss:Index="5" ss:StyleID="s74"><Data ss:Type="String">*2.4</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*2.4</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*2.4</Data></Cell>
+    <Cell ss:Index="13"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell ss:Index="19" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+   </Row>
+<Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">abrams_engine_upgrade_boost1v9</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Fnd_abrams</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s74"><Data ss:Type="String">*1.8</Data></Cell>
+    <Cell ss:Index="5" ss:StyleID="s74"><Data ss:Type="String">*1.8</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*1.8</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*1.8</Data></Cell>
+    <Cell ss:Index="13"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell ss:Index="19" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+   </Row>
+<Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">abrams_engine_upgrade_boost2v9</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Fnd_abrams</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s74"><Data ss:Type="String">*2.4</Data></Cell>
+    <Cell ss:Index="5" ss:StyleID="s74"><Data ss:Type="String">*2.4</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*2.4</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*2.4</Data></Cell>
+    <Cell ss:Index="13"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell ss:Index="19" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+   </Row>
+<Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">m113_engine_upgrade_boost1v9</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Fnd_m113</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s74"><Data ss:Type="String">*1.8</Data></Cell>
+    <Cell ss:Index="5" ss:StyleID="s74"><Data ss:Type="String">*1.8</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*1.8</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*1.8</Data></Cell>
+    <Cell ss:Index="13"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell ss:Index="19" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+   </Row>
+<Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">m113_engine_upgrade_boost2v9</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Fnd_m113</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s74"><Data ss:Type="String">*2.4</Data></Cell>
+    <Cell ss:Index="5" ss:StyleID="s74"><Data ss:Type="String">*2.4</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*2.4</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*2.4</Data></Cell>
+    <Cell ss:Index="13"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell ss:Index="19" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+   </Row>
+<Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">m109_engine_upgrade_boost1v9</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Fnd_m109</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s74"><Data ss:Type="String">*1.8</Data></Cell>
+    <Cell ss:Index="5" ss:StyleID="s74"><Data ss:Type="String">*1.8</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*1.8</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*1.8</Data></Cell>
+    <Cell ss:Index="13"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell ss:Index="19" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+   </Row>
+<Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">m109_engine_upgrade_boost2v9</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Fnd_m109</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s74"><Data ss:Type="String">*2.4</Data></Cell>
+    <Cell ss:Index="5" ss:StyleID="s74"><Data ss:Type="String">*2.4</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*2.4</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*2.4</Data></Cell>
+    <Cell ss:Index="13"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell ss:Index="19" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+   </Row>
+<Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">dozer_engine_upgrade_boost1v9</Data></Cell>
+    <Cell ss:StyleID="s76"><Data ss:Type="String">Res_dozer</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s74"><Data ss:Type="String">*1.8</Data></Cell>
+    <Cell ss:Index="5" ss:StyleID="s74"><Data ss:Type="String">*1.8</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*1.8</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*1.8</Data></Cell>
+    <Cell ss:Index="13"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell ss:Index="19" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+   </Row>
+<Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">dozer_engine_upgrade_boost2v9</Data></Cell>
+    <Cell ss:StyleID="s76"><Data ss:Type="String">Res_dozer</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s74"><Data ss:Type="String">*2.4</Data></Cell>
+    <Cell ss:Index="5" ss:StyleID="s74"><Data ss:Type="String">*2.4</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*2.4</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*2.4</Data></Cell>
+    <Cell ss:Index="13"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell ss:Index="19" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+   </Row>
+<Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">int_tank_engine_upgrade_boost1v9</Data></Cell>
+    <Cell><Data ss:Type="String">Int_tank</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s74"><Data ss:Type="String">*1.8</Data></Cell>
+    <Cell ss:Index="5" ss:StyleID="s74"><Data ss:Type="String">*1.8</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*1.8</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*1.8</Data></Cell>
+    <Cell ss:Index="13"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell><Data ss:Type="String">*1.15</Data></Cell>
+   </Row>
+<Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">int_tank_engine_upgrade_boost2v9</Data></Cell>
+    <Cell><Data ss:Type="String">Int_tank</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s74"><Data ss:Type="String">*2.4</Data></Cell>
+    <Cell ss:Index="5" ss:StyleID="s74"><Data ss:Type="String">*2.4</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*2.4</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*2.4</Data></Cell>
+    <Cell ss:Index="13"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell><Data ss:Type="String">*1.15</Data></Cell>
+   </Row>
+<Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">heavy_guntruck_engine_upgrade_boost1v9</Data></Cell>
+    <Cell><Data ss:Type="String">Int_heavy_guntruck</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s74"><Data ss:Type="String">*1.8</Data></Cell>
+    <Cell ss:Index="5" ss:StyleID="s74"><Data ss:Type="String">*1.8</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*1.8</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*1.8</Data></Cell>
+    <Cell ss:Index="13"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell><Data ss:Type="String">*1.15</Data></Cell>
+   </Row>
+<Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">heavy_guntruck_engine_upgrade_boost2v9</Data></Cell>
+    <Cell><Data ss:Type="String">Int_heavy_guntruck</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s74"><Data ss:Type="String">*2.4</Data></Cell>
+    <Cell ss:Index="5" ss:StyleID="s74"><Data ss:Type="String">*2.4</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*2.4</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*2.4</Data></Cell>
+    <Cell ss:Index="13"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell><Data ss:Type="String">*1.15</Data></Cell>
+   </Row>
+<Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">guntruck_tractor_engine_upgrade_boost1v9</Data></Cell>
+    <Cell><Data ss:Type="String">Int_heavy_guntruck_tractor</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s74"><Data ss:Type="String">*1.8</Data></Cell>
+    <Cell ss:Index="5" ss:StyleID="s74"><Data ss:Type="String">*1.8</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*1.8</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*1.8</Data></Cell>
+    <Cell ss:Index="13"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell><Data ss:Type="String">*1.15</Data></Cell>
+   </Row>
+<Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">guntruck_tractor_engine_upgrade_boost2v9</Data></Cell>
+    <Cell><Data ss:Type="String">Int_heavy_guntruck_tractor</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s74"><Data ss:Type="String">*2.4</Data></Cell>
+    <Cell ss:Index="5" ss:StyleID="s74"><Data ss:Type="String">*2.4</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*2.4</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*2.4</Data></Cell>
+    <Cell ss:Index="13"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell><Data ss:Type="String">*1.15</Data></Cell>
+   </Row>
+<Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">int_dozer_engine_upgrade_boost1v9</Data></Cell>
+    <Cell><Data ss:Type="String">Int_dozer</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s74"><Data ss:Type="String">*1.8</Data></Cell>
+    <Cell ss:Index="5" ss:StyleID="s74"><Data ss:Type="String">*1.8</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*1.8</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*1.8</Data></Cell>
+    <Cell ss:Index="13"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell><Data ss:Type="String">*1.15</Data></Cell>
+   </Row>
+<Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">int_dozer_engine_upgrade_boost2v9</Data></Cell>
+    <Cell><Data ss:Type="String">Int_dozer</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s74"><Data ss:Type="String">*2.4</Data></Cell>
+    <Cell ss:Index="5" ss:StyleID="s74"><Data ss:Type="String">*2.4</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*2.4</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">*2.4</Data></Cell>
+    <Cell ss:Index="13"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell><Data ss:Type="String">*1.15</Data></Cell>
+   </Row>
+
+
+
+
+
+
+
+
+
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Header x:Data="&amp;Я"/>
+    <Footer x:Data="Page &amp;С"/>
+    <PageMargins x:Bottom="0.984251969" x:Left="0.78740157499999996"
+     x:Right="0.78740157499999996" x:Top="0.984251969"/>
+   </PageSetup>
+   <Unsynced/>
+   <Print>
+    <ValidPrinterInfo/>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>600</VerticalResolution>
+    <Gridlines/>
+   </Print>
+   <PageBreakZoom>60</PageBreakZoom>
+   <Selected/>
+   <FreezePanes/>
+   <FrozenNoSplit/>
+   <SplitHorizontal>1</SplitHorizontal>
+   <TopRowBottomPane>42</TopRowBottomPane>
+   <SplitVertical>1</SplitVertical>
+   <LeftColumnRightPane>6</LeftColumnRightPane>
+   <ActivePane>0</ActivePane>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+    </Pane>
+    <Pane>
+     <Number>1</Number>
+     <ActiveCol>1</ActiveCol>
+    </Pane>
+    <Pane>
+     <Number>2</Number>
+     <ActiveRow>1</ActiveRow>
+    </Pane>
+    <Pane>
+     <Number>0</Number>
+     <ActiveRow>57</ActiveRow>
+     <ActiveCol>12</ActiveCol>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+</Workbook>

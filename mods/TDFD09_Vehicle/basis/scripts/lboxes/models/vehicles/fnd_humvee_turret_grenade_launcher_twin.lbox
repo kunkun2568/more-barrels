@@ -1,0 +1,5 @@
+version	2							
+bashnya_grenade_launcher.turret01.sight01	sight	pyramid	0.564132 -0.0638295 0.0925435	2.22045e-16 0 0 1	0.352203 0.0781008 0.0710057			
+bashnya_grenade_launcher.turret	module	box	-0.0498655 0.00433451 0.0534135	2.22045e-16 0 0 1	2.53658 1.6575 0.932341			
+bashnya_grenade_launcher.man01	man	man	-0.197436 0.0382563 -0.537945	2.22045e-16 0 0 1	1 1 1			
+bashnya_grenade_launcher.turret01.sight0102	sight	pyramid	0.564132 0.0561705 0.0925435	2.22045e-16 0 0 1	0.352203 0.0781008 0.0710057			

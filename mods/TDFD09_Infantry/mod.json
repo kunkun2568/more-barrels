@@ -1,0 +1,5 @@
+{
+  "name": "终结者强化09 - 部队训练",
+  "description": "试制09 的“部队训练”包：单位五卡（全能驾驶/战术技能/体能生存/火力专精/后勤协同）+ 抵抗军 5 张专属后勤卡、体能强化、自动回血（invs）。只动 infantry_training / squad_upgrades / invs / locale infantry_training。",
+  "icon": "basis/mod_icon.dds"
+}

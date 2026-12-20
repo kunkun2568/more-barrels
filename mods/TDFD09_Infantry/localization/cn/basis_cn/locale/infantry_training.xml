@@ -1,0 +1,917 @@
+<?xml version="1.0"?>
+<?mso-application progid="Excel.Sheet"?>
+<Workbook xmlns="urn:schemas-microsoft-com:office:spreadsheet"
+ xmlns:o="urn:schemas-microsoft-com:office:office"
+ xmlns:x="urn:schemas-microsoft-com:office:excel"
+ xmlns:ss="urn:schemas-microsoft-com:office:spreadsheet"
+ xmlns:html="http://www.w3.org/TR/REC-html40">
+ <DocumentProperties xmlns="urn:schemas-microsoft-com:office:office">
+  <LastAuthor>Dmitriy Babkin</LastAuthor>
+  <Created>2005-02-26T16:04:39Z</Created>
+  <LastSaved>2023-10-27T16:01:18Z</LastSaved>
+  <Version>16.00</Version>
+ </DocumentProperties>
+ <OfficeDocumentSettings xmlns="urn:schemas-microsoft-com:office:office">
+  <Colors>
+   <Color>
+    <Index>16</Index>
+    <RGB>#8080FF</RGB>
+   </Color>
+   <Color>
+    <Index>17</Index>
+    <RGB>#802060</RGB>
+   </Color>
+   <Color>
+    <Index>18</Index>
+    <RGB>#FFFFC0</RGB>
+   </Color>
+   <Color>
+    <Index>19</Index>
+    <RGB>#A0E0E0</RGB>
+   </Color>
+   <Color>
+    <Index>20</Index>
+    <RGB>#600080</RGB>
+   </Color>
+   <Color>
+    <Index>22</Index>
+    <RGB>#0080C0</RGB>
+   </Color>
+   <Color>
+    <Index>23</Index>
+    <RGB>#C0C0FF</RGB>
+   </Color>
+   <Color>
+    <Index>33</Index>
+    <RGB>#69FFFF</RGB>
+   </Color>
+   <Color>
+    <Index>36</Index>
+    <RGB>#A6CAF0</RGB>
+   </Color>
+   <Color>
+    <Index>37</Index>
+    <RGB>#CC9CCC</RGB>
+   </Color>
+   <Color>
+    <Index>39</Index>
+    <RGB>#E3E3E3</RGB>
+   </Color>
+   <Color>
+    <Index>42</Index>
+    <RGB>#339933</RGB>
+   </Color>
+   <Color>
+    <Index>43</Index>
+    <RGB>#999933</RGB>
+   </Color>
+   <Color>
+    <Index>44</Index>
+    <RGB>#996633</RGB>
+   </Color>
+   <Color>
+    <Index>45</Index>
+    <RGB>#996666</RGB>
+   </Color>
+   <Color>
+    <Index>48</Index>
+    <RGB>#3333CC</RGB>
+   </Color>
+   <Color>
+    <Index>49</Index>
+    <RGB>#336666</RGB>
+   </Color>
+   <Color>
+    <Index>52</Index>
+    <RGB>#663300</RGB>
+   </Color>
+   <Color>
+    <Index>55</Index>
+    <RGB>#424242</RGB>
+   </Color>
+  </Colors>
+ </OfficeDocumentSettings>
+ <ExcelWorkbook xmlns="urn:schemas-microsoft-com:office:excel">
+  <WindowHeight>5923</WindowHeight>
+  <WindowWidth>16457</WindowWidth>
+  <WindowTopX>32767</WindowTopX>
+  <WindowTopY>32767</WindowTopY>
+  <RefModeR1C1/>
+  <ProtectStructure>False</ProtectStructure>
+  <ProtectWindows>False</ProtectWindows>
+ </ExcelWorkbook>
+ <Styles>
+  <Style ss:ID="Default" ss:Name="Normal">
+   <Alignment ss:Vertical="Bottom"/>
+   <Borders/>
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss"/>
+   <Interior/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s62">
+   <Alignment ss:Vertical="Bottom"/>
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss"/>
+  </Style>
+  <Style ss:ID="s63">
+   <Alignment ss:Vertical="Bottom"/>
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss" ss:Color="#FFFFFF"/>
+   <Interior ss:Color="#3333CC" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s64">
+   <Alignment ss:Vertical="Bottom"/>
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss" ss:Color="#CC99FF"/>
+   <Interior ss:Color="#000000" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s65">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Center"/>
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss"/>
+   <Interior/>
+  </Style>
+  <Style ss:ID="s66">
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss" ss:Color="#FFFFFF"/>
+   <Interior ss:Color="#3333CC" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s67">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Center" ss:WrapText="1"/>
+  </Style>
+  <Style ss:ID="s69">
+   <Alignment ss:Vertical="Bottom"/>
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss"/>
+   <Interior/>
+  </Style>
+  <Style ss:ID="s70">
+   <Alignment ss:Vertical="Bottom" ss:WrapText="1"/>
+  </Style>
+  <Style ss:ID="s71">
+   <Font ss:FontName="Arial" ss:Color="#FFFFFF"/>
+   <Interior ss:Color="#3333CC" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s72">
+   <Alignment ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Interior ss:Color="#FFFF00" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s73">
+   <Alignment ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Interior ss:Color="#FF0000" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s74">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Center" ss:WrapText="1"/>
+   <Interior ss:Color="#FF0000" ss:Pattern="Solid"/>
+  </Style>
+ </Styles>
+ <Worksheet ss:Name="trainings">
+  <Table ss:ExpandedColumnCount="4" ss:ExpandedRowCount="154" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s62" ss:DefaultColumnWidth="51"
+   ss:DefaultRowHeight="12.214285714285715">
+   <Column ss:StyleID="s63" ss:AutoFitWidth="0" ss:Width="163.71428571428572"/>
+   <Column ss:StyleID="s62" ss:Width="160.71428571428572"/>
+   <Column ss:StyleID="s62" ss:Width="1116"/>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s64">
+    <Cell><Data ss:Type="String">sysname</Data></Cell>
+    <Cell><Data ss:Type="String">content</Data></Cell>
+    <Cell><Data ss:Type="String">description</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s65">
+    <Cell ss:StyleID="s66"><Data ss:Type="String">technicians_can_drive_tank</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">坦克奥运会</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">“我从小就梦想驾驶坦克，但我不知道怎么驾驶！”这些课程结束后，小队将成为正式 4 人坦克乘员！</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s65">
+    <Cell ss:StyleID="s66"><Data ss:Type="String">can_drive_heli</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">妈妈，看，我成飞行员了！</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">直升机驾驶速成班。学完这些课程后，你大概率不会成为王牌飞行员，但至少可以学到飞行的基本知识！</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="15" ss:StyleID="s65">
+    <Cell ss:StyleID="s66"><Data ss:Type="String">smoke_grenade</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">烟幕弹</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">如何使用烟幕弹？这是本培训想要解决的问题。学习完成后小队可使用烟幕弹。</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s69">
+    <Cell ss:StyleID="s66"><Data ss:Type="String">heavy_smoke_grenade</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">高级烟幕战术</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">培训结束后，部队将能够用烟雾笼罩一切！烟雾弹的作用范围更大，持续时间更长。</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s69">
+    <Cell ss:StyleID="s66"><Data ss:Type="String">hand_grenade</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">手榴弹投掷</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">什么是手榴弹？如何使用手榴弹？以及为什么在拉开插销后，必须将手榴弹扔向敌人？所有这些问题在本课程都可以找到答案！学习完成后小队可使用手榴弹。</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s69">
+    <Cell ss:StyleID="s66"><Data ss:Type="String">emp_grenade</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">电磁脉冲装置</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">不是只有物理学家才能了解什么是电磁脉冲以及如何物尽其用！学习完该课程后，小队可以使用电磁脉冲手榴弹暂时瘫痪军团步兵和车辆。请注意！为避免设备损坏，你将无法继续担任前方空中管制员。</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s69">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">militia_quantity1</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">行动协调</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">协调！这是任何小队在战场上取胜的关键。良好的协调还能让你的小队规模加 1！</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s69">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">militia_quantity2</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">行动协调</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">高级战术课程，协调更棒，小队规模更大！小队人数增加 1。</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s69">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ammo_multiplier</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">举重运动员</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">稍微运动一番，你的战士就能携带更多弹药！</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s69">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">rpg_squad_quantity</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">行动协调</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">协调！这是任何小队在战场上取胜的关键。良好的协调还能让你的小队规模加 1！</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s69">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">marksmans_quantity</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">行动协调</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">协调！这是任何小队在战场上取胜的关键。良好的协调还能让你的小队规模加 1！</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s69">
+    <Cell ss:StyleID="s66"><Data ss:Type="String">heavy_squad_quantity</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">行动协调</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">协调！这是任何小队在战场上取胜的关键。良好的协调还能让你的小队规模加 1！</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s69">
+    <Cell ss:StyleID="s66"><Data ss:Type="String">can_disarm_mines</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">战斗工兵</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">如何在地雷爆炸前探测并拆除地雷？完成这项训练后，小队将永远不会不小心引爆敌人的地雷，并能拆除它们。</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s69">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">can_hack_robots</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">黑客课程</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">快速编程课程！帮助你入侵军团车辆！只有被电磁脉冲手榴弹暂时击毁的车辆才能被黑客攻击。被入侵的车辆不会受你控制，但会停止攻击你，并集火你的敌人。</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s69">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">can_explode_reactors</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">长脚的炸弹</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">将机器人的反应堆变成小型核弹？这是可以做到的！本课程会教小队如何在军团车辆上安放饵雷。只有被电磁脉冲手榴弹暂时击毁的军团车辆才能安放饵雷。</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="13.5" ss:StyleID="s69">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">can_set_ai_mines</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">埋设反步兵地雷</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">如何在不断手断脚的情况下埋设反步兵地雷。这里教授有关地雷的一切知识以及如何使用地雷！完成这项训练后，小队将永远不会不小心引爆敌人的地雷，并能放置反步兵地雷。</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s69">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">can_set_at_mines</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">埋设反坦克地雷</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">喜欢制造惊喜吗？有什么能比在行进途中埋设反坦克地雷更让敌人惊喜的？学完这门课程后，你的小队可埋设反坦克地雷，让敌人防不胜防！额外奖励：你的小队将永远不会不小心引爆任何类型的敌方地雷。</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s69">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">can_set_c4</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">破坏训练</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">如何正确埋设 C4！在炸毁之前，应该跑多快、跑多远？有关这些问题和远程引爆问题的答案在本课程中都能找到。</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s69">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">accelerated_aiming</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">枪林弹雨</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">当 10 秒内有 10 颗子弹击中你时，这可不好受。当 10 秒内有 11 颗子弹击中你时，你会更难受！本课程将教你如何提高射击速度，更快击伤敌人！学习完本课程后，作战单位的射速提高 10% </Data></Cell>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s69">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">body_armor</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">单位训练延伸 - 通用体能强化</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">整合原版防弹衣训练和强行军训练的效果：生命值 +50%，移动速度与跑动动作 +40%；脱战后 3 秒开始，每秒回复 8 点生命，直到回满。适用于 14 个常规可训练单位（步兵、坦克兵、车组、飞行员）。</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s69">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">run_faster</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">马拉松选手</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">你会跑步，但你能跑好吗？本课程将教你如何提高跑步能力。速度 +20%</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s69">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">hidden_observation</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">变色龙</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">对于生存专家来说，最重要的是隐藏和观察能力！本课程将教授这些能力。在观察模式下隐身 +20%（静止不动）</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s69">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">accelerated_deploy</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">武器爱好者</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">让武器成为你身体的一部分！闭着眼睛拆装武器！在战斗中比别人更快地使用武器！完成课程，掌握武器！武器部署速度 +20%</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s69">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">accelerated_vehicle_deploy</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">快速活动</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">喜欢你的战车吗？学习如何尽快让它进入战斗状态！车辆部署速度 +30%</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s69">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">increased_damage</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">无情杀手</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">了解敌人，高效杀敌！了解目标的弱点可增加对敌伤害！伤害 +10%</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s69">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">universal_atgm</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">钢鸟杀手</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">飞机让你烦恼吗？会妨碍你吃饭和睡觉，或者降低你的战斗力吗？本课程将让你永远摆脱烦人的飞机！学会通过便携式反坦克导弹系统发射防空导弹。</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s69">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">rpg_additional_ammo_type</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">火箭人</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">榴弹发射器有哪些类型的补给？如何正确使用？该瞄准哪里？点击什么才能杀死一个甚至两个敌人？学完本课程后，你将能够使用火箭推进榴弹和其他榴弹发射器，发射高爆弹药对付建筑物内的步兵。</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s69">
+    <Cell ss:StyleID="s66"><Data ss:Type="String">accelerated_mining_demining</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">闪电工兵</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">在不断手断脚的前提下加快扫雷速度！这门独特的课程由众多专家花费大量心血开发！排雷速度 + 30%</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s69">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">increased_vehicle_velocity</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">极限驾驶</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">极限驾驶课程能让你尽情发挥车辆的性能！车速 +20%</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s69">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">accelerated_vehicle_aiming</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">最佳炮手</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">“不要睡觉，炮手”！你经常听到这句话吗？学习完本课程后，那些对你说过这句话的人一定会咬牙切齿！车辆射速 +10%</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s69">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">accelerated_repairing</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">心灵手巧</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">要修车快还是效率高？为什么不能两者兼得？本课程可帮助你同时提高维修速度和效率！车辆维修速度 +30%</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="13.5" ss:StyleID="s69">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">foragers_ability</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">生存专家</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">你能在末世后的荒原中生存吗？你能在野外找到食物和水吗？学习求生者的技能，减少小队对中央补给的依赖！补给消耗 -20%</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s72"><Data ss:Type="String">additional_body_armor</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">更强装甲！</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">更高级的防弹衣穿戴训练。此训练将略微提升小队的耐打程度：生命值 +10%，速度 -5%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s72"><Data ss:Type="String">militia_machinegun_slot</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">机枪手训练</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">不觉得你的民兵部队火力还不够猛吗？经过此项训练，你的民兵小队将配备一名机枪手，定能让敌人头疼不已。 </Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s72"><Data ss:Type="String">additional_run_faster</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">强化型马拉松选手</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">你跑得不错，但能跑得更快吗？本课程将传授你高级跑步技巧：速度 +10%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s72"><Data ss:Type="String">emp_grenade_big</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">重型电磁脉冲装置</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">此训练将教导你的小队使用更先进、更重型的电磁脉冲装置。这些装置作用范围更大，效果更持久。 </Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s66"><Data ss:Type="String">technicians_vol</Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="String">志愿者</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">该小队希望成为新“强化士兵”计划的志愿者。它将失去所有其他训练，并可进行强化升级。&#10;&#10;使小队成员的护甲提高 300%。&#10;赋予冲向敌人并与他们进行近战的能力。</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s66"><Data ss:Type="String">rpg_vol</Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="String">志愿者</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">该小队希望成为新“强化士兵”计划的志愿者。它将失去所有其他训练，并可进行强化升级。&#10;&#10;使小队成员的护甲提高 300%。&#10;赋予冲向敌人并与他们进行近战的能力。</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s66"><Data ss:Type="String">marksmen_vol</Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="String">志愿者</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">该小队希望成为新“强化士兵”计划的志愿者。它将失去所有其他训练，并可进行强化升级。&#10;&#10;使小队成员的护甲提高 300%。&#10;赋予冲向敌人并与他们进行近战的能力。</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s66"><Data ss:Type="String">guerillas_vol</Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="String">志愿者</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">该小队希望成为新“强化士兵”计划的志愿者。它将失去所有其他训练，并可进行强化升级。&#10;&#10;使小队成员的护甲提高 300%。&#10;赋予冲向敌人并与他们进行近战的能力。</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s66"><Data ss:Type="String">hws_vol</Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="String">志愿者</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">该小队希望成为新“强化士兵”计划的志愿者。它将失去所有其他训练，并可进行强化升级。&#10;&#10;使小队成员的护甲提高 300%。&#10;赋予冲向敌人并与他们进行近战的能力。</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="13.5">
+    <Cell ss:StyleID="s66"><Data ss:Type="String">rangers_vol</Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="String">志愿者</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">该小队希望成为新“强化士兵”计划的志愿者。它将失去所有其他训练，并可进行强化升级。&#10;&#10;使小队成员的护甲提高 300%。&#10;赋予冲向敌人并与他们进行近战的能力。</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="13.5">
+    <Cell ss:StyleID="s66"><Data ss:Type="String">missile_vol</Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="String">志愿者</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">该小队希望成为新“强化士兵”计划的志愿者。它将失去所有其他训练，并可进行强化升级。&#10;&#10;使小队成员的护甲提高 300%。&#10;赋予冲向敌人并与他们进行近战的能力。</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="13.5">
+    <Cell ss:StyleID="s66"><Data ss:Type="String">engineers_vol</Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="String">志愿者</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">该小队希望成为新“强化士兵”计划的志愿者。它将失去所有其他训练，并可进行强化升级。&#10;&#10;使小队成员的护甲提高 300%。&#10;赋予冲向敌人并与他们进行近战的能力。</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s66"><Data ss:Type="String">snipers_vol</Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="String">志愿者</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">该小队希望成为新“强化士兵”计划的志愿者。它将失去所有其他训练，并可进行强化升级。&#10;&#10;使小队成员的护甲提高 300%。&#10;赋予冲向敌人并与他们进行近战的能力。</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+   </Row>
+  <Row ss:AutoFitHeight="0"><Cell><Data ss:Type="String">td09_troop_card_1_driver</Data></Cell><Cell><Data ss:Type="String">单位五卡1 - 全能驾驶</Data></Cell><Cell><Data ss:Type="String">全能驾驶（单位五卡 1）&#10;效果：可驾驶坦克与直升机；缩短车载武器点射间隔、加速维修、加速车载武器部署；可携带 C4 炸药。</Data></Cell></Row>
+<Row ss:AutoFitHeight="0"><Cell><Data ss:Type="String">td09_troop_card_2_tactics</Data></Cell><Cell><Data ss:Type="String">单位五卡2 - 战术技能</Data></Cell><Cell><Data ss:Type="String">战术技能（单位五卡 2）&#10;新增可用装备：烟幕弹、重型烟幕、破片手雷、电磁脉冲手雷、地雷、反坦克地雷、C4 炸药。&#10;获得：工程、黑客、定时爆破、加速排雷；地雷探测 10。</Data></Cell></Row>
+<Row ss:AutoFitHeight="0"><Cell><Data ss:Type="String">td09_troop_card_3_survival</Data></Cell><Cell><Data ss:Type="String">单位五卡3 - 体能生存</Data></Cell><Cell><Data ss:Type="String">体能生存（单位五卡 3）&#10;效果：生命值 ×1.5；移动速度 ×1.68；静止时被发现距离 ×0.8（更难被发现）；脱战 3 秒后每秒回复 8 点生命。</Data></Cell></Row>
+<Row ss:AutoFitHeight="0"><Cell><Data ss:Type="String">td09_troop_card_4_firepower</Data></Cell><Cell><Data ss:Type="String">单位五卡4 - 火力专精</Data></Cell><Cell><Data ss:Type="String">火力专精（单位五卡 4）&#10;效果：武器点射间隔缩短、武器伤害提高、武器部署加速、可用弹药种类增加；可携带 C4 炸药。</Data></Cell></Row>
+<Row ss:AutoFitHeight="0"><Cell><Data ss:Type="String">td09_troop_card_5_logistics</Data></Cell><Cell><Data ss:Type="String">单位五卡5 - 后勤协同</Data></Cell><Cell><Data ss:Type="String">后勤协同（单位五卡 5）&#10;效果：补给消耗 ×0.8；全部弹药携带量 ×1.5。</Data></Cell></Row>
+<Row ss:AutoFitHeight="0"><Cell><Data ss:Type="String">td09_troop_card_5_logistics_militia</Data></Cell><Cell><Data ss:Type="String">单位五卡5 - 后勤协同（民兵专属）</Data></Cell><Cell><Data ss:Type="String">后勤协同 · 民兵专属&#10;效果：民兵小队人数 8 → 12；补给消耗 ×0.8；全部弹药携带量 ×1.5。</Data></Cell></Row>
+<Row ss:AutoFitHeight="0"><Cell><Data ss:Type="String">td09_troop_card_5_logistics_rpg</Data></Cell><Cell><Data ss:Type="String">单位五卡5 - 后勤协同（RPG 小队专属）</Data></Cell><Cell><Data ss:Type="String">后勤协同 · RPG 小队专属&#10;效果：RPG 小队人数 4 → 6；补给消耗 ×0.8；全部弹药携带量 ×1.5。</Data></Cell></Row>
+<Row ss:AutoFitHeight="0"><Cell><Data ss:Type="String">td09_troop_card_5_logistics_marksmans</Data></Cell><Cell><Data ss:Type="String">单位五卡5 - 后勤协同（射手小队专属）</Data></Cell><Cell><Data ss:Type="String">后勤协同 · 射手小队专属&#10;效果：射手小队人数 2 → 3；补给消耗 ×0.8；全部弹药携带量 ×1.5。</Data></Cell></Row>
+<Row ss:AutoFitHeight="0"><Cell><Data ss:Type="String">td09_troop_card_5_logistics_heavy</Data></Cell><Cell><Data ss:Type="String">单位五卡5 - 后勤协同（重武器小队专属）</Data></Cell><Cell><Data ss:Type="String">后勤协同 · 重武器小队专属&#10;效果：重武器小队人数 3 → 5；补给消耗 ×0.8；全部弹药携带量 ×1.5。</Data></Cell></Row>
+<Row ss:AutoFitHeight="0"><Cell><Data ss:Type="String">td09_troop_card_5_logistics_preacher</Data></Cell><Cell><Data ss:Type="String">单位五卡5 - 后勤协同（传教士重武器小队专属）</Data></Cell><Cell><Data ss:Type="String">后勤协同 · 传教士重武器小队专属&#10;效果：传教士重武器小队人数 3 → 5；补给消耗 ×0.8；全部弹药携带量 ×1.5。</Data></Cell></Row>
+</Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Header x:Data="&amp;Я"/>
+    <Footer x:Data="Page &amp;С"/>
+    <PageMargins x:Bottom="0.984251969" x:Left="0.78740157499999996"
+     x:Right="0.78740157499999996" x:Top="0.984251969"/>
+   </PageSetup>
+   <Unsynced/>
+   <Print>
+    <ValidPrinterInfo/>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>600</VerticalResolution>
+    <Gridlines/>
+   </Print>
+   <Selected/>
+   <FreezePanes/>
+   <FrozenNoSplit/>
+   <SplitHorizontal>1</SplitHorizontal>
+   <TopRowBottomPane>1</TopRowBottomPane>
+   <SplitVertical>1</SplitVertical>
+   <LeftColumnRightPane>1</LeftColumnRightPane>
+   <ActivePane>0</ActivePane>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+    </Pane>
+    <Pane>
+     <Number>1</Number>
+    </Pane>
+    <Pane>
+     <Number>2</Number>
+    </Pane>
+    <Pane>
+     <Number>0</Number>
+     <ActiveRow>25</ActiveRow>
+     <ActiveCol>2</ActiveCol>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+</Workbook>

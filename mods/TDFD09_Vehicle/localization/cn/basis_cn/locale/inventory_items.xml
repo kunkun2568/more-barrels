@@ -1,0 +1,3463 @@
+<?xml version="1.0"?>
+<?mso-application progid="Excel.Sheet"?>
+<Workbook xmlns="urn:schemas-microsoft-com:office:spreadsheet"
+ xmlns:o="urn:schemas-microsoft-com:office:office"
+ xmlns:x="urn:schemas-microsoft-com:office:excel"
+ xmlns:ss="urn:schemas-microsoft-com:office:spreadsheet"
+ xmlns:html="http://www.w3.org/TR/REC-html40">
+ <DocumentProperties xmlns="urn:schemas-microsoft-com:office:office">
+  <Author>Camboja</Author>
+  <LastAuthor>Test</LastAuthor>
+  <Created>2006-02-15T06:15:25Z</Created>
+  <LastSaved>2025-03-19T16:21:01Z</LastSaved>
+  <Company>Home</Company>
+  <Version>16.00</Version>
+ </DocumentProperties>
+ <OfficeDocumentSettings xmlns="urn:schemas-microsoft-com:office:office">
+  <AllowPNG/>
+ </OfficeDocumentSettings>
+ <ExcelWorkbook xmlns="urn:schemas-microsoft-com:office:excel">
+  <WindowHeight>12146</WindowHeight>
+  <WindowWidth>32767</WindowWidth>
+  <WindowTopX>32767</WindowTopX>
+  <WindowTopY>32767</WindowTopY>
+  <RefModeR1C1/>
+  <ProtectStructure>False</ProtectStructure>
+  <ProtectWindows>False</ProtectWindows>
+ </ExcelWorkbook>
+ <Styles>
+  <Style ss:ID="Default" ss:Name="Normal">
+   <Alignment ss:Vertical="Bottom"/>
+   <Borders/>
+   <Font ss:FontName="Arial Cyr" x:CharSet="204"/>
+   <Interior/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s62">
+   <NumberFormat/>
+  </Style>
+  <Style ss:ID="s63">
+   <Interior/>
+   <NumberFormat/>
+  </Style>
+  <Style ss:ID="s64">
+   <Font ss:FontName="Arial Cyr" x:CharSet="204" ss:Color="#00CCFF"/>
+   <Interior ss:Color="#000080" ss:Pattern="Solid"/>
+   <NumberFormat/>
+  </Style>
+  <Style ss:ID="s65">
+   <Font ss:FontName="Arial Cyr" x:CharSet="204"/>
+   <Interior/>
+   <NumberFormat/>
+  </Style>
+  <Style ss:ID="s66">
+   <Interior ss:Color="#00B0F0" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s67">
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s68">
+   <Alignment ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s70">
+   <Interior ss:Color="#FFC000" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s71">
+   <Alignment ss:Vertical="Center"/>
+  </Style>
+  <Style ss:ID="s72">
+   <Alignment ss:Vertical="Bottom" ss:WrapText="1"/>
+  </Style>
+  <Style ss:ID="s73">
+   <Alignment ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Font ss:FontName="Arial Cyr" x:CharSet="204" ss:Color="#FF0000"/>
+  </Style>
+  <Style ss:ID="s74">
+   <Interior ss:Color="#0070C0" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s75">
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss" ss:Color="#000000"/>
+   <Interior ss:Color="#3366FF" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s76">
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss" ss:Color="#000000"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s77">
+   <Interior ss:Color="#7030A0" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s78">
+   <Alignment ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Interior ss:Color="#7030A0" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s79">
+   <Interior ss:Color="#92D050" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s80">
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss"/>
+   <Interior ss:Color="#92D050" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s81">
+   <Interior ss:Color="#FFE699" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s82">
+   <Font ss:FontName="Arial Cyr" x:CharSet="204" ss:Color="#FF0000"/>
+  </Style>
+  <Style ss:ID="s83">
+   <Font ss:FontName="Arial Cyr" x:CharSet="204" ss:Color="#C0C0C0"/>
+   <Interior ss:Color="#A6A6A6" ss:Pattern="Solid"/>
+   <NumberFormat/>
+  </Style>
+  <Style ss:ID="s84">
+   <Font ss:FontName="Arial Cyr" x:CharSet="204" ss:Color="#C0C0C0"/>
+   <Interior/>
+   <NumberFormat/>
+  </Style>
+  <Style ss:ID="s85">
+   <Font ss:FontName="Arial Cyr" x:CharSet="204" ss:Color="#C0C0C0"/>
+  </Style>
+  <Style ss:ID="s86">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat ss:Format="@"/>
+  </Style>
+  <Style ss:ID="s87">
+   <Alignment ss:Vertical="Center" ss:WrapText="1"/>
+  </Style>
+  <Style ss:ID="s88">
+   <Interior ss:Color="#000000" ss:Pattern="Solid"/>
+   <NumberFormat/>
+  </Style>
+  <Style ss:ID="s89">
+   <Font ss:FontName="Arial Cyr" x:CharSet="204" ss:Color="#FFFFFF"/>
+   <Interior ss:Color="#000000" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s90">
+   <Interior ss:Color="#000000" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s91">
+   <Alignment ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Interior ss:Color="#000000" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s92">
+   <Interior ss:Color="#FF0000" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s93">
+   <Alignment ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Font ss:FontName="Arial Cyr"/>
+  </Style>
+  <Style ss:ID="s94">
+   <Alignment ss:Vertical="Bottom" ss:WrapText="1"/>
+   <NumberFormat/>
+  </Style>
+  <Style ss:ID="s95">
+   <Alignment ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Font ss:FontName="Arial Cyr"/>
+   <Interior ss:Color="#FFE699" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s96">
+   <Font ss:FontName="Arial Cyr" x:CharSet="204" ss:Color="#969696"/>
+   <Interior ss:Color="#BFBFBF" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s97">
+   <Font ss:FontName="Arial Cyr" x:CharSet="204" ss:Color="#969696"/>
+  </Style>
+  <Style ss:ID="s98">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Bottom"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+   <NumberFormat ss:Format="@"/>
+  </Style>
+  <Style ss:ID="s99">
+   <Alignment ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss"/>
+   <Interior ss:Color="#FF0000" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s100">
+   <Alignment ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="2"
+     ss:Color="#CCCCCC"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="2"
+     ss:Color="#CCCCCC"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="2"
+     ss:Color="#CCCCCC"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="2"
+     ss:Color="#CCCCCC"/>
+   </Borders>
+   <Font ss:FontName="Arial Cyr"/>
+  </Style>
+  <Style ss:ID="s101">
+   <Alignment ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="2"
+     ss:Color="#CCCCCC"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="2"
+     ss:Color="#CCCCCC"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="2"
+     ss:Color="#CCCCCC"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="2"
+     ss:Color="#CCCCCC"/>
+   </Borders>
+   <Font ss:FontName="Arial Cyr"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s102">
+   <Interior ss:Color="#FFFF00" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s103">
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss" ss:Color="#000000"/>
+   <Interior ss:Color="#FFFF00" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s104">
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss" ss:Color="#000000"/>
+   <Interior ss:Color="#FF0000" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s105">
+   <Alignment ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Interior ss:Color="#FF0000" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s106">
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss" ss:Color="#000000"/>
+  </Style>
+  <Style ss:ID="s107">
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss"/>
+   <Interior ss:Color="#FFE699" ss:Pattern="Solid"/>
+  </Style>
+ </Styles>
+ <Worksheet ss:Name="Описание типов боксов">
+  <Table ss:ExpandedColumnCount="8" ss:ExpandedRowCount="452" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s62" ss:DefaultColumnWidth="51"
+   ss:DefaultRowHeight="12.535714285714285">
+   <Column ss:StyleID="s62" ss:Width="190.71428571428572"/>
+   <Column ss:StyleID="s63" ss:Width="228.85714285714283"/>
+   <Column ss:StyleID="s63" ss:Width="178.71428571428572"/>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s64">
+    <Cell><Data ss:Type="String">sysname</Data></Cell>
+    <Cell><Data ss:Type="String">content</Data></Cell>
+    <Cell><Data ss:Type="String">description</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s65">
+    <Cell ss:StyleID="s66"><Data ss:Type="String">mount_slot_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">重机枪枪架槽位</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">在末世中，多点火力从来不是坏事。这款 .50 口径机枪尤其出色，稍后可替换为其他任意车载枪械。</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s65">
+    <Cell ss:StyleID="s66"><Data ss:Type="String">tow_slot_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">布拉德利陶式 ATGM 发射器</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">武器威力越大，破坏力越强。装备陶式反坦克导弹发射器后，可有效打击任何地面车辆。 </Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s65">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">spdr_rocket_slot_item</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">多管火箭炮系统槽位</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">增加槽位，为蜘蛛装备一对多管火箭炮系统发射器，可搭载空射火箭，使其成为对抗密集敌军步兵和轻型装甲车辆的有效武器。之后可更换为反坦克或防空导弹发射器。&#10;&#10;射程：120</Data></Cell>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">增加槽位，提供对抗密集敌军步兵和轻型装甲车辆的有效武器。</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s65">
+    <Cell ss:StyleID="Default"><Data ss:Type="String">lgn_platform_missile_slot_item</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">多管火箭炮系统槽位</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">增加槽位，为猎人运载平台装备一个多管火箭炮系统发射器，可搭载空射火箭，增强其对抗密集敌军步兵和轻型装甲车辆的能力。之后可更换为反坦克或防空导弹发射器。&#10;&#10;射程：120</Data></Cell>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">增加槽位，提供对抗密集敌军步兵和轻型装甲车辆的有效武器。</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s65">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">lgn_platform_light_mg_slot_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">枪架槽位</Data></Cell>
+    <Cell ss:StyleID="s73"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s65">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">lgn_platform_light_cannon_slot_item</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">安装 25 毫米加农炮塔的轻型加农炮槽位</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">增加槽位和武器。</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s65">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">lgn_platform_heavy_cannon_slot_item</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">双联轻型等离子炮重炮槽位</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">增加槽位和武器。</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s65">
+    <Cell ss:StyleID="s66"><Data ss:Type="String">pass_trailer_cannon_slot_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">装备 25 毫米加农炮塔的轻型加农炮槽位</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">在装甲运载拖车上配备轻型加农炮塔，与其他武器形成强大火力网。后期可将 25 毫米加农炮替换为其他轻型类型。</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s65">
+    <Cell ss:StyleID="s66"><Data ss:Type="String">heavy_platform_howitzer_slot_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">重型加农炮和榴弹炮槽位</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">将重型加农炮槽位升级为重型加农炮和榴弹炮槽位后，可在重型平台上部署 155 毫米榴弹炮。火炮支援，永不嫌多。&#10;&#10;升级后，仍然可以装载非榴弹炮重型加农炮。</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s66"><Data ss:Type="String">light_platform_howitzer_slot_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">轻型加农炮和榴弹炮槽位</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">将轻型加农炮槽位升级为轻型加农炮和榴弹炮槽位后，可在轻型平台上部署 105 毫米榴弹炮。火炮支援，永不嫌多。&#10;&#10;升级后，仍然可以装载非榴弹炮轻型加农炮。&#10;</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s66"><Data ss:Type="String">junk_armor_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">通用废料装甲</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">在没有更优选择的情况下，废料装甲能略微提升对各类伤害的防护能力。但同时重量会增加，带来不利因素：动态特性和越野能力下降、油耗增加。</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s74"><Data ss:Type="String">res_guntruck_steel_armor_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">武装改装车的钢铁装甲</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">略优于废料装甲，能提升对各类伤害的防护能力。同样重量更大，负面影响动态特性、越野能力和油耗。</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s74"><Data ss:Type="String">res_van_steel_armor_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">货车钢铁装甲</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">略优于废料装甲，能提升对各类伤害的防护能力。同样重量更大，负面影响动态特性、越野能力和油耗。</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s74"><Data ss:Type="String">pass_trailer_steel_armor_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">客运拖车钢铁装甲</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">除了重量问题及其带来的种种不便外，能显著提升对各类伤害的防护能力。</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s74"><Data ss:Type="String">pass_trailer_cage_steel_armor_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">客运拖车钢铁格栅装甲</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">反抗运动组织最重的装甲。在钢板顶部焊接了钢铁格栅，不仅能显著提升对各类伤害的防护能力，而且这种简单巧妙的举措是非常有效的防护手段，可进一步提升对破甲弹，尤其是能量弹（如等离子弹）的防护能力。</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s74"><Data ss:Type="String">heavy_platform_steel_armor_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">重型平台钢铁装甲</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">除了重量问题及其带来的种种不便外，能显著提升对各类伤害的防护能力。</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s74"><Data ss:Type="String">heavy_platform_cage_steel_armor_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">重型平台钢铁格栅装甲</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">反抗运动组织最重的装甲。在钢板顶部焊接了钢铁格栅，不仅能显著提升对各类伤害的防护能力，而且这种简单巧妙的举措是非常有效的防护手段，可进一步提升对破甲弹，尤其是能量弹（如等离子弹）的防护能力。</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s74"><Data ss:Type="String">res_truck_steel_armor_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">大型牵引车钢铁装甲</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">除了重量问题及其带来的种种不便外，能显著提升对各类伤害的防护能力。</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s74"><Data ss:Type="String">res_truck_cage_steel_armor_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">大型牵引车钢铁格栅装甲</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">反抗运动组织最重的装甲。在钢板顶部焊接了钢铁格栅，不仅能显著提升对各类伤害的防护能力，而且这种简单巧妙的举措是非常有效的防护手段，可进一步提升对破甲弹，尤其是能量弹（如等离子弹）的防护能力。</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s74"><Data ss:Type="String">hamvee_steel_armor_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">悍马钢铁装甲</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">略优于废料装甲，能提升对各类伤害的防护能力。同样重量更大，负面影响动态特性、越野能力和油耗。</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s74"><Data ss:Type="String">hamvee_cartel_armor_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">悍马卡特尔装甲</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">卡特尔装甲被认为是此类车辆的最佳选择。但它也有缺点：最大速度、机动性和越野能力显著下降，油耗增加。</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s74"><Data ss:Type="String">truck_cartel_armor_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">卡车卡特尔装甲</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">卡特尔装甲被认为是此类车辆的最佳选择。但它也有缺点：最大速度、机动性和越野能力显著下降，油耗增加。&#10;加装在民用轻型卡车上时，车辆变身为部队专用装甲车厢。在车厢内移动的战士可通过装甲上的特殊孔洞射击。</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s75"><Data ss:Type="String">fnd_bradley_blocks_armor_item</Data></Cell>
+    <Cell ss:StyleID="s76"><Data ss:Type="String">布拉德利爆炸反应装甲</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">对抗破甲弹的最佳装甲，对能量弹也有良好防御效果。</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s75"><Data ss:Type="String">fnd_bradley_ceramic_armor_item</Data></Cell>
+    <Cell ss:StyleID="s76"><Data ss:Type="String">布拉德利陶瓷装甲</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">结合了传统格栅装甲和陶瓷板。对抗能量弹的最佳装甲，对破甲弹也具有极佳防御效果。然而，除了重量优势外，对于其他类型的伤害，其防护效果甚至不如废料装甲。&#10;</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s75"><Data ss:Type="String">fnd_bradley_carbon_armor_item</Data></Cell>
+    <Cell ss:StyleID="s76"><Data ss:Type="String">布拉德利碳纤维装甲</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">创始人技术最先进的装甲。轻便，能显著提升对几乎所有类型伤害的防护能力，但遗憾的是，对能量武器的防护不足。遇到装备等离子武器的军团部队时，这可能成为致命的弱点。&#10;</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s75"><Data ss:Type="String">fnd_abrams_ceramic_armor_item</Data></Cell>
+    <Cell ss:StyleID="s76"><Data ss:Type="String">艾布拉姆斯陶瓷装甲</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">结合了传统格栅装甲和陶瓷板。对抗能量弹和破甲弹的最佳装甲。然而，除了重量优势外，对于其他类型的伤害，其防护效果甚至不如废料装甲。</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s75"><Data ss:Type="String">fnd_abrams_carbon_armor_item</Data></Cell>
+    <Cell ss:StyleID="s76"><Data ss:Type="String">艾布拉姆斯碳纤维装甲</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">创始人技术最先进的装甲。轻便，能显著提升对几乎所有类型伤害的防护能力，但遗憾的是，对能量武器的防护不足。遇到装备等离子武器的军团部队时，这可能成为致命的弱点。</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s75"><Data ss:Type="String">dozer_steel_armor_item</Data></Cell>
+    <Cell ss:StyleID="s76"><Data ss:Type="String">推土机钢铁装甲</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">除了重量问题及其带来的种种不便外，能显著提升对各类伤害的防护能力。</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s75"><Data ss:Type="String">dozer_cage_steel_armor_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">推土机钢铁格栅装甲</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">反抗运动组织最重的装甲。在钢板顶部焊接了钢铁格栅，不仅能显著提升对各类伤害的防护能力，而且这种简单巧妙的举措是非常有效的防护手段，可进一步提升对破甲弹，尤其是能量弹（如等离子弹）的防护能力。</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s75"><Data ss:Type="String">fnd_stryker_carbon_armor_item</Data></Cell>
+    <Cell ss:StyleID="s76"><Data ss:Type="String">史崔克碳纤维装甲</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">创始人技术最先进的装甲。轻便，能显著提升对几乎所有类型伤害的防护能力，但遗憾的是，对能量武器的防护不足。遇到装备等离子武器的军团部队时，这可能成为致命的弱点。</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s75"><Data ss:Type="String">fnd_stryker_ceramic_armor_item</Data></Cell>
+    <Cell ss:StyleID="s76"><Data ss:Type="String">史崔克陶瓷装甲</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">结合了传统格栅装甲和陶瓷板。对抗能量弹和破甲弹的最佳装甲。然而，除了重量优势外，对于其他类型的伤害，其防护效果甚至不如废料装甲。</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s75"><Data ss:Type="String">m113_carbon_armor_item</Data></Cell>
+    <Cell ss:StyleID="s76"><Data ss:Type="String">M113 碳纤维装甲</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">创始人技术最先进的装甲。轻便，能显著提升对几乎所有类型伤害的防护能力，但遗憾的是，对能量武器的防护不足。遇到装备等离子武器的军团部队时，这可能成为致命的弱点。</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s63">
+    <Cell ss:StyleID="s75"><Data ss:Type="String">m113_ceramic_armor_item</Data></Cell>
+    <Cell ss:StyleID="s76"><Data ss:Type="String">M113 陶瓷装甲</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">结合了传统格栅装甲和陶瓷板。对抗能量弹和破甲弹的最佳装甲。然而，除了重量优势外，对于其他类型的伤害，其防护效果甚至不如废料装甲。</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s63">
+    <Cell ss:StyleID="s75"><Data ss:Type="String">abrams_active_protection_system_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">艾布拉姆斯主动防护系统</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">过去遗留的罕见军事神器。可击落靠近的反坦克火箭弹和导弹。&#10;&#10;在炮塔180度的正面射界内摧毁飞行抛射体。&#10;&#10;自动发射。</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s63">
+    <Cell ss:StyleID="s75"><Data ss:Type="String">abrams_smoke_gl_item</Data></Cell>
+    <Cell ss:StyleID="s76"><Data ss:Type="String">艾布拉姆斯烟雾弹发射器</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">两具六管烟雾弹发射器，原先由工厂预装，但现在需要自行改装到坦克上。</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s63">
+    <Cell ss:StyleID="s66"><Data ss:Type="String">res_guntruck_smoke_gl_item</Data></Cell>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">武装改装车烟雾弹发射器</Data></Cell>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">武装改装车上的车载烟雾弹发射器。</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s63">
+    <Cell ss:StyleID="s66"><Data ss:Type="String">res_heavy_platform_smoke_gl_item</Data></Cell>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">重型平台烟雾弹发射器</Data></Cell>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">装载在重型平台上的烟雾弹发射器。</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s66"><Data ss:Type="String">res_light_platform_smoke_gl_item</Data></Cell>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">轻型平台烟雾弹发射器</Data></Cell>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">装载在轻型平台上的烟雾弹发射器。</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="Default"><Data ss:Type="String">lgn_platform_hc_smoke_gl_item</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">烟雾弹发射器</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">用于布置烟幕。&#10;透过烟雾射击时，所有作战单位的射击精准度和射速都会降低。</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">透过烟雾射击时，所有作战单位的射击精准度和射速都会降低。</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="Default"><Data ss:Type="String">lgn_platform_hunter_smoke_gl_item</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">烟雾弹发射器</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">用于布置烟幕。&#10;透过烟雾射击时，所有作战单位的射击精准度和射速都会降低。</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">透过烟雾射击时，所有作战单位的射击精准度和射速都会降低。</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="Default"><Data ss:Type="String">lgn_tank_smoke_gl_item</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">烟雾弹发射器</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">用于布置烟幕。&#10;透过烟雾射击时，所有作战单位的射击精准度和射速都会降低。</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">透过烟雾射击时，所有作战单位的射击精准度和射速都会降低。</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s77"/>
+    <Cell ss:StyleID="s77"/>
+    <Cell ss:StyleID="s78"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">res_guntruck_engine_upgrade_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">武装改装车发动机增压升级</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">在末日世界，速度就是生命。让您的钢铁战友发挥最大潜能。&#10;&#10;最大速度和加速度 +10%</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">res_van_engine_upgrade_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">货车发动机增压升级</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">在末日世界，速度就是生命。让您的钢铁战友发挥最大潜能。&#10;&#10;最大速度和加速度 +10%</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">res_truck_engine_upgrade_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">大型牵引车发动机增压升级</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">在末日世界，速度就是生命。让您的钢铁战友发挥最大潜能。&#10;&#10;最大速度和加速度 +10%</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">dozer_engine_upgrade_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">推土机发动机增压升级</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">在末日世界，速度就是生命。让您的钢铁战友发挥最大潜能。&#10;&#10;最大速度和加速度 +10%</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">truck_engine_upgrade_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">卡车发动机增压升级</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">在末日世界，速度就是生命。让您的钢铁战友发挥最大潜能。&#10;&#10;最大速度和加速度 +10%</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">stryker_engine_upgrade_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">史崔克发动机增压升级</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">在末日世界，速度就是生命。让您的钢铁战友发挥最大潜能。&#10;&#10;最大速度和加速度 +10%</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">hamvee_engine_upgrade_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">悍马发动机增压升级</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">在末日世界，速度就是生命。让您的钢铁战友发挥最大潜能。&#10;&#10;最大速度和加速度 +10%</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">hemtt_engine_upgrade_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">HEMTT 发动机增压升级</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">在末日世界，速度就是生命。让您的钢铁战友发挥最大潜能。&#10;&#10;最大速度和加速度 +10%</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">himars_engine_upgrade_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">火箭炮系统发动机增压升级</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">在末日世界，速度就是生命。让您的钢铁战友发挥最大潜能。&#10;&#10;最大速度和加速度 +10%</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">bradley_engine_upgrade_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">布拉德利 IFV 发动机增压升级</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">在末日世界，速度就是生命。让您的钢铁战友发挥最大潜能。&#10;&#10;最大速度和加速度 +10%</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">abrams_engine_upgrade_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">艾布拉姆斯坦克发动机增压升级</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">在末日世界，速度就是生命。让您的钢铁战友发挥最大潜能。&#10;&#10;最大速度和加速度 +10%</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">m113_engine_upgrade_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">М113 APC 发动机增压升级</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">在末日世界，速度就是生命。让您的钢铁战友发挥最大潜能。&#10;&#10;最大速度和加速度 +10%</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">m109_engine_upgrade_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">M109 SPH 发动机增压升级</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">在末日世界，速度就是生命。让您的钢铁战友发挥最大潜能。&#10;&#10;最大速度和加速度 +10%</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s77"/>
+    <Cell ss:StyleID="s77"/>
+    <Cell ss:StyleID="s77"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">res_guntruck_engine_efficiency_upgrade_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">武装改装车发动机效率升级</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">发动机是车辆的心脏。若能高效运转，效果尤其出色。&#10;&#10;燃料补给和油耗 - 20%</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">res_van_engine_efficiency_upgrade_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">货车发动机效率升级</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">发动机是车辆的心脏。若能高效运转，效果尤其出色。&#10;&#10;燃料补给和油耗 - 20%</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">res_truck_engine_efficiency_upgrade_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">大型牵引车发动机效率升级</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">发动机是车辆的心脏。若能高效运转，效果尤其出色。&#10;&#10;燃料补给和油耗 - 20%</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">dozer_engine_efficiency_upgrade_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">推土机发动机效率升级</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">发动机是车辆的心脏。若能高效运转，效果尤其出色。&#10;&#10;燃料补给和油耗 - 20%</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">truck_engine_efficiency_upgrade_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">卡车发动机效率升级</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">发动机是车辆的心脏。若能高效运转，效果尤其出色。&#10;&#10;燃料补给和油耗 - 20%</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">stryker_engine_efficiency_upgrade_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">史崔克发动机效率升级</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">发动机是车辆的心脏。若能高效运转，效果尤其出色。&#10;&#10;燃料补给和油耗 - 20%</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">hamvee_engine_efficiency_upgrade_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">悍马发动机效率升级</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">发动机是车辆的心脏。若能高效运转，效果尤其出色。&#10;&#10;燃料补给和油耗 - 20%</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">hemtt_engine_efficiency_upgrade_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">HEMTT 发动机效率升级</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">发动机是车辆的心脏。若能高效运转，效果尤其出色。&#10;&#10;燃料补给和油耗 - 20%</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">himars_engine_efficiency_upgrade_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">火箭炮系统发动机效率升级</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">发动机是车辆的心脏。若能高效运转，效果尤其出色。&#10;&#10;燃料补给和油耗 - 20%</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">bradley_engine_efficiency_upgrade_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">布拉德利 IFV 发动机效率升级</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">发动机是车辆的心脏。若能高效运转，效果尤其出色。&#10;&#10;燃料补给和油耗 - 20%</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">abrams_engine_efficiency_upgrade_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">艾布拉姆斯坦克发动机效率升级</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">发动机是车辆的心脏。若能高效运转，效果尤其出色。&#10;&#10;燃料补给和油耗 - 20%</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">m113_engine_efficiency_upgrade_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">М113 APC 发动机效率升级</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">发动机是车辆的心脏。若能高效运转，效果尤其出色。&#10;&#10;燃料补给和油耗 - 20%</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">m109_engine_efficiency_upgrade_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">M109 SPH 发动机效率升级</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">发动机是车辆的心脏。若能高效运转，效果尤其出色。&#10;&#10;燃料补给和油耗 - 20%</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s77"/>
+    <Cell ss:StyleID="s77"/>
+    <Cell ss:StyleID="s78"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s79"><Data ss:Type="String">mounted_atgm_launcher_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">车载 ATGM 发射器</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">理想反坦克武器，射程远，杀伤力大。可有效打击所有地面车辆。相比便携式反坦克制导导弹，速度更快，射程更远。但由于采用半自动控制，命中概率更低。&#10;&#10;射程：200&#10;槽位：炮架</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s80"><Data ss:Type="String">mounted_recoilless_gun_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">车载无后坐力炮</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">通用反坦克和反步兵武器，配备强大的高能破甲弹和高爆弹。火箭推进榴弹威力和射程不足时，无后坐力炮是最佳选择。&#10;&#10;射程：120&#10;槽位：炮架</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s80"><Data ss:Type="String">mounted_plasma_recoilless_gun_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">车载等离子无后坐力炮</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">近乎完美的反坦克武器，其突防能力与反坦克导弹相当。唯一不足是缺乏跟导弹一样的制导系统。此外，等离子无后坐力炮的弹药量远大于反坦克导弹系统，但……明显少于传统无后坐力炮。&#10;&#10;另一个显著缺点是，与传统无后坐力炮相比，对步兵的杀伤力显著降低。因此，不会作为自动发射武器，用于对付步兵（包括建筑内的步兵）。&#10;&#10;射程：120&#10;槽位：炮架</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s80"><Data ss:Type="String">mounted_minigun_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">车载米尼岗机枪</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">虽然米尼岗机枪杀伤力低于 50 口径重机枪，但火力输出十分密集，几乎让敌人无处可藏。对付未掩护的步兵效果极佳。&#10;&#10;射程：100&#10;槽位：遥控枪架</Data></Cell>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">虽然杀伤力不及 50 口径机枪，但火力输出十分密集，几乎让敌人无处可藏。</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s80"><Data ss:Type="String">mounted_gl_mk19_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">车载 40 毫米榴弹发射器</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">打击轻型车辆效果不佳，但对成群步兵十分有效。精准度较低，但以低抛物线轨迹射击，能击中其他武器难以触及的目标。&#10;&#10;射程：100&#10;槽位：遥控枪架</Data></Cell>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">打击成群步兵十分有效。虽然精准度欠佳，但能以低抛物线轨迹射击。&#10;</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s79"><Data ss:Type="String">mounted_plasma_hmg_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">车载等离子重机枪</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">结合了等离子武器的威力和机枪的射速。但代价是射击距离大大缩短。与其他等离子武器一样，其弹药无法穿透障碍物继续飞行。&#10;&#10;射程：100&#10;槽位：遥控枪架</Data></Cell>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">结合了等离子武器的威力和机枪的射速，但射程较短。</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s81"><Data ss:Type="String">light_platform_howitzer_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">105 毫米轻型加农榴弹炮</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">与 155 毫米榴弹炮相比，其杀伤力较小，但射速较高。射程也小于其“大哥”。移动后，为了发起攻击，平台需用数个支架稳固固定，这在一定程度上延长首次射击准备时间。&#10;&#10;优点是安装后，单位不会划为炮兵类别，这意味着您可以在执行任务期间，随时请求这种轻型榴弹炮增援。&#10;&#10;射程：250&#10;槽位：轻型加农炮和榴弹炮</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s81"><Data ss:Type="String">light_rotary_cannon_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">20 毫米轻型转管式加农炮</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">对任何轻型车辆和步兵而言都是噩梦。可连发 20 毫米炮弹。虽然射速大幅提高，但与 25 毫米弹药相比，其杀伤力和穿透力有所降低。&#10;&#10;射程：120&#10;槽位：轻型加农炮</Data></Cell>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">虽然射速大幅提高，但与 25 毫米弹药相比，杀伤力和穿透力有所降低。</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s81"><Data ss:Type="String">light_plasma_cannon_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">轻型等离子炮</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">火力与射速的完美结合。打击轻型车辆极为有效，打击步兵效果略差。&#10;&#10;射程：110&#10;槽位：轻型加农炮</Data></Cell>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">火力与射速的完美结合，但射程较短。</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s75"><Data ss:Type="String">heavy_platform_howitzer_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">155 毫米重型加农榴弹炮</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">最强大的高爆武器，能够在最大射程内摧毁任何防御工事。移动后，为了发起攻击，平台需用数个支架稳固固定，这在一定程度上延长首次射击准备时间。&#10;&#10;安装后，单位会划为炮兵类别。&#10;&#10;射程：400&#10;槽位：重型加农炮和榴弹炮</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s75"><Data ss:Type="String">heavy_twinplasma_cannon_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">双联轻型等离子炮</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">射速高，充能能力良好，射程较短。可（主要从侧面和后方）有效打击坦克，但需要比平时更靠近目标。&#10;&#10;射程：110&#10;槽位：重型加农炮</Data></Cell>
+    <Cell ss:StyleID="s82"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s63">
+    <Cell ss:StyleID="s75"><Data ss:Type="String">heavy_plasma_cannon_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">重型等离子炮</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">这门炮凝聚了等离子武器的全部威力。&#10;&#10;射程：120&#10;槽位：重型加农炮</Data></Cell>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">这门炮凝聚了等离子武器的全部威力。</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s83">
+    <Cell ss:StyleID="s75"><Data ss:Type="String">heavy_rotary_cannon_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">30 毫米重型转管式加农炮</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">与等离子炮相比，射击威力有所下降，但火力密度却大幅提高。在该武器加持下，作战单位变成移动绞肉机，可以消灭步兵以及轻型装甲车辆。&#10;&#10;射程：120&#10;槽位：重型加农炮</Data></Cell>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">与等离子炮相比，射击威力有所下降，但火力密度却大幅提高。 </Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s75"><Data ss:Type="String">heavy_railcannon_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">轨道加农炮</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">终极武器，能够摧毁途中任何车辆。装弹速度非常慢，无法攻击步兵等小型目标。弹药量较少，因此最好附近有补给车辆。&#10;&#10;射程：120&#10;槽位：重型加农炮</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">spdr_atgm_launcher_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">反坦克导弹发射器</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">反坦克导弹发射器。&#10;&#10;射程：200&#10;槽位：火箭炮系统</Data></Cell>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">反坦克导弹发射器。&#10;需要安装在火箭炮系统槽位上</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">spdr_stinger_launcher_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">防空导弹发射器</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">地空导弹发射器。防空效果极佳。&#10;&#10;射程：200&#10;槽位：火箭炮系统</Data></Cell>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">地空导弹发射器。&#10;需要安装在火箭炮系统槽位上</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s84">
+    <Cell ss:StyleID="Default"><Data ss:Type="String">lgn_artillery_rotary_cannon_item</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">榴弹旋转等离子炮</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">射速远高于基础火炮，但射程和威力稍逊。&#10;&#10;射程：250&#10;槽位：榴弹炮</Data></Cell>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">射速远高于基础火炮，但射程和威力稍逊。</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="Default"><Data ss:Type="String">lgn_tank_cannon_item</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">重型 155 毫米加农炮</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">威力最大的高爆武器，能摧毁任何防御工事。与重型等离子炮相比，精准度和弹药量稍逊。&#10;&#10;射程：120&#10;槽位：坦克重型加农炮</Data></Cell>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">威力最大的高爆武器，能摧毁任何防御工事。</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s77"/>
+    <Cell ss:StyleID="s77"/>
+    <Cell ss:StyleID="s78"/>
+    <Cell ss:StyleID="s85"/>
+    <Cell ss:StyleID="s85"/>
+    <Cell ss:StyleID="s85"/>
+    <Cell ss:StyleID="s85"/>
+    <Cell ss:StyleID="s85"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s63">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">inf_m4_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">M4 突击步枪</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">创始人主要且最高广泛使用的武器。火力相对较小，但仍可有效打击血肉之躯的步兵。打击军团步兵效果欠佳。&#10;&#10;射程：80&#10;槽位：突击步枪</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s84">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">inf_NGSW-R_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">NGSW-R 高级突击步枪</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">美军最后一批“遗产”，创始人和军团使用的武器之一。&#10;&#10;射程：80&#10;槽位：突击步枪</Data></Cell>
+    <Cell ss:StyleID="s82"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s84">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">inf_plasma_rifle_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">等离子突击步枪</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">火力增强但射程缩短，因此这款步枪在对抗步兵的同时，也能有效打击轻型车辆，属于均衡型武器。&#10;&#10;射程：60&#10;槽位：突击步枪</Data></Cell>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">火力增强但射程缩短，因此这款步枪并不局限于对抗步兵，属于均衡型武器。</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s84">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">inf_rpg7_item</Data></Cell>
+    <Cell ss:StyleID="s86"><Data ss:Type="String">RPG-7 火箭筒</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">人类历史上最流行的火箭发射器之一。其射程不是很远，但在同级别武器中弹药储存量最大。&#10;&#10;射程：80&#10;槽位：火箭推进榴弹</Data></Cell>
+    <Cell ss:StyleID="s85"/>
+    <Cell ss:StyleID="s85"/>
+    <Cell ss:StyleID="s85"/>
+    <Cell ss:StyleID="s85"/>
+    <Cell ss:StyleID="s85"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s63">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">inf_smaw_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">SMAW 火箭发射器</Data></Cell>
+    <Cell ss:StyleID="s87"><Data ss:Type="String">不仅射程更远，瞄准镜也更加先进，即使经验不足的小队也能较为精准地射击。&#10;&#10;射程：90&#10;槽位：火箭推进榴弹</Data></Cell>
+    <Cell ss:StyleID="s82"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s84">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">inf_fmg172_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">SRAW 火箭发射器</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">这款榴弹发射器可谓是梦想成真之作，不仅拥有制导火箭弹，还能造成更大伤害。然而，代价是弹药量显著减少。&#10;&#10;射程：80&#10;槽位：火箭推进榴弹</Data></Cell>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">配备制导火箭弹，伤害提升，但代价是弹药储备减少。</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s88">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">inf_barret_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">M99 .50 口径狙击步枪</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">在审判日前，这款狙击步枪同类中堪称最强大。射程远、火力强、穿透力出众，不过射速却远低于其“小弟”M2010。&#10;&#10;射程：120&#10;槽位：狙击步枪</Data></Cell>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">射程远、火力强、穿透力出众，但射速较慢。</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">inf_laser_sniper_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">激光狙击步枪</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">这支武器的火力无与伦比。然而装填时间过长，使得其基本上与最有力竞争对手 M99 性能持平。&#10;&#10;射程：120&#10;槽位：狙击步枪</Data></Cell>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">这支武器的火力无与伦比，但射速可能稍显不足。</Data></Cell>
+    <Cell ss:StyleID="s85"/>
+    <Cell ss:StyleID="s85"/>
+    <Cell ss:StyleID="s85"/>
+    <Cell ss:StyleID="s85"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">inf_hkmp5_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">HK M95 9 毫米冲锋枪</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">一款方便易用的冲锋枪。虽然火力不算强大，但精准度和射速出色。&#10;&#10;射程：60&#10;槽位：手枪和冲锋枪</Data></Cell>
+    <Cell ss:StyleID="s85"/>
+    <Cell ss:StyleID="s85"/>
+    <Cell ss:StyleID="s85"/>
+    <Cell ss:StyleID="s85"/>
+    <Cell ss:StyleID="s85"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">inf_plasma_shotgun_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">等离子霰弹枪</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">对于喜欢伏击和袭击建筑的战士来说，这款霰弹枪无疑是最佳搭档。火力强大，但射程较短。&#10;如果击中侧面或后方，甚至能够摧毁重型装甲车辆。&#10;&#10;射程：40&#10;槽位：霰弹枪</Data></Cell>
+    <Cell ss:StyleID="s85"/>
+    <Cell ss:StyleID="s85"/>
+    <Cell ss:StyleID="s85"/>
+    <Cell ss:StyleID="s85"/>
+    <Cell ss:StyleID="s85"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">inf_lwmmg_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">LWMMG 先进机枪</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">在审判日前开发的轻量化中型机枪，旨在取代现有的 7.62 毫米机枪 M240。射程和杀伤力有所提升，但射速和弹药量却降低。&#10;&#10;射程：110&#10;槽位：机枪</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">射程和杀伤力有所提升，但射速和弹药量却降低。</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">inf_plasma_mg_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">等离子机枪</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">这款机枪在同级别武器中火力堪称巨大，但与此同时，其射程受到极大限制。如果您喜欢在常规突击步枪的射程内作战，这款武器无疑可以有效打击轻型车辆和步兵。&#10;&#10;射程：80&#10;槽位：机枪</Data></Cell>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">如果您喜欢在常规突击步枪的射程内作战，这款武器无疑可以有效打击轻型车辆和步兵。</Data></Cell>
+    <Cell ss:StyleID="s85"/>
+    <Cell ss:StyleID="s85"/>
+    <Cell ss:StyleID="s85"/>
+    <Cell ss:StyleID="s85"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s89"><Data ss:Type="String">Slots</Data></Cell>
+    <Cell ss:StyleID="s90"/>
+    <Cell ss:StyleID="s91"/>
+    <Cell ss:StyleID="s90"/>
+    <Cell ss:StyleID="s90"/>
+    <Cell ss:StyleID="s90"/>
+    <Cell ss:StyleID="s90"/>
+    <Cell ss:StyleID="s90"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s81"><Data ss:Type="String">heavy_cannon_slot</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">120 毫米重型加农炮槽位</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">装备经典的 120 毫米坦克炮，使用常规弹药：穿甲和多用途集束弹。可普遍有效打击装甲车辆和步兵，包括厚重建筑内的敌兵。&#10;&#10;射程：120&#10;&#10;</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s81"><Data ss:Type="String">int_heavy_cannon_slot</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">双联轻型等离子炮重炮槽位</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">射速高，充能能力良好，射程较短。可（主要从侧面和后方）有效打击坦克。&#10;&#10;射程：110</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s81"><Data ss:Type="String">heavy_cannon&amp;howitzer_slot</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">120 毫米重型加农炮和榴弹炮槽位</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">装备经典的 120 毫米坦克炮，使用常规弹药：穿甲和多用途集束弹。可普遍有效打击装甲车辆和步兵，包括厚重建筑内的敌兵。&#10;&#10;射程：120&#10;&#10;重型加农炮槽位经过改装，可装配 155 毫米重型加农榴弹炮。&#10;&#10;&#10;</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">lgn_heavy_cannon_slot</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">双联轻型等离子炮重炮槽位</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">射速高，充能能力良好，射程较短。可（主要从侧面和后方）有效打击坦克。&#10;&#10;射程：110</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s81"><Data ss:Type="String">light_cannon_slot</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">25 毫米轻型加农炮槽位</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">猎人运载平台的标配武器。凭借平均射速、良好射程、足够的杀伤力和穿透力，这款武器可应对各种目标，无论是步兵还是轻型车辆，均不在话下。&#10;&#10;射程：120</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s81"><Data ss:Type="String">light_cannon&amp;howitzer_slot</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">25 毫米轻型加农炮和榴弹炮槽位</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">任何轻型平台的标配武器。凭借平均射速、良好射程、足够的杀伤力和穿透力，这款武器可应对各种目标，无论是步兵还是轻型车辆，均不在话下。&#10;&#10;射程：120&#10;&#10;轻型加农炮槽位经过改装，可装备 105 毫米轻型加农榴弹炮。</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s81"><Data ss:Type="String">int_mounted_gun_slot</Data></Cell>
+    <Cell ss:StyleID="s92"><Data ss:Type="String">安装等离子机枪的插槽</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">结合了等离子武器的威力和机枪的射速。但代价是射击距离大大缩短。与其他等离子武器一样，其弹药无法穿透障碍物继续飞行。&#10;&#10;射程：100</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s81"><Data ss:Type="String">mounted_gun_slot</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">重机枪枪架槽位</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">50 口径，经典重机枪。不错的精准度、射速和穿透力。&#10;&#10;射程：120</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s81"><Data ss:Type="String">RWS_mounted_gun_slot</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">遥控重机枪枪架槽位</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">50 口径，经典重机枪。不错的精准度、射速和穿透力。&#10;&#10;射程：120</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s81"><Data ss:Type="String">tow_slot</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">布拉德利陶式 ATGM 发射器</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">理想反坦克武器，射程远，杀伤力大。可有效打击所有地面车辆。相比便携式反坦克制导导弹，速度更快，射程更远。但由于采用半自动控制，命中概率更低。&#10;&#10;射程：200</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s81"><Data ss:Type="String">spdr_shoulder_slot</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">多管火箭炮系统槽位</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">装备一对多管火箭炮系统发射器，搭载空射火箭，使其成为对抗密集敌军步兵和轻型装甲车辆的有效武器。&#10;&#10;射程：120</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="Default"><Data ss:Type="String">spdr_light_cannon_slot</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">25 毫米轻型加农炮槽位</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">凭借平均射速、良好射程、足够的杀伤力和穿透力，这款武器可应对各种目标，无论是步兵还是轻型车辆，均不在话下。&#10;&#10;射程：120</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="Default"><Data ss:Type="String">lgn_artillery_cannon_slot</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">安装重型榴弹等离子炮的榴弹炮槽位</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">最强大的等离子武器，能在最远距离摧毁敌人。&#10;&#10;射程：400</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="Default"><Data ss:Type="String">lgn_tank_cannon_slot</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">安装重型等离子炮的坦克重型加农炮槽位</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">这门炮凝聚了等离子武器的全部威力。威力倍增，这一点毋庸置疑。&#10;&#10;射程：120</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s93"><Data ss:Type="String">md500_weapon_slot</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">配备空射火箭的火箭吊舱槽位</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">装备一对火箭吊舱，搭载空射火箭，使其成为对抗密集敌军步兵和轻型装甲车辆的有效武器。&#10;&#10;射程：250</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s95"><Data ss:Type="String">iroquois_weapon_slot</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">配备空射火箭的火箭吊舱槽位</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">装备一对火箭吊舱，搭载空射火箭，使其成为对抗密集敌军步兵和轻型装甲车辆的有效武器。&#10;&#10;射程：250</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s95"><Data ss:Type="String">blackhawk_weapon_slot</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">配备空射火箭的火箭吊舱槽位</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">装备一对火箭吊舱，搭载空射火箭，使其成为对抗密集敌军步兵和轻型装甲车辆的有效武器。&#10;&#10;射程：250</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s81"><Data ss:Type="String">heli_mounted_gun_slot</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">米尼岗机枪枪架槽位</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">虽然米尼岗机枪杀伤力低于 50 口径重机枪，但火力输出十分密集，几乎让敌人无处可藏。对付未掩护的步兵效果极佳。&#10;&#10;射程：100</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s77"/>
+    <Cell ss:StyleID="s77"/>
+    <Cell ss:StyleID="s78"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s81"><Data ss:Type="String">inf_rifles_AR15</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">AR15 突击步枪槽位</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">AR15 步枪的民用半自动版本，缺乏全自动功能，因此射速很低。建议尽快替换成其他步枪。&#10;&#10;射程：80</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s96"><Data ss:Type="String">inf_rifles_M4</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">M4 突击步枪槽位</Data></Cell>
+    <Cell ss:StyleID="s67"/>
+    <Cell ss:StyleID="s97"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s96"><Data ss:Type="String">inf_rifles_NGSW-R</Data><Comment
+      ss:Author="Dmitriy Babkin"><ss:Data
+       xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Face="Tahoma"
+         x:CharSet="204" html:Size="9" html:Color="#000000">Dmitriy Babkin:</Font></B><Font
+        html:Face="Tahoma" x:CharSet="204" html:Size="9" html:Color="#000000">&#10;Оставил для гомункулов</Font></ss:Data></Comment></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">NGSW-R 突击步枪槽位</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">美军最后一批“遗产”，军团使用的武器之一。与其较为传统的“兄弟” M4 突击步枪相比，能更加有效地打击步兵。&#10;&#10;射程：80&#10;槽位：突击步枪</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s96"><Data ss:Type="String">inf_rifles_AK</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">AK47 突击步枪槽位</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">射程：80</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s81"><Data ss:Type="String">inf_pistols</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">9 毫米伯莱塔手枪和冲锋枪槽位</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">许多执法人员的得力助手。由于射程短、射速慢、杀伤力低，我们需要尽快用更高效的武器替换此款手枪。&#10;&#10;射程：50</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s81"><Data ss:Type="String">inf_shotguns</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">12 号霰弹枪槽位</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">标准霰弹枪。杀伤力大，但射程相对较短。&#10;&#10;射程：50</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s81"><Data ss:Type="String">inf_spec_machinegun</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">M240 机枪槽位</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">为步兵小队提供支援的标准 7.62 毫米机枪。射程和火力都相当不错，且弹药量充足。&#10;&#10;射程：100</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s81"><Data ss:Type="String">inf_spec_sniper_rifle</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">M2010 狙击步枪槽位</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">适合所有狙击手的常规狙击步枪。射程良好，但伤害不算高。可是装填速度却很快，因此在打击人类步兵方面比其“大哥”M99 狙击步枪更有效。&#10;&#10;射程：120</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s81"><Data ss:Type="String">inf_spec_rpg</Data></Cell>
+    <Cell ss:StyleID="s98"><Data ss:Type="String">M72 LAW 火箭发射器槽位</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">与肩射多用途火箭筒或 RPG-7 相比，单发火箭发射器的效率相对较低。最好尽快替换成更高效的武器。&#10;&#10;射程：80</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s81"><Data ss:Type="String">inf_spec_rpg_SMAW</Data></Cell>
+    <Cell ss:StyleID="s98"><Data ss:Type="String">M72 LAW 火箭发射器槽位</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">与肩射多用途火箭筒或 RPG-7 相比，单发火箭发射器的效率相对较低。最好尽快替换成更高效的武器。&#10;&#10;射程：80</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s81"><Data ss:Type="String">inf_spec_atgm</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">便携式 ATGM</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">这款武器性能出众，即使在很远的距离，步兵也可对车辆构成威胁。杀伤力极强、射程远且精准度高。&#10;&#10;射程：170</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s81"><Data ss:Type="String">inf_spec_40mmGL</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">40 毫米榴弹发射器</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">打击步兵集结点的利器。射程不是很远，但溅射伤害不错，还能以抛物线投掷弹药，是战场上的得力工具。&#10;&#10;射程：80</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s81"><Data ss:Type="String">homun_spec_40mmGL</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">40 毫米榴弹发射器</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">打击步兵集结点的利器。射程不是很远，但溅射伤害不错，还能以抛物线投掷弹药，是战场上的得力工具。&#10;&#10;射程：80</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s81"><Data ss:Type="String">inf_spec_mounted_weapon</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">重机枪枪架槽位</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">50 口径，经典重机枪。不错的精准度、射速和穿透力。&#10;&#10;射程：120</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">inf_spec_rev_universal_slot</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">重机枪通用特种武器槽位</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">50 口径，经典重机枪。不错的精准度、射速和穿透力。&#10;&#10;射程：120</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s77"/>
+    <Cell ss:StyleID="s77"/>
+    <Cell ss:StyleID="s78"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s81"><Data ss:Type="String">inf_swarm_explosive</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">炸药引爆</Data></Cell>
+    <Cell ss:StyleID="s72"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="s72"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="Default"><Data ss:Type="String">homunculi_hand_gl_slot_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">40 毫米榴弹发射器</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">打击步兵集结点的利器。射程不是很远，但溅射伤害不错，还能以抛物线投掷弹药，是战场上的得力工具。&#10;&#10;射程：80</Data></Cell>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">增加槽位，提供对抗密集敌军步兵的有效武器。</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="Default"><Data ss:Type="String">homunculi_machinegun_slot_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">M240 机枪槽位</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">为步兵小队提供支援的标准 7.62 毫米机枪。射程和火力都相当不错，且弹药量充足。&#10;&#10;射程：100</Data></Cell>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">增加槽位，提供轻量化中型机枪。</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="Default"><Data ss:Type="String">homunculi_sniper_slot_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">M2010 狙击步枪槽位</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">适合所有狙击手的常规狙击步枪。射程良好，但伤害不算高。可是装填速度却很快，因此在打击人类步兵方面比其“大哥”M99 狙击步枪更有效。&#10;&#10;射程：120</Data></Cell>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">增加槽位，提供标准狙击步枪，可有效打击敌军步兵。</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s92"><Data ss:Type="String">homunculi_6member_item</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">额外小矮人</Data></Cell>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">特殊战术模块可在战术程序中为小矮人小队增加一个小矮人。</Data></Cell>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">额外小队成员</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s99"><Data ss:Type="String">homunculi_rpg_slot_item</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">搭载肩射多用途攻击火箭发射器的火箭推进榴弹槽位</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">不仅射程更远，瞄准镜也更加先进，即使经验不足的小队也能较为精准地射击。&#10;&#10;射程：90&#10;槽位：火箭推进榴弹</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">增加槽位，提供标准火箭发射器，可有效打击敌人车辆。</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="s72"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="Default"><Data ss:Type="String">homunculi_health_upgrade_item</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">装甲升级</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">即便是永生不灭的机器人，精良的装甲板也能延长您的寿命。&#10;&#10;装甲 + 20%，最大速度 -10%</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">装甲耐久度提升 20%。</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="Default"><Data ss:Type="String">swarm_health_upgrade_item</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">装甲升级</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">即便是永生不灭的机器人，精良的装甲板也能延长您的寿命。&#10;&#10;装甲 + 20%，最大速度 -10%</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">装甲耐久度提升 20%。</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="Default"><Data ss:Type="String">wolf_health_upgrade_item</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">装甲升级</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">即便是永生不灭的机器人，精良的装甲板也能延长您的寿命。&#10;&#10;装甲 + 20%，最大速度 -10%</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">装甲耐久度提升 20%。</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="s87"/>
+    <Cell ss:StyleID="s87"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="Default"><Data ss:Type="String">lgn_artillery_ammo_capacity_item</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">弹药容量升级</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">额外的弹药箱让您有更多时间消灭敌人。&#10;&#10;弹药容量 +25%</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">弹药容量增加 25%。</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="Default"><Data ss:Type="String">lgn_platform_ammo_capacity_item</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">弹药容量升级</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">额外的弹药箱让您有更多时间消灭敌人。&#10;&#10;弹药容量 +25%</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">弹药容量增加 25%。</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="Default"><Data ss:Type="String">lgn_spider_ammo_capacity_item</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">弹药容量升级</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">额外的弹药箱让您有更多时间消灭敌人。&#10;&#10;弹药容量 +25%</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">弹药容量增加 25%。</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="Default"><Data ss:Type="String">lgn_tank_ammo_capacity_item</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">弹药容量升级</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">额外的弹药箱让您有更多时间消灭敌人。&#10;&#10;弹药容量 +25%</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">弹药容量增加 25%。</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="Default"><Data ss:Type="String">lgn_homunculus_ammo_multiplier_item</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">弹药容量升级</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">额外的弹药背包让您有更多时间消灭敌人。&#10;&#10;弹药容量 +50%</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">弹药容量增加 50%。</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="Default"><Data ss:Type="String">lgn_rev_ammo_multiplier_item</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">弹药容量升级</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">额外的弹药背包让您有更多时间消灭敌人。&#10;&#10;弹药容量 +50%</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">弹药容量增加 50%。</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="Default"><Data ss:Type="String">lgn_wolf_ammo_multiplier_item</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">弹药容量升级</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">额外的弹药背包让您有更多时间消灭敌人。&#10;&#10;弹药容量 +50%</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">弹药容量增加 50%。</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="s87"/>
+    <Cell ss:StyleID="s87"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="Default"><Data ss:Type="String">lgn_artillery_firerate_item</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">射速升级</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">略微提升该作战单位的射速，增强其战场作战能力。&#10;&#10;射速 +10%</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">作战单位射速提升 10%。</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="Default"><Data ss:Type="String">lgn_platform_firerate_item</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">射速升级</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">略微提升该作战单位的射速，增强其战场作战能力。&#10;&#10;射速 +10%</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">作战单位射速提升 10%。</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="Default"><Data ss:Type="String">lgn_spider_firerate_item</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">射速升级</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">略微提升该作战单位的射速，增强其战场作战能力。&#10;&#10;射速 +10%</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">作战单位射速提升 10%。</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="Default"><Data ss:Type="String">lgn_tank_firerate_item</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">射速升级</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">略微提升该作战单位的射速，增强其战场作战能力。&#10;&#10;射速 +10%</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">作战单位射速提升 10%。</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="Default"><Data ss:Type="String">lgn_homunculus_firerate_item</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">射速升级</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">略微提升该作战单位的射速，增强其战场作战能力。&#10;&#10;射速 +10%</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">作战单位射速提升 10%。</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="Default"><Data ss:Type="String">lgn_rev_firerate_item</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">射速升级</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">略微提升该作战单位的射速，增强其战场作战能力。&#10;&#10;射速 +10%</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">作战单位射速提升 10%。</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="Default"><Data ss:Type="String">lgn_wolf_firerate_item</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">射速升级</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">略微提升该作战单位的射速，增强其战场作战能力。&#10;&#10;射速 +10%</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">作战单位射速提升 10%。</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="s87"/>
+    <Cell ss:StyleID="s87"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="Default"><Data ss:Type="String">lgn_artillery_detonate_item</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">反应堆爆炸能力</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">赋予该作战单位引爆反应堆的新能力，对附近敌人造成巨大伤害。</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">赋予引爆作战单位反应堆的能力，对周围敌人造成重创。</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="Default"><Data ss:Type="String">lgn_platform_detonate_item</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">反应堆爆炸能力</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">赋予该作战单位引爆反应堆的新能力，对附近敌人造成巨大伤害。</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">赋予引爆作战单位反应堆的能力，对周围敌人造成重创。</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="Default"><Data ss:Type="String">lgn_spider_detonate_item</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">反应堆爆炸能力</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">赋予该作战单位引爆反应堆的新能力，对附近敌人造成巨大伤害。</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">赋予引爆作战单位反应堆的能力，对周围敌人造成重创。</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="Default"><Data ss:Type="String">lgn_tank_detonate_item</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">反应堆爆炸能力</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">赋予该作战单位引爆反应堆的新能力，对附近敌人造成巨大伤害。</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">赋予引爆作战单位反应堆的能力，对周围敌人造成重创。</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="s87"/>
+    <Cell ss:StyleID="s87"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="Default"><Data ss:Type="String">lgn_artillery_repair_item</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">维修无人机</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">安装维修无人机模块。凭借此模块，车辆可在战场上自我修复。</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">维修无人机模块，增加自我修复能力。</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="s87"/>
+    <Cell ss:StyleID="s87"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="Default"><Data ss:Type="String">lgn_platform_repair_speed_item</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">维修速度升级</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">维修程序经改进，维修无人机的速度和性能均提升。&#10;&#10;维修速度 +30%</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">维修速度提升 30%。</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="Default"><Data ss:Type="String">lgn_tank_repair_speed_item</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">维修速度升级</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">维修程序经改进，维修无人机的速度和性能均提升。&#10;&#10;维修速度 +30%</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">维修速度提升 30%。</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="s87"/>
+    <Cell ss:StyleID="s87"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="Default"><Data ss:Type="String">lgn_artillery_speed_item</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">速度升级</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">动力系统经改进，移动速度更快。&#10;&#10;最大速度 +20%</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">最大速度提升 20%。</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="Default"><Data ss:Type="String">lgn_homunculus_speed_item</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">速度升级</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">动力系统经改进，移动速度更快。&#10;&#10;最大速度 +20%</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">最大速度提升 20%。</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="Default"><Data ss:Type="String">lgn_platform_speed_item</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">速度升级</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">发动机和底盘经改进，移动速度更快。&#10;&#10;最大速度 +20%</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">最大速度提升 20%。</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="Default"><Data ss:Type="String">lgn_rev_speed_item</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">速度升级</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">动力系统经改进，移动速度更快。&#10;&#10;最大速度 +20%</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">最大速度提升 20%。</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="Default"><Data ss:Type="String">lgn_tank_speed_item</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">速度升级</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">发动机和底盘经改进，移动速度更快。&#10;&#10;最大速度 +20%</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">最大速度提升 20%。</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="Default"><Data ss:Type="String">lgn_spider_speed_item</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">速度升级</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">动力系统经改进，移动速度更快。&#10;&#10;最大速度 +20%</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">最大速度提升 20%。</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="s87"/>
+    <Cell ss:StyleID="s87"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="Default"><Data ss:Type="String">lgn_platform_spares_item</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">备件容量升级</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">安装额外的备件模块，供维修无人机在维修车辆时使用。&#10;&#10;备件容量 +25%</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">备件容量增加 25%。</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="Default"><Data ss:Type="String">lgn_tank_spares_item</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">备件容量升级</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">安装额外的备件模块，供维修无人机在维修车辆时使用。&#10;&#10;备件容量 +25%</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">备件容量增加 25%。</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="s87"/>
+    <Cell ss:StyleID="s87"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="Default"><Data ss:Type="String">lgn_rev_heal_speed_item</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">自愈速度升级</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">专为 Rev 系列单位设计的特殊改装，提升自我恢复速度。&#10;&#10;自我恢复速度 +50%</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">自我恢复速度提升 50%。</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="Default"><Data ss:Type="String">lgn_rev_rush_damage_reduction_item</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">冲锋期间增强保护</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">专为 Rev 系列单位设计的特殊改装，在使用冲锋能力时提升 Rev 的耐久度。&#10;&#10;伤害 -30%</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">使用冲锋能力时，伤害减少 30%。</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="Default"><Data ss:Type="String">lgn_rev_rush_distance_multiplier_item</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">冲锋距离升级</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">专为 Rev 系列单位设计的特殊改装，略微增加冲锋能力的范围。允许 Rev 单位进行更远距离的冲锋。&#10;&#10;冲锋能力使用距离 +30%</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">冲锋能力使用距离增加 30%。</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="s87"/>
+    <Cell ss:StyleID="s87"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="Default"><Data ss:Type="String">lgn_wolf_lie_upgrade_item</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">卧倒爬行能力</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">针对军团狼群作战单位的特殊动力学改造，使其能够卧倒爬行，增强伪装效果并降低被击中的概率。&#10;&#10;卧倒的单位可获得直接命中保护加成（高达 30%）和溅射伤害保护加成（高达 80%）；此外，由于单位轮廓变小且与地形融合，躲避命中的几率也大大增加。&#10;</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">具备卧倒爬行能力。</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s92"><Data ss:Type="String">lgn_wolf_aim_increase_item</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">瞄准镜和传感器改造</Data></Cell>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">为军团狼群配备了特殊的视野改造模块，使其射击精准度提高了 20%。</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">武器精准度提升 20%。</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s92"><Data ss:Type="String">lgn_wolf_additional_member_item</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">大型狼群</Data></Cell>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">特殊战术模块可在战术程序中为狼群增加一只狼。 </Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">额外小队成员</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="s87"/>
+    <Cell ss:StyleID="s87"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="Default"><Data ss:Type="String">swarm_demining_speed_upgrade_item</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">排雷速度升级</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">排雷程序经改进，该蜂群单位的排雷速度提升。&#10;&#10;排雷速度 +30%</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">排雷速度提升 30%。</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="s87"/>
+    <Cell ss:StyleID="s87"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="Default"><Data ss:Type="String">swarm_poison_gas_upgrade_item</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">释放毒气能力 </Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">在该小队内的每个蜂群单位上安装一个小型致命毒气罐，增加在其下方释放毒气的能力。&#10;&#10;这种毒气对所有人类造成伤害并减缓其行动速度。</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">增加释放毒气的能力。</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="Default"><Data ss:Type="String">swarm_smoke_upgrade_item</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">设置烟幕能力</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">每个蜂群单位都获得在其周围布置烟幕的能力。&#10;&#10;透过烟雾射击时，所有作战单位的射击精准度和射速都会降低。</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">透过烟雾射击时，所有作战单位的射击精准度和射速都会降低。</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="s72"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s100"><Data ss:Type="String">lgn_swarm_recon_item</Data></Cell>
+    <Cell ss:StyleID="s101"><Data ss:Type="String">排雷能力</Data></Cell>
+    <Cell ss:StyleID="s72"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="s72"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="s72"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="s72"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s102"><Data ss:Type="String">res_guntruck_engine_upgrade_2_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">武装改装车发动机增压升级 2</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">在末日世界，速度就是生命。让您的钢铁战友发挥最大潜能。&#10;&#10;最大速度和加速度 +15%, 燃料补给和油耗 +10%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s102"><Data ss:Type="String">res_guntruck_engine_upgrade_3_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">武装改装车发动机增压升级 3</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">在末日世界，速度就是生命。让您的钢铁战友发挥最大潜能。&#10;&#10;最大速度和加速度 +20%, 燃料补给和油耗 +15%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s102"><Data ss:Type="String">res_van_engine_upgrade_2_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">货车发动机增压升级 2</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">在末日世界，速度就是生命。让您的钢铁战友发挥最大潜能。&#10;&#10;最大速度和加速度 +15%, 燃料补给和油耗 +10%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s102"><Data ss:Type="String">res_van_engine_upgrade_3_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">货车发动机增压升级 3</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">在末日世界，速度就是生命。让您的钢铁战友发挥最大潜能。&#10;&#10;最大速度和加速度 +20%, 燃料补给和油耗 +15%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s102"><Data ss:Type="String">res_truck_engine_upgrade_2_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">大型牵引车发动机增压升级 2</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">在末日世界，速度就是生命。让您的钢铁战友发挥最大潜能。&#10;&#10;最大速度和加速度 +15%, 燃料补给和油耗 +10%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s102"><Data ss:Type="String">res_truck_engine_upgrade_3_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">大型牵引车发动机增压升级 3</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">在末日世界，速度就是生命。让您的钢铁战友发挥最大潜能。&#10;&#10;最大速度和加速度 +20%, 燃料补给和油耗 +15%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s102"><Data ss:Type="String">dozer_engine_upgrade_2_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">推土机发动机增压升级 2</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">在末日世界，速度就是生命。让您的钢铁战友发挥最大潜能。&#10;&#10;最大速度和加速度 +15%, 燃料补给和油耗 +10%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s102"><Data ss:Type="String">dozer_engine_upgrade_3_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">推土机发动机增压升级 3</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">在末日世界，速度就是生命。让您的钢铁战友发挥最大潜能。&#10;&#10;最大速度和加速度 +20%, 燃料补给和油耗 +15%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s102"><Data ss:Type="String">truck_engine_upgrade_2_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">卡车发动机增压升级 2</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">在末日世界，速度就是生命。让您的钢铁战友发挥最大潜能。&#10;&#10;最大速度和加速度 +15%, 燃料补给和油耗 +10%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s102"><Data ss:Type="String">truck_engine_upgrade_3_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">卡车发动机增压升级 3</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">在末日世界，速度就是生命。让您的钢铁战友发挥最大潜能。&#10;&#10;最大速度和加速度 +20%, 燃料补给和油耗 +15%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s102"><Data ss:Type="String">stryker_engine_upgrade_2_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">史崔克发动机增压升级 2</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">在末日世界，速度就是生命。让您的钢铁战友发挥最大潜能。&#10;&#10;最大速度和加速度 +15%, 燃料补给和油耗 +10%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s102"><Data ss:Type="String">stryker_engine_upgrade_3_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">史崔克发动机增压升级 3</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">在末日世界，速度就是生命。让您的钢铁战友发挥最大潜能。&#10;&#10;最大速度和加速度 +20%, 燃料补给和油耗 +15%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s102"><Data ss:Type="String">hamvee_engine_upgrade_2_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">悍马发动机增压升级 2</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">在末日世界，速度就是生命。让您的钢铁战友发挥最大潜能。&#10;&#10;最大速度和加速度 +15%, 燃料补给和油耗 +10%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s102"><Data ss:Type="String">hamvee_engine_upgrade_3_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">悍马发动机增压升级 3</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">在末日世界，速度就是生命。让您的钢铁战友发挥最大潜能。&#10;&#10;最大速度和加速度 +20%, 燃料补给和油耗 +15%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s102"><Data ss:Type="String">hemtt_engine_upgrade_2_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">HEMTT 发动机增压升级 2</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">在末日世界，速度就是生命。让您的钢铁战友发挥最大潜能。&#10;&#10;最大速度和加速度 +15%, 燃料补给和油耗 +10%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s102"><Data ss:Type="String">hemtt_engine_upgrade_3_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">HEMTT 发动机增压升级 3</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">在末日世界，速度就是生命。让您的钢铁战友发挥最大潜能。&#10;&#10;最大速度和加速度 +20%, 燃料补给和油耗 +15%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s102"><Data ss:Type="String">himars_engine_upgrade_2_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">火箭炮系统发动机增压升级 2</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">在末日世界，速度就是生命。让您的钢铁战友发挥最大潜能。&#10;&#10;最大速度和加速度 +15%, 燃料补给和油耗 +10%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s102"><Data ss:Type="String">himars_engine_upgrade_3_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">火箭炮系统发动机增压升级 3</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">在末日世界，速度就是生命。让您的钢铁战友发挥最大潜能。&#10;&#10;最大速度和加速度 +20%, 燃料补给和油耗 +15%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s102"><Data ss:Type="String">bradley_engine_upgrade_2_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">布拉德利 IFV 发动机增压升级 2</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">在末日世界，速度就是生命。让您的钢铁战友发挥最大潜能。&#10;&#10;最大速度和加速度 +15%, 燃料补给和油耗 +10%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s102"><Data ss:Type="String">bradley_engine_upgrade_3_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">布拉德利 IFV 发动机增压升级 3</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">在末日世界，速度就是生命。让您的钢铁战友发挥最大潜能。&#10;&#10;最大速度和加速度 +20%, 燃料补给和油耗 +15%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s102"><Data ss:Type="String">abrams_engine_upgrade_2_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">艾布拉姆斯坦克发动机增压升级 2</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">在末日世界，速度就是生命。让您的钢铁战友发挥最大潜能。&#10;&#10;最大速度和加速度 +15%, 燃料补给和油耗 +10%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s102"><Data ss:Type="String">abrams_engine_upgrade_3_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">艾布拉姆斯坦克发动机增压升级 3</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">在末日世界，速度就是生命。让您的钢铁战友发挥最大潜能。&#10;&#10;最大速度和加速度 +20%, 燃料补给和油耗 +15%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s102"><Data ss:Type="String">m113_engine_upgrade_2_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">М113 APC 发动机增压升级 2</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">在末日世界，速度就是生命。让您的钢铁战友发挥最大潜能。&#10;&#10;最大速度和加速度 +15%, 燃料补给和油耗 +10%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s102"><Data ss:Type="String">m113_engine_upgrade_3_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">М113 APC 发动机增压升级 3</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">在末日世界，速度就是生命。让您的钢铁战友发挥最大潜能。&#10;&#10;最大速度和加速度 +20%, 燃料补给和油耗 +15%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s102"><Data ss:Type="String">m109_engine_upgrade_2_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">M109 SPH 发动机增压升级 2</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">在末日世界，速度就是生命。让您的钢铁战友发挥最大潜能。&#10;&#10;最大速度和加速度 +15%, 燃料补给和油耗 +10%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s102"><Data ss:Type="String">m109_engine_upgrade_3_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">M109 SPH 发动机增压升级 3</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">在末日世界，速度就是生命。让您的钢铁战友发挥最大潜能。&#10;&#10;最大速度和加速度 +20%, 燃料补给和油耗 +15%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s103"><Data ss:Type="String">int_tank_engine_upgrade_item</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">整合者坦克发动机增压升级</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">在末日世界，速度就是生命。让您的钢铁战友发挥最大潜能。&#10;&#10;需先升级混合动力发动机。&#10;&#10;最大速度和加速度 +10%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s103"><Data ss:Type="String">int_tank_engine_upgrade_2_item</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">整合者坦克发动机增压升级 2</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">在末日世界，速度就是生命。让您的钢铁战友发挥最大潜能。&#10;&#10;需先升级混合动力发动机。&#10;&#10;最大速度和加速度 +15%，补给和燃料消耗 +10%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s103"><Data ss:Type="String">int_tank_engine_upgrade_3_item</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">整合者坦克发动机增压升级 3</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">在末日世界，速度就是生命。让您的钢铁战友发挥最大潜能。&#10;&#10;需先升级混合动力发动机。&#10;&#10;最大速度和加速度 +20%，补给和燃料消耗 +15%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s103"><Data ss:Type="String">heavy_guntruck_engine_upgrade_item</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">整合者重型武装改装车发动机增压升级</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">在末日世界，速度就是生命。让您的钢铁战友发挥最大潜能。&#10;&#10;需先升级混合动力发动机。&#10;&#10;最大速度和加速度 +10%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s103"><Data ss:Type="String">heavy_guntruck_engine_upgrade_2_item</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">整合者重型武装改装车发动机增压升级 2</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">在末日世界，速度就是生命。让您的钢铁战友发挥最大潜能。&#10;&#10;需先升级混合动力发动机。&#10;&#10;最大速度和加速度 +15%，补给和燃料消耗 +10%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s103"><Data ss:Type="String">heavy_guntruck_engine_upgrade_3_item</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">整合者重型武装改装车发动机增压升级 3</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">在末日世界，速度就是生命。让您的钢铁战友发挥最大潜能。&#10;&#10;需先升级混合动力发动机。&#10;&#10;最大速度和加速度 +20%，补给和燃料消耗 +15%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s103"><Data ss:Type="String">int_dozer_engine_upgrade_item</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">整合者推土机发动机增压升级</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">在末日世界，速度就是生命。让您的钢铁战友发挥最大潜能。&#10;&#10;需先升级混合动力发动机。&#10;&#10;最大速度和加速度 +10%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s103"><Data ss:Type="String">int_dozer_engine_upgrade_2_item</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">整合者推土机发动机增压升级 2</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">在末日世界，速度就是生命。让您的钢铁战友发挥最大潜能。&#10;&#10;需先升级混合动力发动机。&#10;&#10;最大速度和加速度 +15%，补给和燃料消耗 +10%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s103"><Data ss:Type="String">int_dozer_engine_upgrade_3_item</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">整合者推土机发动机增压升级 3</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">在末日世界，速度就是生命。让您的钢铁战友发挥最大潜能。&#10;&#10;需先升级混合动力发动机。&#10;&#10;最大速度和加速度 +20%，补给和燃料消耗 +15%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s103"><Data ss:Type="String">int_guntruck_engine_upgrade_item</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">整合者武装改装车发动机增压升级</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">在末日世界，速度就是生命。让您的钢铁战友发挥最大潜能。&#10;&#10;需先升级混合动力发动机。&#10;&#10;最大速度和加速度 +10%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s103"><Data ss:Type="String">int_guntruck_engine_upgrade_2_item</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">整合者武装改装车发动机增压升级 2</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">在末日世界，速度就是生命。让您的钢铁战友发挥最大潜能。&#10;&#10;需先升级混合动力发动机。&#10;&#10;最大速度和加速度 +15%，补给和燃料消耗 +10%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s103"><Data ss:Type="String">int_guntruck_engine_upgrade_3_item</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">整合者武装改装车发动机增压升级 3</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">在末日世界，速度就是生命。让您的钢铁战友发挥最大潜能。&#10;&#10;需先升级混合动力发动机。&#10;&#10;最大速度和加速度 +20%，补给和燃料消耗 +15%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s103"><Data ss:Type="String">panhard_engine_upgrade_item</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">卡特尔坦克发动机增压升级</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">在末日世界，速度就是生命。让您的钢铁战友发挥最大潜能。&#10;&#10;最大速度和加速度 +10%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s103"><Data ss:Type="String">panhard_engine_upgrade_2_item</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">卡特尔坦克发动机增压升级 2</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">在末日世界，速度就是生命。让您的钢铁战友发挥最大潜能。&#10;&#10;最大速度和加速度 +15%，补给和燃料消耗 +10%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s103"><Data ss:Type="String">panhard_engine_upgrade_3_item</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">卡特尔坦克发动机增压升级 3</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">在末日世界，速度就是生命。让您的钢铁战友发挥最大潜能。&#10;&#10;最大速度和加速度 +20%，补给和燃料消耗 +15%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s104"><Data ss:Type="String">hybrid_engine_upgrade_item</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">混合动力发动机</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">混合动力发动机升级能让您的高级整合者车辆焕然一新。&#10;&#10;最大速度和加速度 -10%，补给消耗 -30%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s102"><Data ss:Type="String">res_guntruck_engine_efficiency_upgrade_2_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">武装改装车发动机效率升级 2</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">发动机是车辆的心脏。若能高效运转，效果尤其出色。&#10;&#10;燃料补给和油耗 - 25%, 最大速度和加速度 -5%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s102"><Data ss:Type="String">res_guntruck_engine_efficiency_upgrade_3_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">武装改装车发动机效率升级 3</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">发动机是车辆的心脏。若能高效运转，效果尤其出色。&#10;&#10;燃料补给和油耗 - 30%, 最大速度和加速度 -10%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s102"><Data ss:Type="String">res_van_engine_efficiency_upgrade_2_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">货车发动机效率升级 2</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">发动机是车辆的心脏。若能高效运转，效果尤其出色。&#10;&#10;燃料补给和油耗 - 25%, 最大速度和加速度 -5%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s102"><Data ss:Type="String">res_van_engine_efficiency_upgrade_3_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">货车发动机效率升级 3</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">发动机是车辆的心脏。若能高效运转，效果尤其出色。&#10;&#10;燃料补给和油耗 - 30%, 最大速度和加速度 -10%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s102"><Data ss:Type="String">res_truck_engine_efficiency_upgrade_2_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">大型牵引车发动机效率升级 2</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">发动机是车辆的心脏。若能高效运转，效果尤其出色。&#10;&#10;燃料补给和油耗 - 25%, 最大速度和加速度 -5%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s102"><Data ss:Type="String">res_truck_engine_efficiency_upgrade_3_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">大型牵引车发动机效率升级 3</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">发动机是车辆的心脏。若能高效运转，效果尤其出色。&#10;&#10;燃料补给和油耗 - 30%, 最大速度和加速度 -10%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s102"><Data ss:Type="String">dozer_engine_efficiency_upgrade_2_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">推土机发动机效率升级 2</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">发动机是车辆的心脏。若能高效运转，效果尤其出色。&#10;&#10;燃料补给和油耗 - 25%, 最大速度和加速度 -5%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s102"><Data ss:Type="String">dozer_engine_efficiency_upgrade_3_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">推土机发动机效率升级 3</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">发动机是车辆的心脏。若能高效运转，效果尤其出色。&#10;&#10;燃料补给和油耗 - 30%, 最大速度和加速度 -10%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s102"><Data ss:Type="String">truck_engine_efficiency_upgrade_2_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">卡车发动机效率升级 2</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">发动机是车辆的心脏。若能高效运转，效果尤其出色。&#10;&#10;燃料补给和油耗 - 25%, 最大速度和加速度 -5%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s102"><Data ss:Type="String">truck_engine_efficiency_upgrade_3_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">卡车发动机效率升级 3</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">发动机是车辆的心脏。若能高效运转，效果尤其出色。&#10;&#10;燃料补给和油耗 - 30%, 最大速度和加速度 -10%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s102"><Data ss:Type="String">stryker_engine_efficiency_upgrade_2_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">史崔克发动机效率升级 2</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">发动机是车辆的心脏。若能高效运转，效果尤其出色。&#10;&#10;燃料补给和油耗 - 25%, 最大速度和加速度 -5%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s102"><Data ss:Type="String">stryker_engine_efficiency_upgrade_3_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">史崔克发动机效率升级 3</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">发动机是车辆的心脏。若能高效运转，效果尤其出色。&#10;&#10;燃料补给和油耗 - 30%, 最大速度和加速度 -10%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s102"><Data ss:Type="String">hamvee_engine_efficiency_upgrade_2_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">悍马发动机效率升级 2</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">发动机是车辆的心脏。若能高效运转，效果尤其出色。&#10;&#10;燃料补给和油耗 - 25%, 最大速度和加速度 -5%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s102"><Data ss:Type="String">hamvee_engine_efficiency_upgrade_3_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">悍马发动机效率升级 3</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">发动机是车辆的心脏。若能高效运转，效果尤其出色。&#10;&#10;燃料补给和油耗 - 30%, 最大速度和加速度 -10%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s102"><Data ss:Type="String">hemtt_engine_efficiency_upgrade_2_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">HEMTT 发动机效率升级 2</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">发动机是车辆的心脏。若能高效运转，效果尤其出色。&#10;&#10;燃料补给和油耗 - 25%, 最大速度和加速度 -5%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s102"><Data ss:Type="String">hemtt_engine_efficiency_upgrade_3_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">HEMTT 发动机效率升级 3</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">发动机是车辆的心脏。若能高效运转，效果尤其出色。&#10;&#10;燃料补给和油耗 - 30%, 最大速度和加速度 -10%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s102"><Data ss:Type="String">himars_engine_efficiency_upgrade_2_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">火箭炮系统发动机效率升级 2</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">发动机是车辆的心脏。若能高效运转，效果尤其出色。&#10;&#10;燃料补给和油耗 - 25%, 最大速度和加速度 -5%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s102"><Data ss:Type="String">himars_engine_efficiency_upgrade_3_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">火箭炮系统发动机效率升级 3</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">发动机是车辆的心脏。若能高效运转，效果尤其出色。&#10;&#10;燃料补给和油耗 - 30%, 最大速度和加速度 -10%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s102"><Data ss:Type="String">bradley_engine_efficiency_upgrade_2_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">布拉德利 IFV 发动机效率升级 2</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">发动机是车辆的心脏。若能高效运转，效果尤其出色。&#10;&#10;燃料补给和油耗 - 25%, 最大速度和加速度 -5%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s102"><Data ss:Type="String">bradley_engine_efficiency_upgrade_3_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">布拉德利 IFV 发动机效率升级 3</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">发动机是车辆的心脏。若能高效运转，效果尤其出色。&#10;&#10;燃料补给和油耗 - 30%, 最大速度和加速度 -10%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s102"><Data ss:Type="String">abrams_engine_efficiency_upgrade_2_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">艾布拉姆斯坦克发动机效率升级 2</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">发动机是车辆的心脏。若能高效运转，效果尤其出色。&#10;&#10;燃料补给和油耗 - 25%, 最大速度和加速度 -5%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s102"><Data ss:Type="String">abrams_engine_efficiency_upgrade_3_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">艾布拉姆斯坦克发动机效率升级 3</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">发动机是车辆的心脏。若能高效运转，效果尤其出色。&#10;&#10;燃料补给和油耗 - 30%, 最大速度和加速度 -10%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s102"><Data ss:Type="String">m113_engine_efficiency_upgrade_2_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">М113 APC 发动机效率升级 2</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">发动机是车辆的心脏。若能高效运转，效果尤其出色。&#10;&#10;燃料补给和油耗 - 25%, 最大速度和加速度 -5%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s102"><Data ss:Type="String">m113_engine_efficiency_upgrade_3_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">М113 APC 发动机效率升级 3</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">发动机是车辆的心脏。若能高效运转，效果尤其出色。&#10;&#10;燃料补给和油耗 - 30%, 最大速度和加速度 -10%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s102"><Data ss:Type="String">m109_engine_efficiency_upgrade_2_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">M109 SPH 发动机效率升级 2</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">发动机是车辆的心脏。若能高效运转，效果尤其出色。&#10;&#10;燃料补给和油耗 - 25%, 最大速度和加速度 -5%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s102"><Data ss:Type="String">m109_engine_efficiency_upgrade_3_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">M109 SPH 发动机效率升级 3</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">发动机是车辆的心脏。若能高效运转，效果尤其出色。&#10;&#10;燃料补给和油耗 - 30%, 最大速度和加速度 -10%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s103"><Data ss:Type="String">int_guntruck_engine_efficiency_upgrade_item</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">整合者武装改装车发动机效率升级</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">发动机是车辆的心脏。若能高效运转，效果尤其出色。&#10;&#10;需先升级混合动力发动机。&#10;&#10;补给和燃料消耗 - 20%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s103"><Data ss:Type="String">int_guntruck_engine_efficiency_upgrade_2_item</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">整合者武装改装车发动机效率升级 2</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">发动机是车辆的心脏。若能高效运转，效果尤其出色。&#10;&#10;需先升级混合动力发动机。&#10;&#10;补给和燃料消耗 - 25%，最大速度和加速度 -5%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s103"><Data ss:Type="String">int_guntruck_engine_efficiency_upgrade_3_item</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">整合者武装改装车发动机效率升级 3</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">发动机是车辆的心脏。若能高效运转，效果尤其出色。&#10;&#10;需先升级混合动力发动机。&#10;&#10;补给和燃料消耗 - 30%，最大速度和加速度 -10%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s103"><Data ss:Type="String">heavy_guntruck_engine_efficiency_upgrade_item</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">整合者重型武装改装车发动机效率升级</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">发动机是车辆的心脏。若能高效运转，效果尤其出色。&#10;&#10;需先升级混合动力发动机。&#10;&#10;补给和燃料消耗 - 20%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s103"><Data ss:Type="String">heavy_guntruck_engine_efficiency_upgrade_2_item</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">整合者重型武装改装车发动机效率升级 2</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">发动机是车辆的心脏。若能高效运转，效果尤其出色。&#10;&#10;需先升级混合动力发动机。&#10;&#10;补给和燃料消耗 - 25%，最大速度和加速度 -5%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s103"><Data ss:Type="String">heavy_guntruck_engine_efficiency_upgrade_3_item</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">整合者重型武装改装车发动机效率升级 3</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">发动机是车辆的心脏。若能高效运转，效果尤其出色。&#10;&#10;需先升级混合动力发动机。&#10;&#10;补给和燃料消耗 - 30%，最大速度和加速度 -10%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s103"><Data ss:Type="String">int_dozer_engine_efficiency_upgrade_item</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">整合者推土机发动机效率升级</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">发动机是车辆的心脏。若能高效运转，效果尤其出色。&#10;&#10;需先升级混合动力发动机。&#10;&#10;补给和燃料消耗 - 20%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s103"><Data ss:Type="String">int_dozer_engine_efficiency_upgrade_2_item</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">整合者推土机发动机效率升级 2</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">发动机是车辆的心脏。若能高效运转，效果尤其出色。&#10;&#10;需先升级混合动力发动机。&#10;&#10;补给和燃料消耗 - 25%，最大速度和加速度 -5%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s103"><Data ss:Type="String">int_dozer_engine_efficiency_upgrade_3_item</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">整合者推土机发动机效率升级 3</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">发动机是车辆的心脏。若能高效运转，效果尤其出色。&#10;&#10;需先升级混合动力发动机。&#10;&#10;补给和燃料消耗 - 30%，最大速度和加速度 -10%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s103"><Data ss:Type="String">Int_tank_engine_efficiency_upgrade_item</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">整合者坦克发动机效率升级</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">发动机是车辆的心脏。若能高效运转，效果尤其出色。&#10;&#10;需先升级混合动力发动机。&#10;&#10;补给和燃料消耗 - 20%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s103"><Data ss:Type="String">Int_tank_engine_efficiency_upgrade_2_item</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">整合者坦克发动机效率升级 2</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">发动机是车辆的心脏。若能高效运转，效果尤其出色。&#10;&#10;需先升级混合动力发动机。&#10;&#10;补给和燃料消耗 - 25%，最大速度和加速度 -5%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s103"><Data ss:Type="String">Int_tank_engine_efficiency_upgrade_3_item</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">整合者坦克发动机效率升级 3</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">发动机是车辆的心脏。若能高效运转，效果尤其出色。&#10;&#10;需先升级混合动力发动机。&#10;&#10;补给和燃料消耗 - 30%，最大速度和加速度 -10%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s103"><Data ss:Type="String">panhard_engine_efficiency_upgrade_item</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">卡特尔坦克发动机效率升级</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">发动机是车辆的心脏。若能高效运转，效果尤其出色。&#10;&#10;补给和燃料消耗 -20%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s103"><Data ss:Type="String">panhard_engine_efficiency_upgrade_2_item</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">卡特尔坦克发动机效率升级 2</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">发动机是车辆的心脏。若能高效运转，效果尤其出色。&#10;&#10;补给和燃料消耗 - 25%，最大速度和加速度 -5%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s103"><Data ss:Type="String">panhard_engine_efficiency_upgrade_3_item</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">卡特尔坦克发动机效率升级 3</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">发动机是车辆的心脏。若能高效运转，效果尤其出色。&#10;&#10;补给和燃料消耗 - 30%，最大速度和加速度 -10%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s103"><Data ss:Type="String">abrams_spares_upgrade_item</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">艾布拉姆斯坦克备件容量升级</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">增加额外备件储备。&#10;&#10;备件最大数量 +25%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s103"><Data ss:Type="String">bradley_spares_upgrade_item</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">布拉德利步兵战车备件容量升级</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">增加额外备件储备。&#10;&#10;备件最大数量 +25%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s103"><Data ss:Type="String">m109_spares_upgrade_item</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">M109 自行榴弹炮备件容量升级</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">增加额外备件储备。&#10;&#10;备件最大数量 +25%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s103"><Data ss:Type="String">m113_spares_upgrade_item</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">M113 装甲运兵车备件容量升级</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">增加额外备件储备。&#10;&#10;备件最大数量 +25%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s103"><Data ss:Type="String">dozer_spares_upgrade_item</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">推土机备件容量升级</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">增加额外备件储备。&#10;&#10;备件最大数量 +25%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s103"><Data ss:Type="String">int_tank_spares_upgrade_item</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">整合者坦克备件容量升级</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">增加额外备件储备。&#10;&#10;备件最大数量 +25%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s103"><Data ss:Type="String">int_heavy_guntruck_spares_upgrade_item</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">整合者重型武装改装车备件容量升级</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">增加额外备件储备。&#10;&#10;备件最大数量 +25%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s103"><Data ss:Type="String">int_dozer_spares_upgrade_item</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">整合者推土机备件容量升级</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">增加额外备件储备。&#10;&#10;备件最大数量 +25%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s103"><Data ss:Type="String">himars_spares_upgrade_item</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">火箭炮系统备件容量升级</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">增加额外备件储备。&#10;&#10;备件最大数量 +25%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s103"><Data ss:Type="String">hemtt_spares_upgrade_item</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">HEMTT 备件容量升级</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">增加额外备件储备。&#10;&#10;备件最大数量 +25%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s103"><Data ss:Type="String">hamvee_spares_upgrade_item</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">悍马备件容量升级</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">增加额外备件储备。&#10;&#10;备件最大数量 +25%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s103"><Data ss:Type="String">stryker_spares_upgrade_item</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">史崔克备件容量升级</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">增加额外备件储备。&#10;&#10;备件最大数量 +25%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s103"><Data ss:Type="String">guntruck_spares_upgrade_item</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">武装改装车备件容量升级</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">增加额外备件储备。&#10;&#10;备件最大数量 +25%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s103"><Data ss:Type="String">truck_tractor_spares_upgrade_item</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">大型牵引车备件容量升级</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">增加额外备件储备。&#10;&#10;备件最大数量 +25%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s103"><Data ss:Type="String">van_spares_upgrade_item</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">货车备件容量升级</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">增加额外备件储备。&#10;&#10;备件最大数量 +25%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s103"><Data ss:Type="String">heavy_platform_spares_upgrade_item</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">重型平台备件容量升级</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">增加额外备件储备。&#10;&#10;备件最大数量 +25%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s103"><Data ss:Type="String">light_platform_spares_upgrade_item</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">轻型平台备件容量升级</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">增加额外备件储备。&#10;&#10;备件最大数量 +25%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s103"><Data ss:Type="String">passenger_trailer_spares_upgrade_item</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">客运拖车备件容量升级</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">增加额外备件储备。&#10;&#10;备件最大数量 +25%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s103"><Data ss:Type="String">supply_station_trailer_spares_upgrade_item</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">补给拖车备件容量升级</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">增加额外备件储备。&#10;&#10;备件最大数量 +25%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s103"><Data ss:Type="String">fuel_station_trailer_spares_upgrade_item</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">加油拖车备件容量升级</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">增加额外备件储备。&#10;&#10;备件最大数量 +25%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s103"><Data ss:Type="String">int_passenger_trailer_spares_upgrade_item</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">整合者客运拖车备件容量升级</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">增加额外备件储备。&#10;&#10;备件最大数量 +25%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s103"><Data ss:Type="String">int_guntruck_spares_upgrade_item</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">整合者武装改装车备件容量升级</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">增加额外备件储备。&#10;&#10;备件最大数量 +25%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s103"><Data ss:Type="String">truck_spares_upgrade_item</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">卡车备件容量升级</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">增加额外备件储备。&#10;&#10;备件最大数量 +25%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s103"><Data ss:Type="String">panhard_spares_upgrade_item</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">卡特尔坦克备件容量升级</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">增加额外备件储备。&#10;&#10;备件最大数量 +25%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s102"><Data ss:Type="String">hamvee_ammo_capacity_item</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">悍马弹药容量升级</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">额外配发数包弹药。&#10;&#10;最大弹药容量 +20%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s102"><Data ss:Type="String">stryker_ammo_capacity_item</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">史崔克弹药容量升级</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">额外配发数包弹药。&#10;&#10;最大弹药容量 +20%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s102"><Data ss:Type="String">truck_tractor_ammo_capacity_item</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">大型牵引车弹药容量升级</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">额外配发数包弹药。&#10;&#10;最大弹药容量 +20%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s102"><Data ss:Type="String">van_ammo_capacity_item</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">货车弹药容量升级</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">额外配发数包弹药。&#10;&#10;最大弹药容量 +20%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s102"><Data ss:Type="String">guntruck_ammo_capacity_item</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">武装改装车弹药容量升级</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">额外配发数包弹药。&#10;&#10;最大弹药容量 +20%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s102"><Data ss:Type="String">heavy_platform_ammo_capacity_item</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">重型平台弹药容量升级</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">额外配发数包弹药。&#10;&#10;最大弹药容量 +30%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s102"><Data ss:Type="String">light_platform_ammo_capacity_item</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">轻型平台弹药容量升级</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">额外配发数包弹药。&#10;&#10;最大弹药容量 +30%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s102"><Data ss:Type="String">passenger_trailer_ammo_capacity_item</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">客运拖车弹药容量升级</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">额外配发数包弹药。&#10;&#10;最大弹药容量 +30%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s102"><Data ss:Type="String">fuel_trailer_ammo_capacity_item</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">加油拖车弹药容量升级</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">额外配发数包弹药。&#10;&#10;最大弹药容量 +20%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s102"><Data ss:Type="String">supply_trailer_ammo_capacity_item</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">补给拖车弹药容量升级</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">额外配发数包弹药。&#10;&#10;最大弹药容量 +20%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s102"><Data ss:Type="String">panhard_ammo_capacity_item</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">卡特尔坦克弹药容量升级</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">额外配发数包弹药。&#10;&#10;最大弹药容量 +30%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s102"><Data ss:Type="String">int_passenger_trailer_ammo_capacity_item</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">整合者客运拖车弹药容量升级</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">额外配发数包弹药。&#10;&#10;最大弹药容量 +30%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s102"><Data ss:Type="String">int_heavy_platform_ammo_capacity_item</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">整合者重型平台弹药容量升级</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">额外配发数包弹药。&#10;&#10;最大弹药容量 +30%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s102"><Data ss:Type="String">int_guntruck_ammo_capacity_item</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">整合者武装改装车弹药容量升级</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">额外配发数包弹药。&#10;&#10;最大弹药容量 +20%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s102"><Data ss:Type="String">abrams_ammo_capacity_item</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">艾布拉姆斯坦克弹药容量升级</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">额外配发数包弹药。&#10;&#10;最大弹药容量 +30%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s102"><Data ss:Type="String">bradley_ammo_capacity_item</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">布拉德利步兵战车弹药容量升级</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">额外配发数包弹药。&#10;&#10;最大弹药容量 +30%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s102"><Data ss:Type="String">m113_ammo_capacity_item</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">M113 装甲运兵车弹药容量升级</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">额外配发数包弹药。&#10;&#10;最大弹药容量 +20%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s102"><Data ss:Type="String">m109_ammo_capacity_item</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">M109 自行榴弹炮弹药容量升级</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">额外配发数包弹药。&#10;&#10;最大弹药容量 +30%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s102"><Data ss:Type="String">dozer_ammo_capacity_item</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">推土机弹药容量升级</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">额外配发数包弹药。&#10;&#10;最大弹药容量 +20%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s102"><Data ss:Type="String">int_dozer_ammo_capacity_item</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">整合者推土机弹药容量升级</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">额外配发数包弹药。&#10;&#10;最大弹药容量 +20%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s102"><Data ss:Type="String">int_tank_ammo_capacity_item</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">整合者坦克弹药容量升级</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">额外配发数包弹药。&#10;&#10;最大弹药容量 +30%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s102"><Data ss:Type="String">int_heavy_guntruck_ammo_capacity_item</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">整合者重型武装改装车弹药容量升级</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">额外配发数包弹药。&#10;&#10;最大弹药容量 +30%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s103"><Data ss:Type="String">aiming_system_upgrade_item</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">火控系统</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">整合者制造的专属火控系统，适用于几乎所有配备主炮的车辆。&#10;&#10;命中精准度 +10%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s103"><Data ss:Type="String">hemtt_fuel_capacity_item</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">HEMTT 油箱容量升级</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">更大的油箱容量，可携带更多燃油。&#10;&#10;油箱容量 +10%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s103"><Data ss:Type="String">fuel_station_trailer_capacity_item</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">加油拖车油箱容量升级</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">更大的油箱容量，可携带更多燃油。&#10;&#10;油箱容量 +10%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s103"><Data ss:Type="String">truck_fuel_capacity_item</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">卡车油箱容量升级</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">更大的油箱容量，可携带更多燃油。&#10;&#10;油箱容量 +10%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s102"><Data ss:Type="String">hemtt_supply_capacity_item</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">HEMTT 补给容量升级</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">更多补给箱！可携带更多弹药。&#10;&#10;弹药补给最大容量 +10%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s102"><Data ss:Type="String">supply_station_trailer_capacity_item</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">补给拖车补给容量升级</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">更多补给箱！可携带更多弹药。&#10;&#10;弹药补给最大容量 +10%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s102"><Data ss:Type="String">truck_ammunition_capacity_item</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">卡车补给容量升级</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">更多补给箱！可携带更多弹药。&#10;&#10;弹药补给最大容量 +10%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s102"><Data ss:Type="String">hellfire_item</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">空对地导弹火箭吊舱</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">为直升机安装“地狱火”导弹。&#10;&#10;射程：200&#10;槽位：直升机武器</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s102"><Data ss:Type="String">hidra_item</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">火蛇 70 火箭吊舱</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">为直升机安装火蛇 70 火箭吊舱。&#10;&#10;射程：250&#10;槽位：直升机武器</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s102"><Data ss:Type="String">sidewinder_item</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">空空导弹火箭吊舱</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">为直升机安装空空导弹火箭吊舱。&#10;&#10;射程：250&#10;槽位：直升机武器</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s102"><Data ss:Type="String">int_heavy_guntruck_rocket_slot_item</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">多管火箭炮系统槽位</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">增加槽位，为重型炮车配备一对多管火箭炮系统发射器，可搭载空射火箭，使其成为对抗密集敌军步兵和轻型装甲车辆的有效武器。之后可更换为反坦克或防空导弹发射器。&#10;&#10;射程：120</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:Index="3" ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="Default"><Data ss:Type="String">heli_weapon_slot_item</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">配备空射火箭的火箭吊舱槽位</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">增加槽位，为直升机配备一对火箭吊舱，可搭载空射火箭，使其成为对抗密集敌军步兵和轻型装甲车辆的有效武器。之后可更换为反坦克或防空导弹发射器。&#10;&#10;射程：250</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s102"><Data ss:Type="String">heli_mount_slot_item</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">米尼岗机枪枪架槽位</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="String">在末世中，多点火力从来不是坏事。安装一组双联米尼岗机枪模块，可替换为大多数车载枪炮。</Data></Cell>
+   </Row>
+   <Row ss:Index="381" ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s75"><Data ss:Type="String">leopard_steel_armor_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">豹式钢铁装甲</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">除了重量问题及其带来的种种不便外，能显著提升对各类伤害的防护能力。</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s75"><Data ss:Type="String">leopard_steel_cage_armor_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">豹式钢铁格栅装甲</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">反抗运动组织最重的装甲。在钢板顶部焊接了钢铁格栅，不仅能显著提升对各类伤害的防护能力，而且这种简单巧妙的举措是非常有效的防护手段，可进一步提升对破甲弹，尤其是能量弹（如等离子弹）的防护能力。</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s75"><Data ss:Type="String">lav_at_steel_armor_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">LAV-AT 钢铁装甲</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">除了重量问题及其带来的种种不便外，能显著提升对各类伤害的防护能力。</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s75"><Data ss:Type="String">lav_at_steel_cage_armor_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">LAV-AT 钢铁格栅装甲</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">反抗运动组织最重的装甲。在钢板顶部焊接了钢铁格栅，不仅能显著提升对各类伤害的防护能力，而且这种简单巧妙的举措是非常有效的防护手段，可进一步提升对破甲弹，尤其是能量弹（如等离子弹）的防护能力。</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s66"><Data ss:Type="String">leopard_smoke_gl_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">豹式烟雾弹发射器</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">两具六管烟雾弹发射器，原先由工厂预装，但现在需要自行改装到坦克上。</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s66"><Data ss:Type="String">lav_at_smoke_gl_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">LAV-AT 烟雾弹发射器</Data></Cell>
+    <Cell ss:StyleID="s105"><Data ss:Type="String">两具六管烟雾弹发射器，原先由工厂预装，但现在需要自行改装到 LAV 上。</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s104"><Data ss:Type="String">leopard_engine_upgrade_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">豹式发动机增压升级</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">在末日世界，速度就是生命。让您的钢铁战友发挥最大潜能。&#10;&#10;最大速度和加速度 +10%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s104"><Data ss:Type="String">lav_at_engine_upgrade_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">LAV-AT 发动机增压升级</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">在末日世界，速度就是生命。让您的钢铁战友发挥最大潜能。&#10;&#10;最大速度和加速度 +10%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s106"><Data ss:Type="String">leopard_spares_upgrade_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">豹式备件容量升级</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">增加额外备件储备。&#10;&#10;备件最大数量 +25%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s106"><Data ss:Type="String">lav_at_spares_upgrade_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">LAV-AT 备件容量升级</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">增加额外备件储备。&#10;&#10;备件最大数量 +25%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s67"><Data ss:Type="String">leopard_ammo_capacity_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">豹式弹药容量升级</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">额外配发数包弹药。&#10;&#10;最大弹药容量 +30%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s67"><Data ss:Type="String">lav_at_ammo_capacity_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">LAV-AT 弹药容量升级</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">额外配发数包弹药。&#10;&#10;最大弹药容量 +20%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s104"><Data ss:Type="String">leopard_engine_efficiency_upgrade_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">豹式发动机效率升级</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">发动机是车辆的心脏。若能高效运转，效果尤其出色。&#10;&#10;补给和燃料消耗 -20%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s104"><Data ss:Type="String">lav_at_engine_efficiency_upgrade_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">LAV-AT 发动机效率升级</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">发动机是车辆的心脏。若能高效运转，效果尤其出色。&#10;&#10;补给和燃料消耗 -20%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s81"><Data ss:Type="String">medium_twin_rotary_cannon_item</Data></Cell>
+    <Cell ss:StyleID="s92"><Data ss:Type="String">双联轻型20毫米转管式加农炮</Data></Cell>
+    <Cell ss:StyleID="s105"><Data ss:Type="String">对任何轻型车辆和步兵而言都是噩梦。而且现在有两门！可连发 20 毫米炮弹。虽然射速大幅提高，但与 25 毫米弹药相比，其杀伤力和穿透力有所降低。&#10;&#10;射程：120&#10;槽位：中型加农炮</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s81"><Data ss:Type="String">medium_flamethrower_item</Data></Cell>
+    <Cell ss:StyleID="s92"><Data ss:Type="String">火焰喷射器</Data></Cell>
+    <Cell ss:StyleID="s105"><Data ss:Type="String">您的加热器不工作？使用火焰喷射器！可提升双方温度——目标温度显著升高。对人类步兵极为有效。机器人的防火焰能力较强。&#10;&#10;射程：100&#10;槽位：中型加农炮</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s107"><Data ss:Type="String">surv_kit_1_item</Data></Cell>
+    <Cell ss:StyleID="s92"><Data ss:Type="String">生存强化套件 - 第1级</Data></Cell>
+    <Cell ss:StyleID="s105"><Data ss:Type="String">生存强化套件。&#10;&#10;+15% 装甲，+8% 最大速度和加速度，+5% 补给消耗，+50% 治疗速度&#10;&#10;无法移除。之后可替换为：&#10;生存强化套件 - 第2级：+20% 装甲，+12% 最大速度和加速度，+10% 补给消耗，+50% 治疗速度，冲锋时受到的伤害 -30%&#10;生存强化套件 - 第3级：+25% 装甲，+15% 最大速度和加速度，+15% 补给消耗，+50% 治疗速度，冲锋时受到的伤害 -50%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s107"><Data ss:Type="String">surv_kit_2_item</Data></Cell>
+    <Cell ss:StyleID="s92"><Data ss:Type="String">生存强化套件 - 第2级</Data></Cell>
+    <Cell ss:StyleID="s105"><Data ss:Type="String">生存强化套件。&#10;&#10;+20% 装甲，+12% 最大速度和加速度，+10% 补给消耗，+50% 治疗速度，冲锋时受到的伤害 -30%&#10;&#10;无法移除。可替换为：&#10;生存强化套件 - 第1级：+15% 装甲，+8% 最大速度和加速度，+5% 补给消耗，+50% 治疗速度&#10;生存强化套件 - 第3级：+25% 装甲，+15% 最大速度和加速度，+15% 补给消耗，+50% 治疗速度，冲锋时受到的伤害 -50%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s81"><Data ss:Type="String">surv_kit_3_item</Data></Cell>
+    <Cell ss:StyleID="s92"><Data ss:Type="String">生存强化套件 - 第3级</Data></Cell>
+    <Cell ss:StyleID="s105"><Data ss:Type="String">生存强化套件。&#10;&#10;+25% 装甲，+15% 最大速度和加速度，+15% 补给消耗，+50% 治疗速度，冲锋时受到的伤害 -50%&#10;&#10;无法移除。可替换为：&#10;生存强化套件 - 第1级：+15% 装甲，+8% 最大速度和加速度，+5% 补给消耗，+50% 治疗速度&#10;生存强化套件 - 第2级：+20% 装甲，+12% 最大速度和加速度，+10% 补给消耗，+50% 治疗速度，冲锋时受到的伤害 -30%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s81"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s81"><Data ss:Type="String">hiding_kit_1_item</Data></Cell>
+    <Cell ss:StyleID="s92"><Data ss:Type="String">隐身强化套件 - 第1级</Data></Cell>
+    <Cell ss:StyleID="s105"><Data ss:Type="String">隐身强化套件。&#10;&#10;+5% 装甲，+5% 补给消耗，-10% 静止和移动时的探测半径&#10;&#10;无法移除。之后可替换为：&#10;隐身强化套件 - 第2级：+7% 装甲，+10% 补给消耗，-15% 静止和移动时的探测半径&#10;隐身强化套件 - 第3级：+10% 装甲，+15% 补给消耗，-20% 静止和移动时的探测半径</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s81"><Data ss:Type="String">hiding_kit_2_item</Data></Cell>
+    <Cell ss:StyleID="s92"><Data ss:Type="String">隐身强化套件 - 第2级</Data></Cell>
+    <Cell ss:StyleID="s105"><Data ss:Type="String">隐身强化套件。&#10;&#10;+7% 装甲，+10% 补给消耗，-15% 静止和移动时的探测半径&#10;&#10;无法移除。可替换为：&#10;隐身强化套件 - 第1级：+5% 装甲，+5% 补给消耗，-10% 静止和移动时的探测半径&#10;隐身强化套件 - 第3级：+10% 装甲，+15% 补给消耗，-20% 静止和移动时的探测半径</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s81"><Data ss:Type="String">hiding_kit_3_item</Data></Cell>
+    <Cell ss:StyleID="s92"><Data ss:Type="String">隐身强化套件 - 第3级</Data></Cell>
+    <Cell ss:StyleID="s105"><Data ss:Type="String">隐身强化套件。&#10;&#10;+10% 装甲，+15% 补给消耗，-20% 静止和移动时的探测半径&#10;&#10;无法移除。可替换为：&#10;隐身强化套件 - 第1级：+5% 装甲，+5% 补给消耗，-10% 静止和移动时的探测半径&#10;隐身强化套件 - 第2级：+7% 装甲，+10% 补给消耗，-15% 静止和移动时的探测半径</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s81"><Data ss:Type="String">aim_kit_1_item</Data></Cell>
+    <Cell ss:StyleID="s92"><Data ss:Type="String">精准度强化套件 - 第1级</Data></Cell>
+    <Cell ss:StyleID="s105"><Data ss:Type="String">精准度强化套件。&#10;&#10;+5% 装甲，+5% 补给消耗，+10% 瞄准精度&#10;&#10;无法移除。之后可替换为：&#10;精准度强化套件 - 第2级：缩短当前武器的展开时间（若该武器有展开时间）。+7% 装甲，+10% 补给消耗，+10% 瞄准精度，+10% 射速&#10;精准度强化套件 - 第3级：缩短当前武器的展开时间（若该武器有展开时间）。+10% 装甲，+15% 补给消耗，+10% 瞄准精度，+10% 射速，+10% 武器伤害</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s81"><Data ss:Type="String">aim_kit_2_item</Data></Cell>
+    <Cell ss:StyleID="s92"><Data ss:Type="String">精准度强化套件 - 第2级</Data></Cell>
+    <Cell ss:StyleID="s105"><Data ss:Type="String">精准度强化套件。&#10;&#10;缩短当前武器的展开时间（若该武器有展开时间）。&#10;&#10;+7% 装甲，+10% 补给消耗，+10% 瞄准精度，+10% 射速&#10;&#10;无法移除。可替换为：&#10;精准度强化套件 - 第1级：+5% 装甲，+5% 补给消耗，+10% 瞄准精度&#10;精准度强化套件 - 第3级：缩短当前武器的展开时间（若该武器有展开时间）。+10% 装甲，+15% 补给消耗，+10% 瞄准精度，+10% 射速，+10% 武器伤害</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s81"><Data ss:Type="String">aim_kit_3_item</Data></Cell>
+    <Cell ss:StyleID="s92"><Data ss:Type="String">精准度强化套件 - 第3级</Data></Cell>
+    <Cell ss:StyleID="s105"><Data ss:Type="String">精准度强化套件。&#10;&#10;缩短当前武器的展开时间（若该武器有展开时间）。&#10;&#10;+10% 装甲，+15% 补给消耗，+10% 瞄准精度，+10% 射速，+10% 武器伤害&#10;&#10;无法移除。可替换为：&#10;精准度强化套件 - 第1级：+5% 装甲，+5% 补给消耗，+10% 瞄准精度&#10;精准度强化套件 - 第2级：缩短当前武器的展开时间（若该武器有展开时间）。+7% 装甲，+10% 补给消耗，+10% 瞄准精度，+10% 射速</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s81"><Data ss:Type="String">crew_kit_1_item</Data></Cell>
+    <Cell ss:StyleID="s92"><Data ss:Type="String">乘员强化套件 - 第1级</Data></Cell>
+    <Cell ss:StyleID="s105"><Data ss:Type="String">乘员强化套件。&#10;&#10;缩短该乘员所驾驶车辆的炮管展开时间。&#10;&#10;+10% 车辆最大速度，+5% 补给消耗&#10;&#10;无法移除。之后可替换为：&#10;乘员强化套件 - 第2级：缩短该乘员所驾驶车辆的炮管展开时间。使该小队能够驾驶坦克。+10% 车辆最大速度，+30% 维修速度，+10% 补给消耗&#10;乘员强化套件 - 第3级：缩短该乘员所驾驶车辆的炮管展开时间。使该小队能够驾驶坦克。使该小队能够驾驶直升机。+10% 车辆射速，+10% 车辆武器伤害，+10% 车辆最大速度，+30% 维修速度，+15% 补给消耗</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s81"><Data ss:Type="String">crew_kit_2_item</Data></Cell>
+    <Cell ss:StyleID="s92"><Data ss:Type="String">乘员强化套件 - 第2级</Data></Cell>
+    <Cell ss:StyleID="s105"><Data ss:Type="String">乘员强化套件。&#10;&#10;缩短该乘员所驾驶车辆的炮管展开时间。&#10;使该小队能够驾驶坦克。&#10;&#10;+10% 车辆最大速度，+30% 维修速度，+10% 补给消耗&#10;&#10;无法移除。可替换为：&#10;乘员强化套件 - 第1级：缩短该乘员所驾驶车辆的炮管展开时间。+10% 车辆最大速度，+5% 补给消耗&#10;乘员强化套件 - 第3级：缩短该乘员所驾驶车辆的炮管展开时间。使该小队能够驾驶坦克。使该小队能够驾驶直升机。+10% 车辆射速，+10% 车辆武器伤害，+10% 车辆最大速度，+30% 维修速度，+15% 补给消耗</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s81"><Data ss:Type="String">crew_kit_3_item</Data></Cell>
+    <Cell ss:StyleID="s92"><Data ss:Type="String">乘员强化套件 - 第3级</Data></Cell>
+    <Cell ss:StyleID="s105"><Data ss:Type="String">乘员强化套件。&#10;&#10;缩短该乘员所驾驶车辆的炮管展开时间。&#10;使该小队能够驾驶坦克。&#10;使该小队能够驾驶直升机。&#10;&#10;+10% 车辆射速，+10% 车辆武器伤害，+10% 车辆最大速度，+30% 维修速度，+15% 补给消耗&#10;&#10;无法移除。可替换为：&#10;乘员强化套件 - 第1级：缩短该乘员所驾驶车辆的炮管展开时间。+10% 车辆最大速度，+5% 补给消耗&#10;乘员强化套件 - 第2级：缩短该乘员所驾驶车辆的炮管展开时间。使该小队能够驾驶坦克。+10% 车辆最大速度，+30% 维修速度，+10% 补给消耗</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s81"><Data ss:Type="String">spec_kit_1_item</Data></Cell>
+    <Cell ss:StyleID="s92"><Data ss:Type="String">专家强化套件 - 第1级</Data></Cell>
+    <Cell ss:StyleID="s105"><Data ss:Type="String">专家强化套件。&#10;&#10;为小队添加重型烟雾弹弹药。&#10;&#10;+5% 装甲，+2% 最大速度和加速度，+5% 补给消耗&#10;&#10;无法移除。之后可替换为：&#10;专家强化套件 - 第2级：为小队添加 C4 炸药（例外：已有地雷的小队不会获得）和重型烟雾弹弹药。+7% 装甲，+5% 最大速度和加速度，+10% 补给消耗&#10;专家强化套件 - 第3级：为小队添加 C4 炸药（例外：已有地雷的小队不会获得）和重型烟雾弹弹药。添加破解军团载具的能力。+10% 装甲，+7% 最大速度和加速度，+30% 布雷/排雷速度，+15% 补给消耗</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s81"><Data ss:Type="String">spec_kit_2_item</Data></Cell>
+    <Cell ss:StyleID="s92"><Data ss:Type="String">专家强化套件 - 第2级</Data></Cell>
+    <Cell ss:StyleID="s105"><Data ss:Type="String">专家强化套件。&#10;&#10;为小队添加 C4 炸药（例外：已有地雷的小队不会获得）和重型烟雾弹弹药。&#10;&#10;+7% 装甲，+5% 最大速度和加速度，+10% 补给消耗&#10;&#10;无法移除。可替换为：&#10;专家强化套件 - 第1级：为小队添加重型烟雾弹弹药。+5% 装甲，+2% 最大速度和加速度，+5% 补给消耗&#10;专家强化套件 - 第3级：为小队添加 C4 炸药（例外：已有地雷的小队不会获得）和重型烟雾弹弹药。添加破解军团载具的能力。+10% 装甲，+7% 最大速度和加速度，+30% 布雷/排雷速度，+15% 补给消耗</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s81"><Data ss:Type="String">spec_kit_3_item</Data></Cell>
+    <Cell ss:StyleID="s92"><Data ss:Type="String">专家强化套件 - 第3级</Data></Cell>
+    <Cell ss:StyleID="s105"><Data ss:Type="String">专家强化套件。&#10;&#10;为小队添加 C4 炸药（例外：已有地雷的小队不会获得）和重型烟雾弹弹药。&#10;添加破解军团载具的能力。&#10;&#10;+10% 装甲，+7% 最大速度和加速度，+30% 布雷/排雷速度，+15% 补给消耗&#10;&#10;无法移除。可替换为：&#10;专家强化套件 - 第1级：为小队添加重型烟雾弹弹药。+5% 装甲，+2% 最大速度和加速度，+5% 补给消耗&#10;专家强化套件 - 第2级：为小队添加 C4 炸药（例外：已有地雷的小队不会获得）和重型烟雾弹弹药。+7% 装甲，+5% 最大速度和加速度，+10% 补给消耗</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s81"><Data ss:Type="String">ammo_kit_1_item</Data></Cell>
+    <Cell ss:StyleID="s92"><Data ss:Type="String">耐力强化套件 - 第 1 级</Data></Cell>
+    <Cell ss:StyleID="s105"><Data ss:Type="String">耐力强化套件。&#10;&#10;+5% 装甲，+75% 最大弹药量，+5% 补给消耗&#10;&#10;无法移除。之后可替换为：&#10;耐力强化套件 - 第 2 级：+7% 装甲，+100% 最大弹药量，+10% 补给消耗，冲锋技能范围 +25 米&#10;耐力强化套件 - 第 3 级：+10% 装甲，+125% 最大弹药量，+15% 补给消耗，冲锋技能范围 +35 米</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s81"><Data ss:Type="String">ammo_kit_2_item</Data></Cell>
+    <Cell ss:StyleID="s92"><Data ss:Type="String">耐力强化套件 - 第 2 级</Data></Cell>
+    <Cell ss:StyleID="s105"><Data ss:Type="String">耐力强化套件。&#10;&#10;+7% 装甲，+100% 最大弹药量，+10% 补给消耗，冲锋技能范围 +25 米&#10;&#10;无法移除。可替换为：&#10;耐力强化套件 - 第 1 级：+5% 装甲，+75% 最大弹药量，+5% 补给消耗&#10;耐力强化套件 - 第 3 级：+10% 装甲，+125% 最大弹药量，+15% 补给消耗，冲锋技能范围 +35 米</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s81"><Data ss:Type="String">ammo_kit_3_item</Data></Cell>
+    <Cell ss:StyleID="s92"><Data ss:Type="String">耐力强化套件 - 第 3 级</Data></Cell>
+    <Cell ss:StyleID="s105"><Data ss:Type="String">耐力强化套件。&#10;&#10;+10% 装甲，+125% 最大弹药量，+15% 补给消耗，冲锋技能范围 +35 米&#10;&#10;无法移除。可替换为：&#10;耐力强化套件 - 第 1 级：+5% 装甲，+75% 最大弹药量，+5% 补给消耗&#10;耐力强化套件 - 第 2 级：+7% 装甲，+100% 最大弹药量，+10% 补给消耗，冲锋技能范围 +25 米</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s81"><Data ss:Type="String">medium_cannon_slot</Data></Cell>
+    <Cell ss:StyleID="s92"><Data ss:Type="String">105毫米中型加农炮槽位</Data></Cell>
+    <Cell ss:StyleID="s105"><Data ss:Type="String">装备经典的 105 毫米坦克炮，使用常规弹药：穿甲弹、破甲弹和高爆碎甲弹。可普遍有效打击装甲车辆和步兵，包括厚重建筑内的敌兵。&#10;&#10;射程：120&#10;</Data></Cell>
+   </Row>
+<Row ss:AutoFitHeight="0"><Cell><Data ss:Type="String">td09_ammo_x2_allchain_item</Data></Cell><Cell><Data ss:Type="String">弹药扩容 II - 全车型（×2）</Data></Cell><Cell><Data ss:Type="String">试制09：所有有原版弹药容量升级的载具，弹药容量 ALL:2.0。</Data></Cell></Row>
+<Row ss:AutoFitHeight="0"><Cell><Data ss:Type="String">td09_spares50_allchain_item</Data></Cell><Cell><Data ss:Type="String">独立备件 +50% - 全车型</Data></Cell><Cell><Data ss:Type="String">试制09：所有有原版备件升级的载具/车辆，备用零件 spares 提到原基础值1.5倍。</Data></Cell></Row>
+<Row ss:AutoFitHeight="0"><Cell><Data ss:Type="String">td09_engine_lv4_allchain_item</Data></Cell><Cell><Data ss:Type="String">通用引擎增压 IV - 全车型</Data></Cell><Cell><Data ss:Type="String">试制09：9台有原版引擎链的载具统一提升：本级引擎加速/速度/倒车×1.26，效率×0.85。</Data></Cell></Row>
+<Row ss:AutoFitHeight="0"><Cell><Data ss:Type="String">td09_fire_control_card_item</Data></Cell><Cell><Data ss:Type="String">火控卡 - 全链瞄准</Data></Cell><Cell><Data ss:Type="String">试制09：所有带 accelerated_aiming_upgrade 的坦克/车辆共用（perks ADD alteredAimDeviation）。</Data></Cell></Row>
+<Row ss:AutoFitHeight="0"><Cell><Data ss:Type="String">td09_armor_card_item</Data></Cell><Cell><Data ss:Type="String">防护卡 - 全链装甲（5车）</Data></Cell><Cell><Data ss:Type="String">试制09：5台有装甲链载具的官方最高装甲升级（Bradley/Abrams/M113 carbon, Dozer cage steel, Leopard steel cage）。</Data></Cell></Row>
+<Row ss:AutoFitHeight="0"><Cell><Data ss:Type="String">td09_situational_card_item</Data></Cell><Cell><Data ss:Type="String">态势感知卡（全车系）</Data></Cell><Cell><Data ss:Type="String">态势感知卡&#10;适用：所有带瞄准升级线的坦克与车辆。&#10;效果：视野半径 ×1.25；静止/移动/开火时的探测半径 ×1.25。</Data></Cell></Row>
+<Row ss:AutoFitHeight="0"><Cell><Data ss:Type="String">fnd_abrams_twin120_item</Data></Cell><Cell><Data ss:Type="String">120mm 双管主炮（艾布拉姆斯）</Data></Cell><Cell><Data ss:Type="String">120mm 双管主炮&#10;适用：仅艾布拉姆斯的主炮槽。&#10;两根 120mm 炮管并列，一次点射齐发 2 枚炮弹；装填、弹药消耗与同轴武器同原版。</Data></Cell></Row>
+<Row ss:AutoFitHeight="0"><Cell><Data ss:Type="String">fnd_abrams_triple120_item</Data></Cell><Cell><Data ss:Type="String">120mm 三管主炮（艾布拉姆斯）</Data></Cell><Cell><Data ss:Type="String">120mm 三管主炮&#10;适用：仅艾布拉姆斯的主炮槽。&#10;三根 120mm 炮管并列，一次点射齐发 3 枚炮弹；装填、弹药消耗与同轴武器同原版。</Data></Cell></Row>
+<Row ss:AutoFitHeight="0"><Cell><Data ss:Type="String">fnd_abrams_quad120_item</Data></Cell><Cell><Data ss:Type="String">120mm 四管主炮（艾布拉姆斯）</Data></Cell><Cell><Data ss:Type="String">120mm 四管主炮&#10;适用：仅艾布拉姆斯的主炮槽。&#10;四根 120mm 炮管并列，一次点射齐发 4 枚炮弹；装填、弹药消耗与同轴武器同原版。</Data></Cell></Row>
+<Row ss:AutoFitHeight="0"><Cell><Data ss:Type="String">td09_gun_combo_card_item</Data></Cell><Cell><Data ss:Type="String">综合卡 - 弹药×2 + 火控瞄准 + 态势感知</Data></Cell><Cell><Data ss:Type="String">试制09同表合成：tank/car gun_upgrades字段同时解析 弹药×2行 + accelerated_aiming行 + 态势感知行。引擎/装甲跨表不可合并。</Data></Cell></Row>
+<Row ss:AutoFitHeight="0"><Cell><Data ss:Type="String">td09_engine_boost1_item</Data></Cell><Cell><Data ss:Type="String">通用引擎增压 I</Data></Cell><Cell><Data ss:Type="String">通用引擎增压 I&#10;适用：所有带引擎升级线的坦克与车辆。&#10;效果：最大速度、加速度、倒车速度、减速度 ×1.8。&#10;代价：燃油消耗、补给消耗 ×1.15。</Data></Cell></Row>
+<Row ss:AutoFitHeight="0"><Cell><Data ss:Type="String">td09_engine_boost2_item</Data></Cell><Cell><Data ss:Type="String">通用引擎增压 II</Data></Cell><Cell><Data ss:Type="String">通用引擎增压 II&#10;适用：所有带引擎升级线的坦克与车辆。&#10;效果：最大速度、加速度、倒车速度、减速度 ×2.4。&#10;代价：燃油消耗、补给消耗 ×1.15。</Data></Cell></Row>
+<Row ss:AutoFitHeight="0"><Cell><Data ss:Type="String">td09_ammo_x3_item</Data></Cell><Cell><Data ss:Type="String">通用弹药扩容 ×3（含火控瞄准）</Data></Cell><Cell><Data ss:Type="String">通用弹药扩容 ×3（含火控瞄准）&#10;适用：所有原版带弹药容量升级的坦克与车辆。&#10;效果：全部弹种弹药容量 ×3；同时附带原版火控瞄准（降低瞄准偏差）。</Data></Cell></Row>
+<Row ss:AutoFitHeight="0"><Cell><Data ss:Type="String">td09_spares_x3_item</Data></Cell><Cell><Data ss:Type="String">通用备件扩容 ×3</Data></Cell><Cell><Data ss:Type="String">通用备件扩容 ×3&#10;适用：所有原版带备件升级的坦克与车辆。&#10;效果：备用零件变为基础值的 3 倍（例：艾布拉姆斯坦克 2500 → 7500；M113 装甲运兵车 1500 → 4500）。</Data></Cell></Row>
+<Row ss:AutoFitHeight="0"><Cell><Data ss:Type="String">td09_armor_abrams_1_item</Data></Cell><Cell><Data ss:Type="String">强化碳纤维装甲 I - 艾布拉姆斯</Data></Cell><Cell><Data ss:Type="String">试制09：在艾布拉姆斯原版最高碳纤维装甲的模块装甲层数值上×1.5（I）。原版重量与减速代价保留。仅艾布拉姆斯可用。</Data></Cell></Row>
+<Row ss:AutoFitHeight="0"><Cell><Data ss:Type="String">td09_armor_abrams_2_item</Data></Cell><Cell><Data ss:Type="String">强化碳纤维装甲 II - 艾布拉姆斯</Data></Cell><Cell><Data ss:Type="String">试制09：在艾布拉姆斯原版最高碳纤维装甲的模块装甲层数值上×2.0（II）。原版重量与减速代价保留。仅艾布拉姆斯可用。</Data></Cell></Row>
+<Row ss:AutoFitHeight="0"><Cell><Data ss:Type="String">td09_armor_bradley_1_item</Data></Cell><Cell><Data ss:Type="String">强化碳纤维装甲 I - 布拉德利</Data></Cell><Cell><Data ss:Type="String">试制09：在布拉德利原版最高碳纤维装甲的模块装甲层数值上×1.5（I）。原版重量与减速代价保留。仅布拉德利可用。</Data></Cell></Row>
+<Row ss:AutoFitHeight="0"><Cell><Data ss:Type="String">td09_armor_bradley_2_item</Data></Cell><Cell><Data ss:Type="String">强化碳纤维装甲 II - 布拉德利</Data></Cell><Cell><Data ss:Type="String">试制09：在布拉德利原版最高碳纤维装甲的模块装甲层数值上×2.0（II）。原版重量与减速代价保留。仅布拉德利可用。</Data></Cell></Row>
+<Row ss:AutoFitHeight="0"><Cell><Data ss:Type="String">td09_armor_m113_1_item</Data></Cell><Cell><Data ss:Type="String">强化碳纤维装甲 I - M113</Data></Cell><Cell><Data ss:Type="String">试制09：在M113原版最高碳纤维装甲的模块装甲层数值上×1.5（I）。原版重量与减速代价保留。仅M113可用。</Data></Cell></Row>
+<Row ss:AutoFitHeight="0"><Cell><Data ss:Type="String">td09_armor_m113_2_item</Data></Cell><Cell><Data ss:Type="String">强化碳纤维装甲 II - M113</Data></Cell><Cell><Data ss:Type="String">试制09：在M113原版最高碳纤维装甲的模块装甲层数值上×2.0（II）。原版重量与减速代价保留。仅M113可用。</Data></Cell></Row>
+<Row ss:AutoFitHeight="0"><Cell><Data ss:Type="String">td09_armor_leopard_1_item</Data></Cell><Cell><Data ss:Type="String">强化钢笼装甲 I - Leopard</Data></Cell><Cell><Data ss:Type="String">试制09：在Leopard原版最高钢笼装甲的模块装甲层数值上×1.5（I）。原版重量与减速代价保留。仅Leopard可用。</Data></Cell></Row>
+<Row ss:AutoFitHeight="0"><Cell><Data ss:Type="String">td09_armor_leopard_2_item</Data></Cell><Cell><Data ss:Type="String">强化钢笼装甲 II - Leopard</Data></Cell><Cell><Data ss:Type="String">试制09：在Leopard原版最高钢笼装甲的模块装甲层数值上×2.0（II）。原版重量与减速代价保留。仅Leopard可用。</Data></Cell></Row>
+<Row ss:AutoFitHeight="0"><Cell><Data ss:Type="String">td09_armor_dozer_1_item</Data></Cell><Cell><Data ss:Type="String">强化钢笼装甲 I - 推土机</Data></Cell><Cell><Data ss:Type="String">试制09：在推土机原版最高钢笼装甲的模块装甲层数值上×1.5（I）。原版重量与减速代价保留。仅推土机可用。</Data></Cell></Row>
+<Row ss:AutoFitHeight="0"><Cell><Data ss:Type="String">td09_armor_dozer_2_item</Data></Cell><Cell><Data ss:Type="String">强化钢笼装甲 II - 推土机</Data></Cell><Cell><Data ss:Type="String">试制09：在推土机原版最高钢笼装甲的模块装甲层数值上×2.0（II）。原版重量与减速代价保留。仅推土机可用。</Data></Cell></Row>
+<Row ss:AutoFitHeight="0"><Cell><Data ss:Type="String">td09_composite_armor_1_item</Data></Cell><Cell><Data ss:Type="String">通用复合装甲 I（5车）</Data></Cell><Cell><Data ss:Type="String">通用复合装甲 I&#10;适用：艾布拉姆斯坦克、布拉德利步兵战车、M113 装甲运兵车、豹式 C2A1、推土机（5 车通用）。&#10;效果：装甲材质改为复合装甲——动能、破甲、热能、高爆、破片、火焰各取最优抗性；装甲厚度 ×1.5。&#10;保留原版装甲的重量、减速代价。</Data></Cell></Row>
+<Row ss:AutoFitHeight="0"><Cell><Data ss:Type="String">td09_composite_armor_2_item</Data></Cell><Cell><Data ss:Type="String">通用复合装甲 II（5车）</Data></Cell><Cell><Data ss:Type="String">通用复合装甲 II&#10;适用：艾布拉姆斯坦克、布拉德利步兵战车、M113 装甲运兵车、豹式 C2A1、推土机（5 车通用）。&#10;效果：装甲材质改为复合装甲——动能、破甲、热能、高爆、破片、火焰各取最优抗性；装甲厚度 ×2.0。&#10;保留原版装甲的重量、减速代价。</Data></Cell></Row>
+<Row ss:AutoFitHeight="0"><Cell><Data ss:Type="String">td09_twin_minigun_item</Data></Cell><Cell><Data ss:Type="String">双管加特林（车载 / 步兵）</Data></Cell><Cell><Data ss:Type="String">双管加特林（车载 / 步兵）&#10;双管 7.62×51 毫米 M134 转管机枪，40 发连射（与原版相同），双管交替射击。&#10;适用：艾布拉姆斯坦克、M109 自走榴弹炮、M113 装甲运兵车、整合者坦克、整合者推土机、悍马等载具的机枪槽；带通用重武器槽的步兵小队；终结者小队。</Data></Cell></Row>
+<Row ss:AutoFitHeight="0"><Cell><Data ss:Type="String">td09_bradley_triple25_item</Data></Cell><Cell><Data ss:Type="String">三管 25 毫米加农炮（布拉德利）</Data></Cell><Cell><Data ss:Type="String">三管 25 毫米加农炮（布拉德利）&#10;适用：仅布拉德利步兵战车的主炮槽。&#10;将 25 毫米 M242 机炮改为三根平行炮管；一次点射 3–6 发（与原版相同）。</Data></Cell></Row>
+<Row ss:AutoFitHeight="0"><Cell><Data ss:Type="String">td09_light_howitzer_triple_item</Data></Cell><Cell><Data ss:Type="String">轻型平台 105 毫米榴弹炮（三管）</Data></Cell><Cell><Data ss:Type="String">轻型平台 105 毫米榴弹炮（三管）&#10;适用：仅轻型平台的主炮槽。&#10;三根 105 毫米炮管并列，一次齐射 3 发；其余数据同原版。</Data></Cell></Row>
+<Row ss:AutoFitHeight="0"><Cell><Data ss:Type="String">td09_light_howitzer_quad_item</Data></Cell><Cell><Data ss:Type="String">轻型平台 105 毫米榴弹炮（四管）</Data></Cell><Cell><Data ss:Type="String">轻型平台 105 毫米榴弹炮（四管）&#10;适用：仅轻型平台的主炮槽。&#10;四根 105 毫米炮管并列，一次齐射 4 发；其余数据同原版。</Data></Cell></Row>
+<Row ss:AutoFitHeight="0"><Cell><Data ss:Type="String">td09_heavy_howitzer_triple_item</Data></Cell><Cell><Data ss:Type="String">重型平台 155 毫米榴弹炮（三管）</Data></Cell><Cell><Data ss:Type="String">重型平台 155 毫米榴弹炮（三管）&#10;适用：仅重型平台的主炮槽。&#10;三根 155 毫米炮管并列，一次齐射 3 发；其余数据同原版。</Data></Cell></Row>
+<Row ss:AutoFitHeight="0"><Cell><Data ss:Type="String">td09_heavy_howitzer_quad_item</Data></Cell><Cell><Data ss:Type="String">重型平台 155 毫米榴弹炮（四管）</Data></Cell><Cell><Data ss:Type="String">重型平台 155 毫米榴弹炮（四管）&#10;适用：仅重型平台的主炮槽。&#10;四根 155 毫米炮管并列，一次齐射 4 发；其余数据同原版。</Data></Cell></Row>
+<Row ss:AutoFitHeight="0"><Cell><Data ss:Type="String">td09_twin_gl_mk19_item</Data></Cell><Cell><Data ss:Type="String">双管 Mk19 榴弹发射器（车载 / 步兵）</Data></Cell><Cell><Data ss:Type="String">双管 Mk19 榴弹发射器（车载 / 步兵）&#10;双管 40 毫米 Mk19 榴弹发射器，一次点射 4–6 发（与原版相同），双管交替射击。&#10;适用：可装 Mk19 的载具（艾布拉姆斯坦克、M109 自走榴弹炮、M113 装甲运兵车、整合者坦克、整合者推土机、史崔克、整合者武装改装车、悍马、重型平台、推土机等）；步兵与终结者的通用重武器槽。</Data></Cell></Row>
+
+
+
+
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <PageMargins x:Bottom="0.984251969" x:Left="0.78740157499999996"
+     x:Right="0.78740157499999996" x:Top="0.984251969"/>
+   </PageSetup>
+   <Unsynced/>
+   <Print>
+    <ValidPrinterInfo/>
+    <PaperSizeIndex>9</PaperSizeIndex>
+    <HorizontalResolution>600</HorizontalResolution>
+    <VerticalResolution>600</VerticalResolution>
+   </Print>
+   <Selected/>
+   <FreezePanes/>
+   <FrozenNoSplit/>
+   <SplitHorizontal>1</SplitHorizontal>
+   <TopRowBottomPane>388</TopRowBottomPane>
+   <SplitVertical>1</SplitVertical>
+   <LeftColumnRightPane>1</LeftColumnRightPane>
+   <ActivePane>0</ActivePane>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+    </Pane>
+    <Pane>
+     <Number>1</Number>
+    </Pane>
+    <Pane>
+     <Number>2</Number>
+     <ActiveRow>1</ActiveRow>
+    </Pane>
+    <Pane>
+     <Number>0</Number>
+     <ActiveRow>406</ActiveRow>
+     <ActiveCol>4</ActiveCol>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+</Workbook>

@@ -1,0 +1,4 @@
+version	2							
+fnd_small_turret_minigun.mg_turret01.spMG	sight	pyramid	0.647751 -0.0629377 -0.00121695	8.8818e-16 0 0 1	0.352203 0.0781008 0.0710057			
+fnd_small_turret_minigun.man01	man	man	-0.0672377 0.0366247 -0.730707	6.66135e-16 0 0 1	1 1 1			
+fnd_small_turret_minigun.mg_turret01.spMG02	sight	pyramid	0.647751 0.0670623 -0.00121695	8.8818e-16 0 0 1	0.352203 0.0781008 0.0710057			

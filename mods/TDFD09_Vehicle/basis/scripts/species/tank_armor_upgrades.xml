@@ -1,0 +1,1201 @@
+<?xml version="1.0"?>
+<?mso-application progid="Excel.Sheet"?>
+<Workbook xmlns="urn:schemas-microsoft-com:office:spreadsheet"
+ xmlns:o="urn:schemas-microsoft-com:office:office"
+ xmlns:x="urn:schemas-microsoft-com:office:excel"
+ xmlns:ss="urn:schemas-microsoft-com:office:spreadsheet"
+ xmlns:html="http://www.w3.org/TR/REC-html40">
+ <DocumentProperties xmlns="urn:schemas-microsoft-com:office:office">
+  <LastAuthor>Igor Macko</LastAuthor>
+  <Created>2005-02-26T16:04:39Z</Created>
+  <LastSaved>2026-04-28T15:21:57Z</LastSaved>
+  <Version>16.00</Version>
+ </DocumentProperties>
+ <OfficeDocumentSettings xmlns="urn:schemas-microsoft-com:office:office">
+  <Colors>
+   <Color>
+    <Index>16</Index>
+    <RGB>#8080FF</RGB>
+   </Color>
+   <Color>
+    <Index>17</Index>
+    <RGB>#802060</RGB>
+   </Color>
+   <Color>
+    <Index>18</Index>
+    <RGB>#FFFFC0</RGB>
+   </Color>
+   <Color>
+    <Index>19</Index>
+    <RGB>#A0E0E0</RGB>
+   </Color>
+   <Color>
+    <Index>20</Index>
+    <RGB>#600080</RGB>
+   </Color>
+   <Color>
+    <Index>22</Index>
+    <RGB>#0080C0</RGB>
+   </Color>
+   <Color>
+    <Index>23</Index>
+    <RGB>#C0C0FF</RGB>
+   </Color>
+   <Color>
+    <Index>33</Index>
+    <RGB>#69FFFF</RGB>
+   </Color>
+   <Color>
+    <Index>36</Index>
+    <RGB>#A6CAF0</RGB>
+   </Color>
+   <Color>
+    <Index>37</Index>
+    <RGB>#CC9CCC</RGB>
+   </Color>
+   <Color>
+    <Index>39</Index>
+    <RGB>#E3E3E3</RGB>
+   </Color>
+   <Color>
+    <Index>42</Index>
+    <RGB>#339933</RGB>
+   </Color>
+   <Color>
+    <Index>43</Index>
+    <RGB>#999933</RGB>
+   </Color>
+   <Color>
+    <Index>44</Index>
+    <RGB>#996633</RGB>
+   </Color>
+   <Color>
+    <Index>45</Index>
+    <RGB>#996666</RGB>
+   </Color>
+   <Color>
+    <Index>48</Index>
+    <RGB>#3333CC</RGB>
+   </Color>
+   <Color>
+    <Index>49</Index>
+    <RGB>#336666</RGB>
+   </Color>
+   <Color>
+    <Index>52</Index>
+    <RGB>#663300</RGB>
+   </Color>
+   <Color>
+    <Index>55</Index>
+    <RGB>#424242</RGB>
+   </Color>
+  </Colors>
+ </OfficeDocumentSettings>
+ <ExcelWorkbook xmlns="urn:schemas-microsoft-com:office:excel">
+  <WindowHeight>5880</WindowHeight>
+  <WindowWidth>21570</WindowWidth>
+  <WindowTopX>32767</WindowTopX>
+  <WindowTopY>32767</WindowTopY>
+  <RefModeR1C1/>
+  <ProtectStructure>False</ProtectStructure>
+  <ProtectWindows>False</ProtectWindows>
+ </ExcelWorkbook>
+ <Styles>
+  <Style ss:ID="Default" ss:Name="Normal">
+   <Alignment ss:Vertical="Bottom"/>
+   <Borders/>
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss"/>
+   <Interior/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s62">
+   <Borders/>
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss"/>
+  </Style>
+  <Style ss:ID="s63">
+   <Borders/>
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss" ss:Color="#FFFFFF"/>
+   <Interior ss:Color="#3333CC" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s64">
+   <Borders/>
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss" ss:Color="#CC99FF"/>
+   <Interior ss:Color="#000000" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s65">
+   <Borders>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="2"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss" ss:Color="#CC99FF"/>
+   <Interior ss:Color="#000000" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s66">
+   <Borders/>
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss" ss:Color="#CC99FF"/>
+   <Interior ss:Color="#000000" ss:Pattern="Solid"/>
+   <NumberFormat ss:Format="@"/>
+  </Style>
+  <Style ss:ID="s67">
+   <Borders/>
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss" ss:Color="#000000"/>
+   <Interior ss:Color="#3366FF" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s68">
+   <Borders/>
+   <Interior ss:Color="#FFFF00" ss:Pattern="Solid"/>
+   <NumberFormat ss:Format="Fixed"/>
+  </Style>
+  <Style ss:ID="s69">
+   <Borders/>
+   <Interior ss:Color="#FFFF00" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s70">
+   <Borders>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="3"/>
+   </Borders>
+   <Interior ss:Color="#FFFF00" ss:Pattern="Solid"/>
+   <NumberFormat ss:Format="Fixed"/>
+  </Style>
+  <Style ss:ID="s71">
+   <Borders/>
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss"/>
+   <Interior ss:Color="#FFFF00" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s72">
+   <Alignment ss:Vertical="Bottom"/>
+   <Borders/>
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss"/>
+   <Interior ss:Color="#FFFF00" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s73">
+   <Borders/>
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss"/>
+   <Interior ss:Color="#CCFFCC" ss:Pattern="Solid"/>
+   <NumberFormat ss:Format="Fixed"/>
+  </Style>
+  <Style ss:ID="s74">
+   <Borders/>
+   <Interior/>
+  </Style>
+  <Style ss:ID="s75">
+   <Borders>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="3"/>
+   </Borders>
+   <Interior/>
+   <NumberFormat ss:Format="Fixed"/>
+  </Style>
+  <Style ss:ID="s76">
+   <Borders/>
+   <Interior ss:Color="#FF0000" ss:Pattern="Solid"/>
+   <NumberFormat ss:Format="Fixed"/>
+  </Style>
+  <Style ss:ID="s77">
+   <Borders/>
+   <Interior/>
+   <NumberFormat ss:Format="Fixed"/>
+  </Style>
+  <Style ss:ID="s78">
+   <Borders/>
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss"/>
+   <Interior ss:Color="#C0C0C0" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s79">
+   <Alignment ss:Vertical="Bottom"/>
+   <Borders/>
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss"/>
+   <Interior ss:Color="#00B050" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s80">
+   <Borders>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="3"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss"/>
+   <Interior ss:Color="#FFFF00" ss:Pattern="Solid"/>
+   <NumberFormat ss:Format="@"/>
+  </Style>
+  <Style ss:ID="s81">
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss"/>
+   <Interior ss:Color="#CCFFCC" ss:Pattern="Solid"/>
+   <NumberFormat ss:Format="@"/>
+  </Style>
+  <Style ss:ID="s82">
+   <Borders/>
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss"/>
+   <Interior ss:Color="#FFFF00" ss:Pattern="Solid"/>
+   <NumberFormat ss:Format="@"/>
+  </Style>
+  <Style ss:ID="s83">
+   <Borders/>
+   <Interior ss:Color="#999933" ss:Pattern="Solid"/>
+   <NumberFormat ss:Format="Fixed"/>
+  </Style>
+  <Style ss:ID="s84">
+   <Borders>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="3"/>
+   </Borders>
+   <Interior ss:Color="#CCFFCC" ss:Pattern="Solid"/>
+   <NumberFormat ss:Format="@"/>
+  </Style>
+  <Style ss:ID="s85">
+   <Borders/>
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss"/>
+   <Interior/>
+   <NumberFormat ss:Format="Fixed"/>
+  </Style>
+  <Style ss:ID="s86">
+   <Borders/>
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss"/>
+   <Interior ss:Color="#FFFF00" ss:Pattern="Solid"/>
+   <NumberFormat ss:Format="Fixed"/>
+  </Style>
+  <Style ss:ID="s87">
+   <Borders/>
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss"/>
+   <Interior ss:Color="#CCFFCC" ss:Pattern="Solid"/>
+   <NumberFormat ss:Format="@"/>
+  </Style>
+ </Styles>
+ <Worksheet ss:Name="tanks">
+  <Table ss:ExpandedColumnCount="23" ss:ExpandedRowCount="45" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s62" ss:DefaultColumnWidth="51"
+   ss:DefaultRowHeight="12.5625">
+   <Column ss:StyleID="s63" ss:Width="168"/>
+   <Column ss:StyleID="s63" ss:Width="85.5"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="32.25"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="83.25" ss:Span="1"/>
+   <Column ss:Index="6" ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="62.25"/>
+   <Column ss:StyleID="s62" ss:Width="87.75"/>
+   <Column ss:StyleID="s62" ss:Width="99"/>
+   <Column ss:StyleID="s62" ss:Width="102.75"/>
+   <Column ss:StyleID="s62" ss:Width="74.25" ss:Span="3"/>
+   <Column ss:Index="14" ss:StyleID="s62" ss:Width="98.25"/>
+   <Column ss:StyleID="s62" ss:Width="38.25"/>
+   <Column ss:StyleID="s62" ss:Width="29.25"/>
+   <Column ss:StyleID="s62" ss:Width="102"/>
+   <Column ss:StyleID="s62" ss:Width="110.25"/>
+   <Column ss:StyleID="s62" ss:Width="81.75"/>
+   <Column ss:StyleID="s62" ss:Width="531"/>
+   <Column ss:StyleID="s62" ss:Width="64.5"/>
+   <Column ss:StyleID="s62" ss:Width="57.75"/>
+   <Column ss:StyleID="s62" ss:Width="210"/>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s64">
+    <Cell><Data ss:Type="String">sysname</Data></Cell>
+    <Cell><Data ss:Type="String">unit_sysname</Data></Cell>
+    <Cell><Data ss:Type="String">mass</Data></Cell>
+    <Cell><Data ss:Type="String">max_acceleration</Data></Cell>
+    <Cell><Data ss:Type="String">max_deceleration</Data></Cell>
+    <Cell><Data ss:Type="String">max_velocity</Data></Cell>
+    <Cell><Data ss:Type="String">deceleration_factor</Data></Cell>
+    <Cell><Data ss:Type="String">max_reverse_velocity</Data></Cell>
+    <Cell><Data ss:Type="String">max_oscillation_angle</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">max_vert_angle</Data></Cell>
+    <Cell><Data ss:Type="String">angle_accel</Data></Cell>
+    <Cell><Data ss:Type="String">angle_velocity</Data></Cell>
+    <Cell><Data ss:Type="String">turn_radius</Data></Cell>
+    <Cell><Data ss:Type="String">turn_radius_deviation</Data></Cell>
+    <Cell><Data ss:Type="String">abilities</Data></Cell>
+    <Cell><Data ss:Type="String">perks</Data></Cell>
+    <Cell><Data ss:Type="String">detection_radius_stay</Data></Cell>
+    <Cell><Data ss:Type="String">detection_radius_move</Data></Cell>
+    <Cell><Data ss:Type="String">fuel_consumption</Data></Cell>
+    <Cell><Data ss:Type="String">modules</Data></Cell>
+    <Cell><Data ss:Type="String">unit_class</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">supply_cost</Data><Comment
+      ss:Author="Dmitriy Babkin"><ss:Data
+       xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Face="Tahoma"
+         x:CharSet="204" x:Family="Swiss" html:Size="9" html:Color="#000000">Dmitriy Babkin:</Font></B><Font
+        html:Face="Tahoma" x:CharSet="204" x:Family="Swiss" html:Size="9"
+        html:Color="#000000">&#10;Сколько суплая получит игрок, если разберет юнит</Font></ss:Data></Comment></Cell>
+    <Cell><Data ss:Type="String">mesh</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s67"><Data ss:Type="String">fnd_bradley_blocks_armor_upgrade</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">Fnd_bradley</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s69"/>
+    <Cell ss:StyleID="s70"/>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s71"/>
+    <Cell ss:StyleID="s71"/>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">bradley_tracks,bradley_blocks_cargo,bradley_gun,bradley_blocks_engine,bradley_blocks_base,bradley_blocks_turret</Data></Cell>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s73"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s67"><Data ss:Type="String">fnd_bradley_ceramic_armor_upgrade</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">Fnd_bradley</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s69"/>
+    <Cell ss:StyleID="s70"/>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s71"/>
+    <Cell ss:StyleID="s71"/>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">bradley_tracks,bradley_ceramic_cargo,bradley_gun,bradley_ceramic_engine,bradley_ceramic_base,bradley_ceramic_turret</Data></Cell>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s73"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s67"><Data ss:Type="String">fnd_bradley_junk_armor_upgrade</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">Fnd_bradley</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s69"/>
+    <Cell ss:StyleID="s70"/>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s71"/>
+    <Cell ss:StyleID="s71"/>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">bradley_tracks,bradley_junk_cargo,bradley_gun,bradley_junk_engine,bradley_junk_base,bradley_turret</Data></Cell>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s73"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s67"><Data ss:Type="String">fnd_bradley_carbon_armor_upgrade</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">Fnd_bradley</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell ss:StyleID="s69"/>
+    <Cell ss:StyleID="s70"/>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s71"/>
+    <Cell ss:StyleID="s71"/>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">bradley_tracks,bradley_carbon_cargo,bradley_gun,bradley_carbon_engine,bradley_carbon_base,bradley_carbon_turret</Data></Cell>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s73"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s67"><Data ss:Type="String">dozer_junk_armor_upgrade</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">Res_dozer</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s75"/>
+    <Cell ss:StyleID="s76"/>
+    <Cell ss:StyleID="s76"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s77"/>
+    <Cell ss:StyleID="s77"/>
+    <Cell ss:StyleID="s78"/>
+    <Cell ss:StyleID="s78"/>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:StyleID="s80"><Data ss:Type="String">res_heavy_platform_mg,dozer_tracks,dozer_junk_engine,dozer_junk_base</Data></Cell>
+    <Cell ss:StyleID="s81"><Data ss:Type="String">medium_vehicle</Data></Cell>
+    <Cell ss:StyleID="s82"/>
+    <Cell ss:StyleID="s73"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s67"><Data ss:Type="String">dozer_steel_armor_upgrade</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">Res_dozer</Data></Cell>
+    <Cell ss:StyleID="s83"><Data ss:Type="String">*1.3</Data></Cell>
+    <Cell ss:StyleID="s76"><Data ss:Type="String">*0.7</Data></Cell>
+    <Cell ss:StyleID="s76"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s76"><Data ss:Type="String">*0.7</Data></Cell>
+    <Cell ss:StyleID="s83"><Data ss:Type="String">*1.3</Data></Cell>
+    <Cell ss:StyleID="s76"><Data ss:Type="String">*0.7</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s75"/>
+    <Cell ss:StyleID="s76"/>
+    <Cell ss:StyleID="s76"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s77"/>
+    <Cell ss:StyleID="s77"/>
+    <Cell ss:StyleID="s78"/>
+    <Cell ss:StyleID="s78"/>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">*1.3</Data></Cell>
+    <Cell ss:StyleID="s80"><Data ss:Type="String">res_heavy_platform_mg,dozer_tracks,dozer_steel_engine,dozer_steel_base</Data></Cell>
+    <Cell ss:StyleID="s82"><Data ss:Type="String">heavy_vehicle</Data></Cell>
+    <Cell ss:StyleID="s82"/>
+    <Cell ss:StyleID="s73"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s67"><Data ss:Type="String">dozer_cage_steel_armor_upgrade</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">Res_dozer</Data></Cell>
+    <Cell ss:StyleID="s83"><Data ss:Type="String">*1.4</Data></Cell>
+    <Cell ss:StyleID="s76"><Data ss:Type="String">*0.6</Data></Cell>
+    <Cell ss:StyleID="s76"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s76"><Data ss:Type="String">*0.6</Data></Cell>
+    <Cell ss:StyleID="s83"><Data ss:Type="String">*1.4</Data></Cell>
+    <Cell ss:StyleID="s76"><Data ss:Type="String">*0.6</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s75"/>
+    <Cell ss:StyleID="s76"/>
+    <Cell ss:StyleID="s76"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s77"/>
+    <Cell ss:StyleID="s77"/>
+    <Cell ss:StyleID="s78"/>
+    <Cell ss:StyleID="s78"/>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">*1.4</Data></Cell>
+    <Cell ss:StyleID="s80"><Data ss:Type="String">res_heavy_platform_mg,dozer_tracks,dozer_cage_steel_engine,dozer_cage_steel_base</Data></Cell>
+    <Cell ss:StyleID="s82"><Data ss:Type="String">heavy_vehicle</Data></Cell>
+    <Cell ss:StyleID="s82"/>
+    <Cell ss:StyleID="s73"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s67"><Data ss:Type="String">fnd_abrams_ceramic_armor_upgrade</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">Fnd_abrams</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s69"/>
+    <Cell ss:StyleID="s70"/>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s71"/>
+    <Cell ss:StyleID="s71"/>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">abrams_tracks,abrams_gun,abrams_ceramic_engine,abrams_ceramic_base,abrams_ceramic_turret</Data></Cell>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s73"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s67"><Data ss:Type="String">fnd_abrams_junk_armor_upgrade</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">Fnd_abrams</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s69"/>
+    <Cell ss:StyleID="s70"/>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s71"/>
+    <Cell ss:StyleID="s71"/>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">abrams_tracks,abrams_gun,abrams_junk_engine,abrams_junk_base,abrams_turret,abrams_junk_turret</Data></Cell>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s73"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s67"><Data ss:Type="String">fnd_abrams_carbon_armor_upgrade</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">Fnd_abrams</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell ss:StyleID="s69"/>
+    <Cell ss:StyleID="s70"/>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s71"/>
+    <Cell ss:StyleID="s71"/>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">abrams_tracks,abrams_gun,abrams_carbon_engine,abrams_carbon_base,abrams_carbon_turret</Data></Cell>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s73"/>
+   </Row>
+   <Row ss:Index="13" ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s67"><Data ss:Type="String">fnd_m113_ceramic_armor_upgrade</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">Fnd_m113</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s69"/>
+    <Cell ss:StyleID="s70"/>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s71"/>
+    <Cell ss:StyleID="s71"/>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:StyleID="s84"><Data ss:Type="String">m113_tracks,m113_ceramic_cargo,m113_turret_armor,m113_ceramic_engine,m113_ceramic_base</Data></Cell>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s73"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s67"><Data ss:Type="String">fnd_m113_junk_armor_upgrade</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">Fnd_m113</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s69"/>
+    <Cell ss:StyleID="s70"/>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s71"/>
+    <Cell ss:StyleID="s71"/>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:StyleID="s84"><Data ss:Type="String">m113_tracks,m113_junk_cargo,m113_turret,m113_junk_engine,m113_junk_base</Data></Cell>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s73"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s67"><Data ss:Type="String">fnd_m113_carbon_armor_upgrade</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">Fnd_m113</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell ss:StyleID="s69"/>
+    <Cell ss:StyleID="s70"/>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s71"/>
+    <Cell ss:StyleID="s71"/>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell ss:StyleID="s84"><Data ss:Type="String">m113_tracks,m113_carbon_cargo,m113_turret_armor,m113_carbon_engine,m113_carbon_base</Data></Cell>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s73"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="23" ss:StyleID="s85"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">leopard_junk_armor_upgrade</Data></Cell>
+    <Cell><Data ss:Type="String">Leopard</Data></Cell>
+    <Cell ss:StyleID="s86"><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell ss:StyleID="s86"><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell ss:StyleID="s86"><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell ss:StyleID="s86"><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell ss:StyleID="s86"><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell ss:StyleID="s86"><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell ss:Index="19" ss:StyleID="s72"><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell ss:StyleID="s87"><Data ss:Type="String">leopard_junk_tracks,leopard_junk_gun,leopard_junk_turret,leopard_junk_engine,leopard_junk_base</Data></Cell>
+    <Cell ss:Index="23" ss:StyleID="s85"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">leopard_steel_armor_upgrade</Data></Cell>
+    <Cell><Data ss:Type="String">Leopard</Data></Cell>
+    <Cell ss:StyleID="s86"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:StyleID="s86"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s86"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s86"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s86"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:StyleID="s86"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:Index="19" ss:StyleID="s72"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:StyleID="s87"><Data ss:Type="String">leopard_steel_tracks,leopard_steel_gun,leopard_steel_turret,leopard_steel_engine,leopard_steel_base</Data></Cell>
+    <Cell ss:Index="23" ss:StyleID="s85"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">leopard_steel_cage_armor_upgrade</Data></Cell>
+    <Cell><Data ss:Type="String">Leopard</Data></Cell>
+    <Cell ss:StyleID="s86"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:StyleID="s86"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s86"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s86"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s86"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:StyleID="s86"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:Index="19" ss:StyleID="s72"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:StyleID="s87"><Data ss:Type="String">leopard_steel_cage_tracks,leopard_steel_cage_gun,leopard_steel_cage_turret,leopard_steel_cage_engine,leopard_steel_cage_base</Data></Cell>
+    <Cell ss:Index="23" ss:StyleID="s85"/>
+   </Row>
+<Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s67"><Data ss:Type="String">td09_armor_abrams_1_upgrade</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">Fnd_abrams</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell ss:StyleID="s69"/>
+    <Cell ss:StyleID="s70"/>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s71"/>
+    <Cell ss:StyleID="s71"/>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">td09_armor1_abrams_tracks,td09_armor1_abrams_gun,td09_armor1_abrams_carbon_engine,td09_armor1_abrams_carbon_base,td09_armor1_abrams_carbon_turret</Data></Cell>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s73"/>
+   </Row>
+<Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s67"><Data ss:Type="String">td09_armor_abrams_2_upgrade</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">Fnd_abrams</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell ss:StyleID="s69"/>
+    <Cell ss:StyleID="s70"/>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s71"/>
+    <Cell ss:StyleID="s71"/>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">td09_armor2_abrams_tracks,td09_armor2_abrams_gun,td09_armor2_abrams_carbon_engine,td09_armor2_abrams_carbon_base,td09_armor2_abrams_carbon_turret</Data></Cell>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s73"/>
+   </Row>
+<Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s67"><Data ss:Type="String">td09_armor_bradley_1_upgrade</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">Fnd_bradley</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell ss:StyleID="s69"/>
+    <Cell ss:StyleID="s70"/>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s71"/>
+    <Cell ss:StyleID="s71"/>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">td09_armor1_bradley_tracks,td09_armor1_bradley_carbon_cargo,td09_armor1_bradley_gun,td09_armor1_bradley_carbon_engine,td09_armor1_bradley_carbon_base,td09_armor1_bradley_carbon_turret</Data></Cell>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s73"/>
+   </Row>
+<Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s67"><Data ss:Type="String">td09_armor_bradley_2_upgrade</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">Fnd_bradley</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell ss:StyleID="s69"/>
+    <Cell ss:StyleID="s70"/>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s71"/>
+    <Cell ss:StyleID="s71"/>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">td09_armor2_bradley_tracks,td09_armor2_bradley_carbon_cargo,td09_armor2_bradley_gun,td09_armor2_bradley_carbon_engine,td09_armor2_bradley_carbon_base,td09_armor2_bradley_carbon_turret</Data></Cell>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s73"/>
+   </Row>
+<Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s67"><Data ss:Type="String">td09_armor_m113_1_upgrade</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">Fnd_m113</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell ss:StyleID="s69"/>
+    <Cell ss:StyleID="s70"/>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s71"/>
+    <Cell ss:StyleID="s71"/>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell ss:StyleID="s84"><Data ss:Type="String">td09_armor1_m113_tracks,td09_armor1_m113_carbon_cargo,td09_armor1_m113_turret_armor,td09_armor1_m113_carbon_engine,td09_armor1_m113_carbon_base</Data></Cell>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s73"/>
+   </Row>
+<Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s67"><Data ss:Type="String">td09_armor_m113_2_upgrade</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">Fnd_m113</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell ss:StyleID="s69"/>
+    <Cell ss:StyleID="s70"/>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s71"/>
+    <Cell ss:StyleID="s71"/>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell ss:StyleID="s84"><Data ss:Type="String">td09_armor2_m113_tracks,td09_armor2_m113_carbon_cargo,td09_armor2_m113_turret_armor,td09_armor2_m113_carbon_engine,td09_armor2_m113_carbon_base</Data></Cell>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s73"/>
+   </Row>
+<Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">td09_armor_leopard_1_upgrade</Data></Cell>
+    <Cell><Data ss:Type="String">Leopard</Data></Cell>
+    <Cell ss:StyleID="s86"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:StyleID="s86"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s86"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s86"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s86"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:StyleID="s86"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:Index="19" ss:StyleID="s72"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:StyleID="s87"><Data ss:Type="String">td09_armor1_leopard_steel_cage_tracks,td09_armor1_leopard_steel_cage_gun,td09_armor1_leopard_steel_cage_turret,td09_armor1_leopard_steel_cage_engine,td09_armor1_leopard_steel_cage_base</Data></Cell>
+    <Cell ss:Index="23" ss:StyleID="s85"/>
+   </Row>
+<Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">td09_armor_leopard_2_upgrade</Data></Cell>
+    <Cell><Data ss:Type="String">Leopard</Data></Cell>
+    <Cell ss:StyleID="s86"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:StyleID="s86"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s86"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s86"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s86"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:StyleID="s86"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:Index="19" ss:StyleID="s72"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:StyleID="s87"><Data ss:Type="String">td09_armor2_leopard_steel_cage_tracks,td09_armor2_leopard_steel_cage_gun,td09_armor2_leopard_steel_cage_turret,td09_armor2_leopard_steel_cage_engine,td09_armor2_leopard_steel_cage_base</Data></Cell>
+    <Cell ss:Index="23" ss:StyleID="s85"/>
+   </Row>
+<Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s67"><Data ss:Type="String">td09_armor_dozer_1_upgrade</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">Res_dozer</Data></Cell>
+    <Cell ss:StyleID="s83"><Data ss:Type="String">*1.4</Data></Cell>
+    <Cell ss:StyleID="s76"><Data ss:Type="String">*0.6</Data></Cell>
+    <Cell ss:StyleID="s76"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s76"><Data ss:Type="String">*0.6</Data></Cell>
+    <Cell ss:StyleID="s83"><Data ss:Type="String">*1.4</Data></Cell>
+    <Cell ss:StyleID="s76"><Data ss:Type="String">*0.6</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s75"/>
+    <Cell ss:StyleID="s76"/>
+    <Cell ss:StyleID="s76"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s77"/>
+    <Cell ss:StyleID="s77"/>
+    <Cell ss:StyleID="s78"/>
+    <Cell ss:StyleID="s78"/>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">*1.4</Data></Cell>
+    <Cell ss:StyleID="s80"><Data ss:Type="String">td09_armor1_res_heavy_platform_mg,td09_armor1_dozer_tracks,td09_armor1_dozer_cage_steel_engine,td09_armor1_dozer_cage_steel_base</Data></Cell>
+    <Cell ss:StyleID="s82"><Data ss:Type="String">heavy_vehicle</Data></Cell>
+    <Cell ss:StyleID="s82"/>
+    <Cell ss:StyleID="s73"/>
+   </Row>
+<Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s67"><Data ss:Type="String">td09_armor_dozer_2_upgrade</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">Res_dozer</Data></Cell>
+    <Cell ss:StyleID="s83"><Data ss:Type="String">*1.4</Data></Cell>
+    <Cell ss:StyleID="s76"><Data ss:Type="String">*0.6</Data></Cell>
+    <Cell ss:StyleID="s76"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s76"><Data ss:Type="String">*0.6</Data></Cell>
+    <Cell ss:StyleID="s83"><Data ss:Type="String">*1.4</Data></Cell>
+    <Cell ss:StyleID="s76"><Data ss:Type="String">*0.6</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s75"/>
+    <Cell ss:StyleID="s76"/>
+    <Cell ss:StyleID="s76"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s77"/>
+    <Cell ss:StyleID="s77"/>
+    <Cell ss:StyleID="s78"/>
+    <Cell ss:StyleID="s78"/>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">*1.4</Data></Cell>
+    <Cell ss:StyleID="s80"><Data ss:Type="String">td09_armor2_res_heavy_platform_mg,td09_armor2_dozer_tracks,td09_armor2_dozer_cage_steel_engine,td09_armor2_dozer_cage_steel_base</Data></Cell>
+    <Cell ss:StyleID="s82"><Data ss:Type="String">heavy_vehicle</Data></Cell>
+    <Cell ss:StyleID="s82"/>
+    <Cell ss:StyleID="s73"/>
+   </Row>
+<Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s67"><Data ss:Type="String">td09_carmor_abrams_1_upgrade</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">Fnd_abrams</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s69"/>
+    <Cell ss:StyleID="s70"/>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s71"/>
+    <Cell ss:StyleID="s71"/>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">td09_carmor1_abrams_tracks,td09_carmor1_abrams_gun,td09_carmor1_abrams_junk_engine,td09_carmor1_abrams_junk_base,td09_carmor1_abrams_turret,td09_carmor1_abrams_junk_turret</Data></Cell>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s73"/>
+   </Row>
+<Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s67"><Data ss:Type="String">td09_carmor_abrams_2_upgrade</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">Fnd_abrams</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s69"/>
+    <Cell ss:StyleID="s70"/>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s71"/>
+    <Cell ss:StyleID="s71"/>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">td09_carmor2_abrams_tracks,td09_carmor2_abrams_gun,td09_carmor2_abrams_junk_engine,td09_carmor2_abrams_junk_base,td09_carmor2_abrams_turret,td09_carmor2_abrams_junk_turret</Data></Cell>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s73"/>
+   </Row>
+<Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s67"><Data ss:Type="String">td09_carmor_bradley_1_upgrade</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">Fnd_bradley</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s69"/>
+    <Cell ss:StyleID="s70"/>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s71"/>
+    <Cell ss:StyleID="s71"/>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">td09_carmor1_bradley_tracks,td09_carmor1_bradley_junk_cargo,td09_carmor1_bradley_gun,td09_carmor1_bradley_junk_engine,td09_carmor1_bradley_junk_base,td09_carmor1_bradley_turret</Data></Cell>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s73"/>
+   </Row>
+<Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s67"><Data ss:Type="String">td09_carmor_bradley_2_upgrade</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">Fnd_bradley</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s69"/>
+    <Cell ss:StyleID="s70"/>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s71"/>
+    <Cell ss:StyleID="s71"/>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">td09_carmor2_bradley_tracks,td09_carmor2_bradley_junk_cargo,td09_carmor2_bradley_gun,td09_carmor2_bradley_junk_engine,td09_carmor2_bradley_junk_base,td09_carmor2_bradley_turret</Data></Cell>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s73"/>
+   </Row>
+<Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s67"><Data ss:Type="String">td09_carmor_m113_1_upgrade</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">Fnd_m113</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s69"/>
+    <Cell ss:StyleID="s70"/>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s71"/>
+    <Cell ss:StyleID="s71"/>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:StyleID="s84"><Data ss:Type="String">td09_carmor1_m113_tracks,td09_carmor1_m113_junk_cargo,td09_carmor1_m113_turret,td09_carmor1_m113_junk_engine,td09_carmor1_m113_junk_base</Data></Cell>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s73"/>
+   </Row>
+<Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s67"><Data ss:Type="String">td09_carmor_m113_2_upgrade</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">Fnd_m113</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s69"/>
+    <Cell ss:StyleID="s70"/>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s71"/>
+    <Cell ss:StyleID="s71"/>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:StyleID="s84"><Data ss:Type="String">td09_carmor2_m113_tracks,td09_carmor2_m113_junk_cargo,td09_carmor2_m113_turret,td09_carmor2_m113_junk_engine,td09_carmor2_m113_junk_base</Data></Cell>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s73"/>
+   </Row>
+<Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s67"><Data ss:Type="String">td09_carmor_dozer_1_upgrade</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">Res_dozer</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s75"/>
+    <Cell ss:StyleID="s76"/>
+    <Cell ss:StyleID="s76"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s77"/>
+    <Cell ss:StyleID="s77"/>
+    <Cell ss:StyleID="s78"/>
+    <Cell ss:StyleID="s78"/>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:StyleID="s80"><Data ss:Type="String">td09_carmor1_res_heavy_platform_mg,td09_carmor1_dozer_tracks,td09_carmor1_dozer_junk_engine,td09_carmor1_dozer_junk_base</Data></Cell>
+    <Cell ss:StyleID="s81"><Data ss:Type="String">medium_vehicle</Data></Cell>
+    <Cell ss:StyleID="s82"/>
+    <Cell ss:StyleID="s73"/>
+   </Row>
+<Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s67"><Data ss:Type="String">td09_carmor_dozer_2_upgrade</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">Res_dozer</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s75"/>
+    <Cell ss:StyleID="s76"/>
+    <Cell ss:StyleID="s76"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s77"/>
+    <Cell ss:StyleID="s77"/>
+    <Cell ss:StyleID="s78"/>
+    <Cell ss:StyleID="s78"/>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:StyleID="s80"><Data ss:Type="String">td09_carmor2_res_heavy_platform_mg,td09_carmor2_dozer_tracks,td09_carmor2_dozer_junk_engine,td09_carmor2_dozer_junk_base</Data></Cell>
+    <Cell ss:StyleID="s81"><Data ss:Type="String">medium_vehicle</Data></Cell>
+    <Cell ss:StyleID="s82"/>
+    <Cell ss:StyleID="s73"/>
+   </Row>
+<Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">td09_carmor_leopard_1_upgrade</Data></Cell>
+    <Cell><Data ss:Type="String">Leopard</Data></Cell>
+    <Cell ss:StyleID="s86"><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell ss:StyleID="s86"><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell ss:StyleID="s86"><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell ss:StyleID="s86"><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell ss:StyleID="s86"><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell ss:StyleID="s86"><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell ss:Index="19" ss:StyleID="s72"><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell ss:StyleID="s87"><Data ss:Type="String">td09_carmor1_leopard_junk_tracks,td09_carmor1_leopard_junk_gun,td09_carmor1_leopard_junk_turret,td09_carmor1_leopard_junk_engine,td09_carmor1_leopard_junk_base</Data></Cell>
+    <Cell ss:Index="23" ss:StyleID="s85"/>
+   </Row>
+<Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">td09_carmor_leopard_2_upgrade</Data></Cell>
+    <Cell><Data ss:Type="String">Leopard</Data></Cell>
+    <Cell ss:StyleID="s86"><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell ss:StyleID="s86"><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell ss:StyleID="s86"><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell ss:StyleID="s86"><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell ss:StyleID="s86"><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell ss:StyleID="s86"><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell ss:Index="19" ss:StyleID="s72"><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell ss:StyleID="s87"><Data ss:Type="String">td09_carmor2_leopard_junk_tracks,td09_carmor2_leopard_junk_gun,td09_carmor2_leopard_junk_turret,td09_carmor2_leopard_junk_engine,td09_carmor2_leopard_junk_base</Data></Cell>
+    <Cell ss:Index="23" ss:StyleID="s85"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="23" ss:StyleID="s85"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="23" ss:StyleID="s85"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="23" ss:StyleID="s85"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="23" ss:StyleID="s85"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="23" ss:StyleID="s85"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="23" ss:StyleID="s85"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="23" ss:StyleID="s85"/>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Header x:Data="&amp;Я"/>
+    <Footer x:Data="Page &amp;С"/>
+    <PageMargins x:Bottom="0.984251969" x:Left="0.78740157499999996"
+     x:Right="0.78740157499999996" x:Top="0.984251969"/>
+   </PageSetup>
+   <Unsynced/>
+   <Print>
+    <ValidPrinterInfo/>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>600</VerticalResolution>
+    <Gridlines/>
+   </Print>
+   <PageBreakZoom>60</PageBreakZoom>
+   <Selected/>
+   <FreezePanes/>
+   <FrozenNoSplit/>
+   <SplitHorizontal>1</SplitHorizontal>
+   <TopRowBottomPane>1</TopRowBottomPane>
+   <SplitVertical>1</SplitVertical>
+   <LeftColumnRightPane>15</LeftColumnRightPane>
+   <ActivePane>0</ActivePane>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+    </Pane>
+    <Pane>
+     <Number>1</Number>
+     <ActiveCol>1</ActiveCol>
+    </Pane>
+    <Pane>
+     <Number>2</Number>
+    </Pane>
+    <Pane>
+     <Number>0</Number>
+     <ActiveRow>13</ActiveRow>
+     <ActiveCol>19</ActiveCol>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+</Workbook>

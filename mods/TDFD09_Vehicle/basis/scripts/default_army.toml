@@ -1,0 +1,301 @@
+#------------------------------------------
+# описание фракции Легиона
+#------------------------------------------
+[legion]
+points_limit = 230000
+squads = [
+  { sysname = "Lgn_homunculus", preset = ""},
+  { sysname = "Lgn_wolfpack", preset = "" },
+  { sysname = "Lgn_swarm", preset = "swarm_recon" },
+  { sysname = "Lgn_swarm", preset = "swarm_explosive" },		
+  { sysname = "Lgn_rev", preset = "" },
+]
+cars = [
+  { sysname = "Lgn_platform", preset = "Platform_mg"},
+  { sysname = "Lgn_platform", preset = "Platform_mg&cannon"},
+  { sysname = "Lgn_platform", preset = "Platform_heavy_twinplasma"},
+  { sysname = "Lgn_platform_ammunition", preset = ""},
+]
+tanks = [
+  { sysname = "Lgn_spider", preset = ""},
+  { sysname = "Lgn_tank", preset = ""},
+  { sysname = "Lgn_artillery", preset = ""},
+]
+helicopters = [
+  { sysname = "Lgn_HK_aerial", preset = ""},
+]
+
+inventory = [
+  "spdr_rocket_slot_item",
+  "lgn_platform_missile_slot_item",
+  "homunculi_rpg_slot_item",
+  "homunculi_sniper_slot_item",
+  "homunculi_hand_gl_slot_item",
+  "homunculi_machinegun_slot_item",
+  "lgn_tank_smoke_gl_item",
+  "lgn_platform_hc_smoke_gl_item",
+  "lgn_platform_hunter_smoke_gl_item",
+  "lgn_spider_speed_item",
+  "lgn_tank_speed_item",
+  "lgn_artillery_speed_item",
+  "lgn_platform_speed_item",
+  "lgn_homunculus_speed_item",
+  "lgn_rev_speed_item",
+  "lgn_spider_detonate_item",
+  "lgn_platform_detonate_item",
+  "lgn_tank_detonate_item",
+  "lgn_artillery_detonate_item",
+  "lgn_platform_repair_speed_item",
+  "lgn_tank_repair_speed_item",
+  "lgn_artillery_repair_item",
+  "lgn_tank_spares_item",
+  "lgn_platform_spares_item",
+  "lgn_tank_ammo_capacity_item",
+  "lgn_artillery_ammo_capacity_item",
+  "lgn_spider_ammo_capacity_item",
+  "lgn_platform_ammo_capacity_item",
+  "lgn_homunculus_ammo_multiplier_item",
+  "lgn_wolf_ammo_multiplier_item",
+  "lgn_rev_ammo_multiplier_item",
+  "lgn_homunculus_firerate_item",
+  "lgn_wolf_firerate_item",
+  "lgn_rev_firerate_item",
+  "lgn_spider_firerate_item",
+  "lgn_tank_firerate_item",
+  "lgn_artillery_firerate_item",
+  "lgn_platform_firerate_item",
+  "homunculi_health_upgrade_item",
+  "swarm_health_upgrade_item",
+  "wolf_health_upgrade_item",
+  "lgn_rev_heal_speed_item",
+  "lgn_rev_rush_damage_reduction_item",
+  "lgn_rev_rush_distance_multiplier_item",
+  "swarm_smoke_upgrade_item",
+  "swarm_poison_gas_upgrade_item",
+  "swarm_demining_speed_upgrade_item",
+  "lgn_wolf_lie_upgrade_item",
+  "lgn_wolf_additional_member_item",
+  "lgn_wolf_aim_increase_item",
+  "homunculi_6member_item",
+  "mounted_minigun_item",
+  "mounted_gl_mk19_item",
+  "mounted_plasma_hmg_item",
+  "light_rotary_cannon_item",
+  "light_plasma_cannon_item",
+  "heavy_plasma_cannon_item",
+  "heavy_rotary_cannon_item",
+  "lgn_tank_cannon_item",
+  "lgn_artillery_rotary_cannon_item",
+  "spdr_atgm_launcher_item",
+  "spdr_stinger_launcher_item",
+  "inf_plasma_rifle_item",
+  "inf_smaw_item", 
+  "inf_fmg172_item", 
+  "inf_barret_item", 
+  "inf_laser_sniper_item",
+  "inf_lwmmg_item",
+  "inf_plasma_mg_item",
+
+
+
+
+]
+
+#------------------------------------------
+# описание форакции Резистанса
+#------------------------------------------
+[resistance]
+points_limit = 220000
+squads = [
+  { sysname = "Res_militia", preset = "" },
+  { sysname = "Res_rpg_squad", preset = "" },
+  { sysname = "Res_marksmans", preset = "" },
+  { sysname = "Res_technicians", preset = "" },
+  { sysname = "Res_heavy_weapon_squad", preset = "" },
+  { sysname = "Res_guerillas", preset = "" },
+]
+cars = [
+  { sysname = "Res_truck_tractor", preset = "" },
+  { sysname = "Res_heavy_platform", preset = "" },
+  { sysname = "Res_heavy_platform", preset = "Res_heavy_plt_howitzer" },
+  { sysname = "Res_fuel_station_trailer", preset = "" },
+  { sysname = "Res_supply_station_trailer", preset = "" },
+  { sysname = "Res_passenger_trailer", preset = "" },
+  { sysname = "Res_light_platform", preset = "" },
+  { sysname = "Res_guntruck", preset = "" },
+  { sysname = "Res_van", preset = "" },
+]
+tanks = [
+  { sysname = "Res_dozer", preset = "" },
+]
+helicopters = [
+  { sysname = "Res_Iroquois_mp", preset = "hidra_big_minigun"},
+]
+
+inventory = [
+  # ----- оружие ------
+  "mounted_recoilless_gun_item",
+  "mounted_plasma_recoilless_gun_item",
+  "mounted_minigun_item",
+  "mounted_gl_mk19_item",
+  "mounted_plasma_hmg_item",
+  "light_platform_howitzer_item",
+  "light_rotary_cannon_item",
+  "light_plasma_cannon_item",
+  "heavy_platform_howitzer_item",
+  "heavy_twinplasma_cannon_item",
+  "heavy_plasma_cannon_item",
+  "heavy_rotary_cannon_item",
+  "inf_m4_item",
+  "inf_NGSW-R_item",
+  "inf_plasma_rifle_item",
+  "inf_smaw_item",
+  "inf_rpg7_item",
+  "inf_fmg172_item",
+  "inf_barret_item",
+  "inf_laser_sniper_item",
+  "inf_plasma_shotgun_item",
+  "inf_hkmp5_item",
+  "hidra_item",
+  "sidewinder_item",
+
+
+  # ----- апгрейды ------
+  "mount_slot_item",
+  "pass_trailer_cannon_slot_item",
+  "heavy_platform_howitzer_slot_item",
+  "light_platform_howitzer_slot_item",
+  "junk_armor_item",
+  "res_guntruck_steel_armor_item",
+  "res_van_steel_armor_item",
+  "pass_trailer_steel_armor_item",
+  "pass_trailer_cage_steel_armor_item",
+  "heavy_platform_steel_armor_item",
+  "heavy_platform_cage_steel_armor_item",
+  "res_truck_steel_armor_item",
+  "res_truck_cage_steel_armor_item",
+  "dozer_steel_armor_item",
+  "dozer_cage_steel_armor_item",
+  "res_guntruck_smoke_gl_item",
+  "res_heavy_platform_smoke_gl_item",
+  "res_light_platform_smoke_gl_item",
+  "res_guntruck_engine_upgrade_item",
+  "res_van_engine_upgrade_item",
+  "res_truck_engine_upgrade_item",
+  "dozer_engine_upgrade_item",
+  "res_guntruck_engine_efficiency_upgrade_item",
+  "res_van_engine_efficiency_upgrade_item",
+  "res_truck_engine_efficiency_upgrade_item",
+  "dozer_engine_efficiency_upgrade_item"
+]
+
+#------------------------------------------
+# описание форакции Резистанса
+#------------------------------------------
+[founders]
+points_limit = 225000
+squads = [
+  { sysname = "Fnd_engineers", preset = "" },
+  { sysname = "Fnd_infantry", preset = "" },
+  { sysname = "Fnd_rangers", preset = "" },
+  { sysname = "Fnd_snipers", preset = "" },
+  { sysname = "Fnd_missile_squad", preset = "" },
+  { sysname = "Fnd_tank_crew", preset = "" },
+  { sysname = "Fnd_car_crew", preset = "" },
+]
+cars = [
+  { sysname = "Fnd_stryker", preset = "" },
+  { sysname = "Fnd_hamvee", preset = "" },
+  { sysname = "Fnd_HEMTT_passenger", preset = "" },
+  { sysname = "Fnd_HEMTT_ammunition", preset = "" },
+  { sysname = "Fnd_HEMTT_fuel", preset = "" },
+  { sysname = "Fnd_HIMARS", preset = "" },
+]
+tanks = [
+  { sysname = "Fnd_bradley", preset = "" },
+  { sysname = "Fnd_abrams", preset = "" },
+  { sysname = "Fnd_m109", preset = "" },
+  { sysname = "Fnd_m113", preset = "" },
+]
+helicopters = [
+  { sysname = "Fnd_blackhawk_mp", preset = "atgm_minigun"},
+]
+
+inventory = [
+  "td09_engine_boost1_item",
+  "td09_engine_boost2_item",
+  "td09_ammo_x3_item",
+  "td09_spares_x3_item",
+  "td09_composite_armor_1_item",
+  "td09_composite_armor_2_item",
+  "td09_situational_card_item",
+  "fnd_abrams_twin120_item",
+  "fnd_abrams_triple120_item",
+  "fnd_abrams_quad120_item",
+  "td09_twin_minigun_item",
+  "td09_bradley_triple25_item",
+  "td09_light_howitzer_triple_item",
+  "td09_light_howitzer_quad_item",
+  "td09_heavy_howitzer_triple_item",
+  "td09_heavy_howitzer_quad_item",
+
+  # ----- оружие ------
+  "mounted_atgm_launcher_item",
+  "mounted_recoilless_gun_item",
+  "mounted_plasma_recoilless_gun_item",
+  "mounted_minigun_item",
+  "mounted_gl_mk19_item",
+  "mounted_plasma_hmg_item",
+  "light_rotary_cannon_item",
+  "light_plasma_cannon_item",
+  "heavy_twinplasma_cannon_item",
+  "heavy_plasma_cannon_item",
+  "heavy_rotary_cannon_item",
+  "inf_m4_item",
+  "inf_NGSW-R_item",
+  "inf_plasma_rifle_item",
+  "inf_rpg7_item",
+  "inf_smaw_item",
+  "inf_fmg172_item",
+  "inf_barret_item",
+  "inf_laser_sniper_item",
+  "inf_hkmp5_item",
+  "inf_plasma_shotgun_item",
+  "inf_lwmmg_item",
+  "inf_plasma_mg_item",
+  "hellfire_item",
+  "hidra_item",
+  "sidewinder_item",
+
+  # ----- апгрейды ------
+  "junk_armor_item",
+  "tow_slot_item",
+  "hamvee_steel_armor_item",
+  "fnd_bradley_blocks_armor_item",
+  "fnd_bradley_ceramic_armor_item",
+  "fnd_bradley_carbon_armor_item",
+  "fnd_abrams_ceramic_armor_item",
+  "fnd_abrams_carbon_armor_item",
+  "fnd_stryker_carbon_armor_item",
+  "fnd_stryker_ceramic_armor_item",
+  "m113_carbon_armor_item",
+  "m113_ceramic_armor_item",
+  "abrams_smoke_gl_item",
+  "stryker_engine_upgrade_item",
+  "hamvee_engine_upgrade_item",
+  "hemtt_engine_upgrade_item",
+  "himars_engine_upgrade_item",
+  "bradley_engine_upgrade_item",
+  "abrams_engine_upgrade_item",
+  "m113_engine_upgrade_item",
+  "m109_engine_upgrade_item",
+  "stryker_engine_efficiency_upgrade_item",
+  "hamvee_engine_efficiency_upgrade_item",
+  "hemtt_engine_efficiency_upgrade_item",
+  "himars_engine_efficiency_upgrade_item",
+  "bradley_engine_efficiency_upgrade_item",
+  "abrams_engine_efficiency_upgrade_item",
+  "m113_engine_efficiency_upgrade_item",
+  "m109_engine_efficiency_upgrade_item",
+  "td09_twin_gl_mk19_item",
+]

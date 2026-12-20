@@ -1,0 +1,772 @@
+<?xml version="1.0"?>
+<?mso-application progid="Excel.Sheet"?>
+<Workbook xmlns="urn:schemas-microsoft-com:office:spreadsheet"
+ xmlns:o="urn:schemas-microsoft-com:office:office"
+ xmlns:x="urn:schemas-microsoft-com:office:excel"
+ xmlns:ss="urn:schemas-microsoft-com:office:spreadsheet"
+ xmlns:html="http://www.w3.org/TR/REC-html40">
+ <DocumentProperties xmlns="urn:schemas-microsoft-com:office:office">
+  <LastAuthor>dieman</LastAuthor>
+  <Created>2005-02-26T16:04:39Z</Created>
+  <LastSaved>2023-11-04T09:37:37Z</LastSaved>
+  <Version>16.00</Version>
+ </DocumentProperties>
+ <OfficeDocumentSettings xmlns="urn:schemas-microsoft-com:office:office">
+  <Colors>
+   <Color>
+    <Index>16</Index>
+    <RGB>#8080FF</RGB>
+   </Color>
+   <Color>
+    <Index>17</Index>
+    <RGB>#802060</RGB>
+   </Color>
+   <Color>
+    <Index>18</Index>
+    <RGB>#FFFFC0</RGB>
+   </Color>
+   <Color>
+    <Index>19</Index>
+    <RGB>#A0E0E0</RGB>
+   </Color>
+   <Color>
+    <Index>20</Index>
+    <RGB>#600080</RGB>
+   </Color>
+   <Color>
+    <Index>22</Index>
+    <RGB>#0080C0</RGB>
+   </Color>
+   <Color>
+    <Index>23</Index>
+    <RGB>#C0C0FF</RGB>
+   </Color>
+   <Color>
+    <Index>33</Index>
+    <RGB>#69FFFF</RGB>
+   </Color>
+   <Color>
+    <Index>36</Index>
+    <RGB>#A6CAF0</RGB>
+   </Color>
+   <Color>
+    <Index>37</Index>
+    <RGB>#CC9CCC</RGB>
+   </Color>
+   <Color>
+    <Index>39</Index>
+    <RGB>#E3E3E3</RGB>
+   </Color>
+   <Color>
+    <Index>42</Index>
+    <RGB>#339933</RGB>
+   </Color>
+   <Color>
+    <Index>43</Index>
+    <RGB>#999933</RGB>
+   </Color>
+   <Color>
+    <Index>44</Index>
+    <RGB>#996633</RGB>
+   </Color>
+   <Color>
+    <Index>45</Index>
+    <RGB>#996666</RGB>
+   </Color>
+   <Color>
+    <Index>48</Index>
+    <RGB>#3333CC</RGB>
+   </Color>
+   <Color>
+    <Index>49</Index>
+    <RGB>#336666</RGB>
+   </Color>
+   <Color>
+    <Index>52</Index>
+    <RGB>#663300</RGB>
+   </Color>
+   <Color>
+    <Index>55</Index>
+    <RGB>#424242</RGB>
+   </Color>
+  </Colors>
+ </OfficeDocumentSettings>
+ <ExcelWorkbook xmlns="urn:schemas-microsoft-com:office:excel">
+  <WindowHeight>12729</WindowHeight>
+  <WindowWidth>32767</WindowWidth>
+  <WindowTopX>32767</WindowTopX>
+  <WindowTopY>32767</WindowTopY>
+  <RefModeR1C1/>
+  <ProtectStructure>False</ProtectStructure>
+  <ProtectWindows>False</ProtectWindows>
+ </ExcelWorkbook>
+ <Styles>
+  <Style ss:ID="Default" ss:Name="Normal">
+   <Alignment ss:Vertical="Bottom"/>
+   <Borders/>
+   <Font ss:FontName="Arial"/>
+   <Interior/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s62">
+   <Font ss:FontName="Arial" ss:Color="#FFFFFF"/>
+   <Interior ss:Color="#3333CC" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s63">
+   <Font ss:FontName="Arial" ss:Color="#CC99FF"/>
+   <Interior ss:Color="#000000" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s64">
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss" ss:Color="#FFFFFF"/>
+   <Interior ss:Color="#3333CC" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s65">
+   <Interior ss:Color="#92D050" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s66">
+   <Interior/>
+  </Style>
+  <Style ss:ID="s67">
+   <Alignment ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="2"
+     ss:Color="#CCCCCC"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="2"
+     ss:Color="#CCCCCC"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="2"
+     ss:Color="#CCCCCC"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="2"
+     ss:Color="#CCCCCC"/>
+   </Borders>
+   <Font ss:FontName="Calibri" x:CharSet="204" x:Family="Swiss" ss:Size="11"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s68">
+   <Alignment ss:Vertical="Center"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="2"
+     ss:Color="#CCCCCC"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="2"
+     ss:Color="#CCCCCC"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="2"
+     ss:Color="#CCCCCC"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="2"
+     ss:Color="#CCCCCC"/>
+   </Borders>
+   <Font ss:FontName="Calibri" x:CharSet="204" x:Family="Swiss" ss:Size="11"/>
+  </Style>
+  <Style ss:ID="s69">
+   <Alignment ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="2"
+     ss:Color="#CCCCCC"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="2"
+     ss:Color="#CCCCCC"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="2"
+     ss:Color="#CCCCCC"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="2"
+     ss:Color="#CCCCCC"/>
+   </Borders>
+   <Font ss:FontName="Calibri" x:CharSet="204" x:Family="Swiss" ss:Size="11"/>
+  </Style>
+  <Style ss:ID="s70">
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss"/>
+  </Style>
+  <Style ss:ID="s71">
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss"/>
+   <Interior ss:Color="#92D050" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s73">
+   <Interior ss:Color="#FFFF00" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s74">
+   <Alignment ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="2"
+     ss:Color="#CCCCCC"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="2"
+     ss:Color="#CCCCCC"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="2"
+     ss:Color="#CCCCCC"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="2"
+     ss:Color="#CCCCCC"/>
+   </Borders>
+   <Font ss:FontName="Calibri" x:CharSet="204" x:Family="Swiss" ss:Size="11"/>
+   <Interior ss:Color="#FFFF00" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s75">
+   <Alignment ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="2"
+     ss:Color="#CCCCCC"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="2"
+     ss:Color="#CCCCCC"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="2"
+     ss:Color="#CCCCCC"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="2"
+     ss:Color="#CCCCCC"/>
+   </Borders>
+   <Font ss:FontName="Calibri" x:CharSet="204" x:Family="Swiss" ss:Size="11"
+    ss:Color="#FF0000"/>
+  </Style>
+  <Style ss:ID="s76">
+   <Alignment ss:Vertical="Center"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="2"
+     ss:Color="#CCCCCC"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="2"
+     ss:Color="#CCCCCC"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="2"
+     ss:Color="#CCCCCC"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="2"
+     ss:Color="#CCCCCC"/>
+   </Borders>
+   <Font ss:FontName="Calibri" x:CharSet="204" x:Family="Swiss" ss:Size="11"
+    ss:Color="#FF0000"/>
+  </Style>
+  <Style ss:ID="s77">
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss"/>
+   <Interior ss:Color="#FFFF00" ss:Pattern="Solid"/>
+  </Style>
+ </Styles>
+ <Worksheet ss:Name="tanks">
+  <Table ss:ExpandedColumnCount="14" ss:ExpandedRowCount="50" x:FullColumns="1"
+   x:FullRows="1" ss:DefaultColumnWidth="51"
+   ss:DefaultRowHeight="12.535714285714285">
+   <Column ss:StyleID="s62" ss:Width="136.71428571428572"/>
+   <Column ss:Width="407.14285714285717"/>
+   <Column ss:AutoFitWidth="0" ss:Width="239.14285714285717" ss:Span="1"/>
+   <Column ss:Index="5" ss:AutoFitWidth="0" ss:Width="60.857142857142854"
+    ss:Span="1"/>
+   <Column ss:Index="7" ss:AutoFitWidth="0" ss:Width="122.14285714285714"/>
+   <Column ss:AutoFitWidth="0" ss:Width="293.14285714285711"/>
+   <Column ss:Width="92.142857142857139"/>
+   <Column ss:Width="170.14285714285714"/>
+   <Column ss:Width="66"/>
+   <Column ss:Width="96.857142857142861"/>
+   <Column ss:Width="56.142857142857146"/>
+   <Column ss:Width="69"/>
+   <Row ss:AutoFitHeight="0" ss:Height="13.5" ss:StyleID="s63">
+    <Cell><Data ss:Type="String">sysname</Data></Cell>
+    <Cell><Data ss:Type="String">squads</Data></Cell>
+    <Cell><Data ss:Type="String">upgrades</Data></Cell>
+    <Cell><Data ss:Type="String">icon</Data></Cell>
+    <Cell><Data ss:Type="String">cost</Data></Cell>
+    <Cell><Data ss:Type="String">cp_cost</Data></Cell>
+    <Cell><Data ss:Type="String">parent</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="15.75">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">technicians_can_drive_tank</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">Res_technicians</Data></Cell>
+    <Cell><Data ss:Type="String">Res_technicians_tank_crew</Data></Cell>
+    <Cell><Data ss:Type="String">ui/pictures/inventory/trng_crew_tank.dds</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="Number">500</Data></Cell>
+    <Cell><Data ss:Type="Number">250</Data></Cell>
+    <Cell ss:Index="8" ss:StyleID="s67"><Data ss:Type="String">Танковый биатлон</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">Отряд получает возможность водить танки и другую тяжелую технику</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="15.75">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">can_drive_heli</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">Res_technicians,Vlad_character,Fnd_tank_crew_bigbob_character</Data></Cell>
+    <Cell><Data ss:Type="String">Common_heli_crew</Data></Cell>
+    <Cell><Data ss:Type="String">ui/pictures/inventory/trng_crew_heli.dds</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="Number">200</Data></Cell>
+    <Cell><Data ss:Type="Number">10</Data></Cell>
+    <Cell ss:Index="8" ss:StyleID="s69"><Data ss:Type="String">Мама я лётчик!</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">Курсы управления вертолётом.</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="15.75">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">smoke_grenade</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">Fnd_tank_crew_vaskes_character,Fnd_tank_crew_bigbob_character</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Common_SG</Data></Cell>
+    <Cell><Data ss:Type="String">ui/pictures/inventory/trng_smoke_grenade.dds</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="Number">200</Data></Cell>
+    <Cell><Data ss:Type="Number">100</Data></Cell>
+    <Cell ss:Index="8" ss:StyleID="s69"><Data ss:Type="String">Курс дымопостановки</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">Как правильно пользоваться дымовым гранатами? Отет на этот вопрос даётся на этих курсах. Добавляет возможность использовать дымовые гранаты</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="15.75">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">heavy_smoke_grenade</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">Res_technicians,Vlad_character</Data></Cell>
+    <Cell><Data ss:Type="String">Common_heavy_smoke</Data></Cell>
+    <Cell><Data ss:Type="String">ui/pictures/inventory/trng_heavy_smoke_grenade.dds</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="Number">300</Data></Cell>
+    <Cell><Data ss:Type="Number">150</Data></Cell>
+    <Cell ss:Index="8" ss:StyleID="s69"><Data ss:Type="String">Расширенный курс дымопостановки</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">Курсы после которых можно скрыть дымом всё!</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="15.75">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">hand_grenade</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Sintu_character,Fnd_tank_crew_vaskes_character,Fnd_tank_crew_bigbob_character</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Common_HG</Data></Cell>
+    <Cell><Data ss:Type="String">ui/pictures/inventory/trng_grenade.dds</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="Number">200</Data></Cell>
+    <Cell><Data ss:Type="Number">100</Data></Cell>
+    <Cell ss:Index="8" ss:StyleID="s69"><Data ss:Type="String">Метание гранат</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">Даёт возможность отряду использовать противопехотные гранаты</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="15.75">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">emp_grenade</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">Res_technicians,Vlad_character,Sintu_character</Data></Cell>
+    <Cell><Data ss:Type="String">Common_EMP</Data></Cell>
+    <Cell><Data ss:Type="String">ui/pictures/inventory/trng_emp_grenade.dds</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="Number">500</Data></Cell>
+    <Cell><Data ss:Type="Number">400</Data></Cell>
+    <Cell ss:Index="8" ss:StyleID="s69"><Data ss:Type="String">Электро-магнитное оружие</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">Даёт возможность отряду использовать эми-гранаты</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="15.75">
+    <Cell><Data ss:Type="String">militia_quantity1</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="String">Res_militia_9members</Data></Cell>
+    <Cell><Data ss:Type="String">ui/pictures/inventory/trng_squad_size.dds</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="Number">100</Data></Cell>
+    <Cell><Data ss:Type="Number">20</Data></Cell>
+    <Cell ss:Index="8" ss:StyleID="s69"><Data ss:Type="String">Боевое слаживание</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">Позволяет увеличить количество человек в отряде</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="15.75">
+    <Cell><Data ss:Type="String">militia_quantity2</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="String">Res_militia_10members</Data></Cell>
+    <Cell><Data ss:Type="String">ui/pictures/inventory/trng_squad_size.dds</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="Number">200</Data></Cell>
+    <Cell><Data ss:Type="Number">40</Data></Cell>
+    <Cell><Data ss:Type="String">militia_quantity1</Data></Cell>
+    <Cell ss:StyleID="s69"><Data ss:Type="String">Боевое слаживание</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">Позволяет увеличить количество человек в отряде</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="15.75">
+    <Cell><Data ss:Type="String">ammo_multiplier</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">Sintu_character</Data></Cell>
+    <Cell><Data ss:Type="String">Common_ammo_multiplier</Data></Cell>
+    <Cell><Data ss:Type="String">ui/pictures/inventory/trng_extra_ammo.dds</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="Number">500</Data></Cell>
+    <Cell><Data ss:Type="Number">200</Data></Cell>
+    <Cell ss:Index="8" ss:StyleID="s69"><Data ss:Type="String">Интенсив по физподготовке</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">Увеличивает количество носимых отрядом боеприпасов</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="15.75">
+    <Cell><Data ss:Type="String">rpg_squad_quantity</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="String">Res_rpg_squad_5members</Data></Cell>
+    <Cell><Data ss:Type="String">ui/pictures/inventory/trng_squad_size.dds</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="Number">100</Data></Cell>
+    <Cell><Data ss:Type="Number">40</Data></Cell>
+    <Cell ss:Index="8" ss:StyleID="s69"><Data ss:Type="String">Боевое слаживание</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">Позволяет увеличить количество человек в отряде</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="15.75">
+    <Cell><Data ss:Type="String">marksmans_quantity</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="String">Res_marksmans_3members</Data></Cell>
+    <Cell><Data ss:Type="String">ui/pictures/inventory/trng_squad_size.dds</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="Number">500</Data></Cell>
+    <Cell><Data ss:Type="Number">60</Data></Cell>
+    <Cell ss:Index="8" ss:StyleID="s69"><Data ss:Type="String">Боевое слаживание</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">Позволяет увеличить количество человек в отряде</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="15.75">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">heavy_squad_quantity</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="String">Res_heavy_4members</Data></Cell>
+    <Cell><Data ss:Type="String">ui/pictures/inventory/trng_squad_size.dds</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="Number">100</Data></Cell>
+    <Cell><Data ss:Type="Number">40</Data></Cell>
+    <Cell ss:Index="8" ss:StyleID="s69"><Data ss:Type="String">Боевое слаживание</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">Позволяет увеличить количество человек в отряде</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="15.75">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">can_disarm_mines</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="String">Common_engineer</Data></Cell>
+    <Cell><Data ss:Type="String">ui/pictures/inventory/trng_mine_detector.dds</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="Number">200</Data></Cell>
+    <Cell><Data ss:Type="Number">100</Data></Cell>
+    <Cell ss:Index="8" ss:StyleID="s69"><Data ss:Type="String">Сапёрное дело</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">Как обнаруживать и обезвреживать мины!</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="15.75">
+    <Cell><Data ss:Type="String">can_hack_robots</Data></Cell>
+    <Cell><Data ss:Type="String">Vlad_character,Sintu_character</Data></Cell>
+    <Cell><Data ss:Type="String">Common_hacker</Data></Cell>
+    <Cell><Data ss:Type="String">ui/pictures/inventory/trng_hack.dds</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="Number">500</Data></Cell>
+    <Cell><Data ss:Type="Number">300</Data></Cell>
+    <Cell ss:Index="8" ss:StyleID="s69"><Data ss:Type="String">Курсы хакеров</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">Как взломать и перепрограммировать робота? На этих курсах научат!</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="15.75">
+    <Cell><Data ss:Type="String">can_explode_reactors</Data></Cell>
+    <Cell><Data ss:Type="String">Res_technicians,Fnd_tank_crew_bigbob_character</Data></Cell>
+    <Cell><Data ss:Type="String">Common_explode_reactors</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">ui/pictures/inventory/trng_mine_vehicles.dds</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="Number">300</Data></Cell>
+    <Cell><Data ss:Type="Number">250</Data></Cell>
+    <Cell ss:Index="8" ss:StyleID="s69"><Data ss:Type="String">Живые бомбы</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">Как превратить ядерный реактор терминатора в ядерную бомбу!</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="15.75">
+    <Cell><Data ss:Type="String">can_set_ai_mines</Data></Cell>
+    <Cell><Data ss:Type="String">Res_technicians</Data></Cell>
+    <Cell><Data ss:Type="String">Common_ai_mines</Data></Cell>
+    <Cell><Data ss:Type="String">ui/pictures/inventory/trng_mine_ai.dds</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="Number">300</Data></Cell>
+    <Cell><Data ss:Type="Number">250</Data></Cell>
+    <Cell ss:Index="8" ss:StyleID="s69"><Data ss:Type="String">Минная противопехотная война</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">Как ставить и снимать противопехотные мины чтобы у тебя не уменьшилось количество конечностей. Всё о минах и работе с ними!</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="15.75">
+    <Cell><Data ss:Type="String">can_set_at_mines</Data></Cell>
+    <Cell><Data ss:Type="String">Res_technicians</Data></Cell>
+    <Cell><Data ss:Type="String">Common_at_mines</Data></Cell>
+    <Cell><Data ss:Type="String">ui/pictures/inventory/trng_mine_at.dds</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="Number">300</Data></Cell>
+    <Cell><Data ss:Type="Number">250</Data></Cell>
+    <Cell ss:Index="8" ss:StyleID="s69"><Data ss:Type="String">Минная противотанковая война</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">Как ставить и снимать противотанковые мины чтобы у тебя не уменьшилось количество конечностей. Всё о минах и работе с ними!</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="15.75">
+    <Cell><Data ss:Type="String">can_set_c4</Data></Cell>
+    <Cell><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="String">Common_c4</Data></Cell>
+    <Cell><Data ss:Type="String">ui/pictures/inventory/trng_mine_c4.dds</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="Number">300</Data></Cell>
+    <Cell><Data ss:Type="Number">250</Data></Cell>
+    <Cell ss:Index="8" ss:StyleID="s69"><Data ss:Type="String">Курс диверсантов</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">Даёт возможность отряду использовать управляемую взрывчатку С4</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="15.75">
+    <Cell><Data ss:Type="String">accelerated_aiming</Data></Cell>
+    <Cell><Data ss:Type="String">Sintu_character</Data></Cell>
+    <Cell><Data ss:Type="String">Common_accelerated_aiming</Data></Cell>
+    <Cell><Data ss:Type="String">ui/pictures/inventory/trng_faster_shooting.dds</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="Number">500</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="Number">250</Data></Cell>
+    <Cell ss:Index="8" ss:StyleID="s69"><Data ss:Type="String">Курс быстрой стрельбы</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">Увеличивает скорострельность отряда на 10%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="15.75">
+    <Cell><Data ss:Type="String">body_armor</Data></Cell>
+    <Cell><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="String">Common_body_armor</Data></Cell>
+    <Cell><Data ss:Type="String">ui/pictures/inventory/trng_extra_armor.dds</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="Number">500</Data></Cell>
+    <Cell><Data ss:Type="Number">300</Data></Cell>
+    <Cell ss:Index="8" ss:StyleID="s69"><Data ss:Type="String">Бронежилеты</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String" x:Ticked="1">+20% к жизням, -10% к скорости</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="15.75">
+    <Cell><Data ss:Type="String">run_faster</Data></Cell>
+    <Cell><Data ss:Type="String">__merged_into_body_armor__</Data></Cell>
+    <Cell><Data ss:Type="String">Common_fast_run</Data></Cell>
+    <Cell><Data ss:Type="String">ui/pictures/inventory/trng_faster_run.dds</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="Number">100</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="Number">40</Data></Cell>
+    <Cell ss:Index="8" ss:StyleID="s69"><Data ss:Type="String">Маршбросок</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String" x:Ticked="1">+20% к скорости</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="15.75">
+    <Cell><Data ss:Type="String">hidden_observation</Data></Cell>
+    <Cell><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="String">Common_stay_camo</Data></Cell>
+    <Cell><Data ss:Type="String">ui/pictures/inventory/trng_stealth.dds</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="Number">100</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="Number">40</Data></Cell>
+    <Cell ss:Index="8" ss:StyleID="s69"><Data ss:Type="String">Курсы выживальщика</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">Самое главное для выживальщика - умение прятаться и наблюдать! Этому научат на этих курсах. Маскировка +20% в режиме наблюдейния (неподвижно лежа)</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="15.75">
+    <Cell><Data ss:Type="String">accelerated_deploy</Data></Cell>
+    <Cell><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="String">Common_accelerated_deploy</Data></Cell>
+    <Cell><Data ss:Type="String">ui/pictures/inventory/trng_faster_setup.dds</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="Number">300</Data></Cell>
+    <Cell><Data ss:Type="Number">250</Data></Cell>
+    <Cell ss:Index="8" ss:StyleID="s69"><Data ss:Type="String">Ускоренное раскладывание</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String" x:Ticked="1">+20% к скорости раскладывания</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="15.75">
+    <Cell><Data ss:Type="String">accelerated_vehicle_deploy</Data></Cell>
+    <Cell><Data ss:Type="String">Res_technicians,Fnd_tank_crew_vaskes_character</Data></Cell>
+    <Cell><Data ss:Type="String">Common_accelerated_vehicle_deploy</Data></Cell>
+    <Cell><Data ss:Type="String">ui/pictures/inventory/trng_faster_setup_vehicle.dds</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="Number">300</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="Number">150</Data></Cell>
+    <Cell ss:Index="8" ss:StyleID="s69"><Data ss:Type="String">Ускоренное раскладывание2</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String" x:Ticked="1">+20% к скорости раскладывания техники</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="15.75">
+    <Cell><Data ss:Type="String">increased_damage</Data></Cell>
+    <Cell><Data ss:Type="String">Sintu_character</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">Common_increased_gun_damage</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">ui/pictures/inventory/trng_extra_damage.dds</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="Number">200</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="Number">100</Data></Cell>
+    <Cell ss:StyleID="s73"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">Уязвимые точки</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String" x:Ticked="1">+10% к дамажу</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="15.75">
+    <Cell><Data ss:Type="String">universal_atgm</Data></Cell>
+    <Cell><Data ss:Type="String">Cart_templars</Data></Cell>
+    <Cell><Data ss:Type="String">Common_additional_ammo_types</Data></Cell>
+    <Cell><Data ss:Type="String">ui/pictures/inventory/trng_javelin_aa.dds</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="Number">200</Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="Number">200</Data></Cell>
+    <Cell ss:Index="8" ss:StyleID="s69"><Data ss:Type="String">Ракетами по вертолетам</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String" x:Ticked="1">Возможность стрелять по вертолетам</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="15.75">
+    <Cell><Data ss:Type="String">rpg_additional_ammo_type</Data></Cell>
+    <Cell><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="String">Common_additional_ammo_types</Data></Cell>
+    <Cell><Data ss:Type="String">ui/pictures/inventory/trng_rpg_ammo.dds</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="Number">500</Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="Number">250</Data></Cell>
+    <Cell ss:Index="8" ss:StyleID="s69"><Data ss:Type="String">Курсы гранатомётной стрельбы</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">Какие типы припасов бывают у гранатомётов? Как правильно ими пользоваться? Куда целиться и на что нажимать чтобы убить врага, а то и двух? После этих курсов вы сможете стрелять из гранатомётов любыми типами боеприпасов.</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="15.75">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">accelerated_mining_demining</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="String">Common_accelerated_mining_demining</Data></Cell>
+    <Cell><Data ss:Type="String">ui/pictures/inventory/trng_faster_mine.dds</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="Number">200</Data></Cell>
+    <Cell><Data ss:Type="Number">60</Data></Cell>
+    <Cell ss:Index="8" ss:StyleID="s74"><Data ss:Type="String">Сапёрное дело2</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String" x:Ticked="1">+20% к скорости минирования-разминирования</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="15.75">
+    <Cell><Data ss:Type="String">increased_vehicle_velocity</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_tank_crew_vaskes_character,Fnd_tank_crew_bigbob_character</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">Common_experienced_driver</Data></Cell>
+    <Cell><Data ss:Type="String">ui/pictures/inventory/trng_faster_drive.dds</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="Number">200</Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="Number">60</Data></Cell>
+    <Cell ss:Index="8" ss:StyleID="s69"><Data ss:Type="String">Курсы быстрой езды</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String" x:Ticked="1">+20% к скорости техники</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="15.75">
+    <Cell><Data ss:Type="String">accelerated_vehicle_aiming</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_tank_crew_vaskes_character,Fnd_tank_crew_bigbob_character</Data></Cell>
+    <Cell><Data ss:Type="String">Common_accelerated_vehicle_aiming</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">ui/pictures/inventory/trng_faster_shooting_vehicle.dds</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="Number">500</Data></Cell>
+    <Cell><Data ss:Type="Number">250</Data></Cell>
+    <Cell ss:Index="8" ss:StyleID="s74"><Data ss:Type="String">Курс быстрой стрельбы2</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">Увеличивает скорострельность техники на 20%</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="15.75">
+    <Cell><Data ss:Type="String">accelerated_repairing</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_tank_crew_vaskes_character,Fnd_tank_crew_bigbob_character</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">Common_accelerated_repair</Data></Cell>
+    <Cell><Data ss:Type="String">ui/pictures/inventory/trng_faster_repair.dds</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="Number">200</Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="Number">60</Data></Cell>
+    <Cell ss:Index="8" ss:StyleID="s69"><Data ss:Type="String">Курсы ремонта техники</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String" x:Ticked="1">+20% к скорости ремонта техники</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="15.75">
+    <Cell><Data ss:Type="String">foragers_ability</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_tank_crew_vaskes_character,Fnd_tank_crew_bigbob_character,Vlad_character</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">Common_foragers</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">ui/pictures/inventory/trng_survivor.dds</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="Number">200</Data></Cell>
+    <Cell><Data ss:Type="Number">200</Data></Cell>
+    <Cell ss:Index="8" ss:StyleID="s69"><Data ss:Type="String">Курсы фуражиров</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String" x:Ticked="1">-20% к потреблению суплая</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="15.75">
+    <Cell><Data ss:Type="String">test3</Data></Cell>
+    <Cell ss:Index="4"><Data ss:Type="String">ui/pictures/inventory/trng_squad_size.dds</Data></Cell>
+    <Cell><Data ss:Type="Number">1000</Data></Cell>
+    <Cell><Data ss:Type="Number">1000</Data></Cell>
+    <Cell ss:Index="8" ss:StyleID="s69"><Data ss:Type="String">Курс &quot;Последний шанс&quot;</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">Даёт возможность отряду использовать противотанковые гранаты</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="15.75">
+    <Cell><Data ss:Type="String">test5</Data></Cell>
+    <Cell ss:Index="4"><Data ss:Type="String">ui/pictures/inventory/trng_squad_size.dds</Data></Cell>
+    <Cell><Data ss:Type="Number">1900</Data></Cell>
+    <Cell><Data ss:Type="Number">1900</Data></Cell>
+    <Cell ss:Index="8" ss:StyleID="s75"><Data ss:Type="String">Специальная подготовка</Data></Cell>
+    <Cell ss:StyleID="s76"><Data ss:Type="String">Правильное использование большого количества специального оружия в отряде. Добавляет слоты специального оружия и снаряжения в отряде.</Data></Cell>
+   </Row>
+<Row ss:AutoFitHeight="0" ss:Height="15.75">
+    <Cell><Data ss:Type="String">td09_troop_card_1_driver</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_infantry,Fnd_rangers,Fnd_snipers,Fnd_engineers,Fnd_missile_squad,Res_guerillas,Res_militia,Res_heavy_weapon_squad,Res_marksmans,Res_rpg_squad,Res_preacher_heavy_weapon_squad,Fnd_tank_crew,Fnd_car_crew,Fnd_pilots</Data></Cell>
+    <Cell><Data ss:Type="String">td09_troop_card_1_driver</Data></Cell>
+    <Cell><Data ss:Type="String">ui/pictures/inventory/td09_trn_ic_driver.dds</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="Number">500</Data></Cell>
+    <Cell><Data ss:Type="Number">300</Data></Cell>
+    <Cell ss:Index="8" ss:StyleID="s69"><Data ss:Type="String">Бронежилеты</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String" x:Ticked="1">+20% к жизням, -10% к скорости</Data></Cell>
+   </Row>
+<Row ss:AutoFitHeight="0" ss:Height="15.75">
+    <Cell><Data ss:Type="String">td09_troop_card_2_tactics</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_infantry,Fnd_rangers,Fnd_snipers,Fnd_engineers,Fnd_missile_squad,Res_guerillas,Res_militia,Res_heavy_weapon_squad,Res_marksmans,Res_rpg_squad,Res_preacher_heavy_weapon_squad,Fnd_tank_crew,Fnd_car_crew,Fnd_pilots</Data></Cell>
+    <Cell><Data ss:Type="String">td09_troop_card_2_tactics</Data></Cell>
+    <Cell><Data ss:Type="String">ui/pictures/inventory/td09_trn_ic_tactics.dds</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="Number">500</Data></Cell>
+    <Cell><Data ss:Type="Number">300</Data></Cell>
+    <Cell ss:Index="8" ss:StyleID="s69"><Data ss:Type="String">Бронежилеты</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String" x:Ticked="1">+20% к жизням, -10% к скорости</Data></Cell>
+   </Row>
+<Row ss:AutoFitHeight="0" ss:Height="15.75">
+    <Cell><Data ss:Type="String">td09_troop_card_3_survival</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_infantry,Fnd_rangers,Fnd_snipers,Fnd_engineers,Fnd_missile_squad,Res_guerillas,Res_militia,Res_heavy_weapon_squad,Res_marksmans,Res_rpg_squad,Res_preacher_heavy_weapon_squad,Fnd_tank_crew,Fnd_car_crew,Fnd_pilots</Data></Cell>
+    <Cell><Data ss:Type="String">td09_troop_card_3_survival</Data></Cell>
+    <Cell><Data ss:Type="String">ui/pictures/inventory/td09_trn_ic_survival.dds</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="Number">500</Data></Cell>
+    <Cell><Data ss:Type="Number">300</Data></Cell>
+    <Cell ss:Index="8" ss:StyleID="s69"><Data ss:Type="String">Бронежилеты</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String" x:Ticked="1">+20% к жизням, -10% к скорости</Data></Cell>
+   </Row>
+<Row ss:AutoFitHeight="0" ss:Height="15.75">
+    <Cell><Data ss:Type="String">td09_troop_card_4_firepower</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_infantry,Fnd_rangers,Fnd_snipers,Fnd_engineers,Fnd_missile_squad,Res_guerillas,Res_militia,Res_heavy_weapon_squad,Res_marksmans,Res_rpg_squad,Res_preacher_heavy_weapon_squad,Fnd_tank_crew,Fnd_car_crew,Fnd_pilots</Data></Cell>
+    <Cell><Data ss:Type="String">td09_troop_card_4_firepower</Data></Cell>
+    <Cell><Data ss:Type="String">ui/pictures/inventory/td09_trn_ic_firepower.dds</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="Number">500</Data></Cell>
+    <Cell><Data ss:Type="Number">300</Data></Cell>
+    <Cell ss:Index="8" ss:StyleID="s69"><Data ss:Type="String">Бронежилеты</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String" x:Ticked="1">+20% к жизням, -10% к скорости</Data></Cell>
+   </Row>
+<Row ss:AutoFitHeight="0" ss:Height="15.75">
+    <Cell><Data ss:Type="String">td09_troop_card_5_logistics</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_infantry,Fnd_rangers,Fnd_snipers,Fnd_engineers,Fnd_missile_squad,Res_guerillas,Fnd_tank_crew,Fnd_car_crew,Fnd_pilots</Data></Cell>
+    <Cell><Data ss:Type="String">td09_troop_card_5_logistics</Data></Cell>
+    <Cell><Data ss:Type="String">ui/pictures/inventory/td09_trn_ic_logistics.dds</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="Number">500</Data></Cell>
+    <Cell><Data ss:Type="Number">300</Data></Cell>
+    <Cell ss:Index="8" ss:StyleID="s69"><Data ss:Type="String">Бронежилеты</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String" x:Ticked="1">+20% к жизням, -10% к скорости</Data></Cell>
+   </Row>
+<Row ss:AutoFitHeight="0" ss:Height="15.75">
+    <Cell><Data ss:Type="String">td09_troop_card_5_logistics_militia</Data></Cell>
+    <Cell><Data ss:Type="String">Res_militia</Data></Cell>
+    <Cell><Data ss:Type="String">td09_troop_card_5_logistics_militia</Data></Cell>
+    <Cell><Data ss:Type="String">ui/pictures/inventory/td09_trn_ic_logistics.dds</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="Number">500</Data></Cell>
+    <Cell><Data ss:Type="Number">300</Data></Cell>
+    <Cell ss:Index="8" ss:StyleID="s69"><Data ss:Type="String">Бронежилеты</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String" x:Ticked="1">+20% к жизням, -10% к скорости</Data></Cell>
+   </Row>
+<Row ss:AutoFitHeight="0" ss:Height="15.75">
+    <Cell><Data ss:Type="String">td09_troop_card_5_logistics_rpg</Data></Cell>
+    <Cell><Data ss:Type="String">Res_rpg_squad</Data></Cell>
+    <Cell><Data ss:Type="String">td09_troop_card_5_logistics_rpg</Data></Cell>
+    <Cell><Data ss:Type="String">ui/pictures/inventory/td09_trn_ic_logistics.dds</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="Number">500</Data></Cell>
+    <Cell><Data ss:Type="Number">300</Data></Cell>
+    <Cell ss:Index="8" ss:StyleID="s69"><Data ss:Type="String">Бронежилеты</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String" x:Ticked="1">+20% к жизням, -10% к скорости</Data></Cell>
+   </Row>
+<Row ss:AutoFitHeight="0" ss:Height="15.75">
+    <Cell><Data ss:Type="String">td09_troop_card_5_logistics_marksmans</Data></Cell>
+    <Cell><Data ss:Type="String">Res_marksmans</Data></Cell>
+    <Cell><Data ss:Type="String">td09_troop_card_5_logistics_marksmans</Data></Cell>
+    <Cell><Data ss:Type="String">ui/pictures/inventory/td09_trn_ic_logistics.dds</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="Number">500</Data></Cell>
+    <Cell><Data ss:Type="Number">300</Data></Cell>
+    <Cell ss:Index="8" ss:StyleID="s69"><Data ss:Type="String">Бронежилеты</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String" x:Ticked="1">+20% к жизням, -10% к скорости</Data></Cell>
+   </Row>
+<Row ss:AutoFitHeight="0" ss:Height="15.75">
+    <Cell><Data ss:Type="String">td09_troop_card_5_logistics_heavy</Data></Cell>
+    <Cell><Data ss:Type="String">Res_heavy_weapon_squad</Data></Cell>
+    <Cell><Data ss:Type="String">td09_troop_card_5_logistics_heavy</Data></Cell>
+    <Cell><Data ss:Type="String">ui/pictures/inventory/td09_trn_ic_logistics.dds</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="Number">500</Data></Cell>
+    <Cell><Data ss:Type="Number">300</Data></Cell>
+    <Cell ss:Index="8" ss:StyleID="s69"><Data ss:Type="String">Бронежилеты</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String" x:Ticked="1">+20% к жизням, -10% к скорости</Data></Cell>
+   </Row>
+<Row ss:AutoFitHeight="0" ss:Height="15.75">
+    <Cell><Data ss:Type="String">td09_troop_card_5_logistics_preacher</Data></Cell>
+    <Cell><Data ss:Type="String">Res_preacher_heavy_weapon_squad</Data></Cell>
+    <Cell><Data ss:Type="String">td09_troop_card_5_logistics_preacher</Data></Cell>
+    <Cell><Data ss:Type="String">ui/pictures/inventory/td09_trn_ic_logistics.dds</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="Number">500</Data></Cell>
+    <Cell><Data ss:Type="Number">300</Data></Cell>
+    <Cell ss:Index="8" ss:StyleID="s69"><Data ss:Type="String">Бронежилеты</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String" x:Ticked="1">+20% к жизням, -10% к скорости</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="15.75">
+    <Cell ss:Index="8" ss:StyleID="s69"/><Cell ss:Index="9" ss:StyleID="s68"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s77"/>
+    <Cell ss:StyleID="s73"/>
+    <Cell ss:StyleID="s73"/>
+    <Cell ss:StyleID="s73"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s77"/>
+    <Cell ss:StyleID="s73"/>
+    <Cell ss:StyleID="s73"/>
+    <Cell ss:StyleID="s73"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s77"/>
+    <Cell ss:StyleID="s77"/>
+    <Cell ss:StyleID="s73"/>
+    <Cell ss:StyleID="s73"/>
+    <Cell ss:Index="7" ss:StyleID="s70"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s65"/>
+    <Cell ss:Index="5" ss:StyleID="s66"/>
+    <Cell ss:Index="7" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s69"/>
+    <Cell ss:StyleID="s68"/>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Header x:Data="&amp;Я"/>
+    <Footer x:Data="Page &amp;С"/>
+    <PageMargins x:Bottom="0.984251969" x:Left="0.78740157499999996"
+     x:Right="0.78740157499999996" x:Top="0.984251969"/>
+   </PageSetup>
+   <Unsynced/>
+   <Print>
+    <ValidPrinterInfo/>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>600</VerticalResolution>
+    <Gridlines/>
+   </Print>
+   <Selected/>
+   <FreezePanes/>
+   <FrozenNoSplit/>
+   <SplitHorizontal>1</SplitHorizontal>
+   <TopRowBottomPane>4</TopRowBottomPane>
+   <SplitVertical>1</SplitVertical>
+   <LeftColumnRightPane>3</LeftColumnRightPane>
+   <ActivePane>0</ActivePane>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+    </Pane>
+    <Pane>
+     <Number>1</Number>
+     <ActiveCol>1</ActiveCol>
+    </Pane>
+    <Pane>
+     <Number>2</Number>
+     <ActiveRow>1</ActiveRow>
+    </Pane>
+    <Pane>
+     <Number>0</Number>
+     <ActiveRow>38</ActiveRow>
+     <ActiveCol>8</ActiveCol>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+</Workbook>

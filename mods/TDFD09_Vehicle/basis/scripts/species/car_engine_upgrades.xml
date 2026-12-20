@@ -1,0 +1,1853 @@
+<?xml version="1.0"?>
+<?mso-application progid="Excel.Sheet"?>
+<Workbook xmlns="urn:schemas-microsoft-com:office:spreadsheet"
+ xmlns:o="urn:schemas-microsoft-com:office:office"
+ xmlns:x="urn:schemas-microsoft-com:office:excel"
+ xmlns:ss="urn:schemas-microsoft-com:office:spreadsheet"
+ xmlns:html="http://www.w3.org/TR/REC-html40">
+ <DocumentProperties xmlns="urn:schemas-microsoft-com:office:office">
+  <Author>Andrey</Author>
+  <LastAuthor>Test</LastAuthor>
+  <Created>2005-02-26T16:04:39Z</Created>
+  <LastSaved>2025-02-18T10:44:14Z</LastSaved>
+  <Version>16.00</Version>
+ </DocumentProperties>
+ <OfficeDocumentSettings xmlns="urn:schemas-microsoft-com:office:office">
+  <AllowPNG/>
+ </OfficeDocumentSettings>
+ <ExcelWorkbook xmlns="urn:schemas-microsoft-com:office:excel">
+  <WindowHeight>12729</WindowHeight>
+  <WindowWidth>32767</WindowWidth>
+  <WindowTopX>32767</WindowTopX>
+  <WindowTopY>32767</WindowTopY>
+  <RefModeR1C1/>
+  <ProtectStructure>False</ProtectStructure>
+  <ProtectWindows>False</ProtectWindows>
+ </ExcelWorkbook>
+ <Styles>
+  <Style ss:ID="Default" ss:Name="Normal">
+   <Alignment ss:Vertical="Bottom"/>
+   <Borders/>
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss"/>
+   <Interior/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s62">
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss"/>
+  </Style>
+  <Style ss:ID="s63">
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss" ss:Color="#FFFFFF"/>
+   <Interior ss:Color="#333399" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s64">
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss"/>
+   <NumberFormat ss:Format="@"/>
+  </Style>
+  <Style ss:ID="s65">
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss" ss:Color="#CC99FF"/>
+   <Interior ss:Color="#000000" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s66">
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss" ss:Color="#CC99FF"/>
+   <Interior ss:Color="#000000" ss:Pattern="Solid"/>
+   <NumberFormat ss:Format="@"/>
+  </Style>
+  <Style ss:ID="s67">
+   <Borders>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="3"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss" ss:Color="#CC99FF"/>
+   <Interior ss:Color="#000000" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s68">
+   <Borders/>
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss" ss:Color="#CC99FF"/>
+   <Interior ss:Color="#000000" ss:Pattern="Solid"/>
+   <NumberFormat ss:Format="@"/>
+  </Style>
+  <Style ss:ID="s69">
+   <Borders/>
+   <Interior ss:Color="#00B050" ss:Pattern="Solid"/>
+   <NumberFormat ss:Format="@"/>
+  </Style>
+  <Style ss:ID="s70">
+   <Borders>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="3"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss"/>
+   <Interior ss:Color="#CCFFCC" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s71">
+   <Borders/>
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss"/>
+  </Style>
+  <Style ss:ID="s72">
+   <Borders/>
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss"/>
+   <Interior/>
+  </Style>
+  <Style ss:ID="s73">
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss"/>
+   <Interior ss:Color="#CCFFCC" ss:Pattern="Solid"/>
+   <NumberFormat ss:Format="@"/>
+  </Style>
+  <Style ss:ID="s74">
+   <Borders>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="3"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss"/>
+   <NumberFormat ss:Format="@"/>
+  </Style>
+  <Style ss:ID="s75">
+   <Borders/>
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss"/>
+   <NumberFormat ss:Format="@"/>
+  </Style>
+  <Style ss:ID="s76">
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss"/>
+   <Interior ss:Color="#FFFF00" ss:Pattern="Solid"/>
+   <NumberFormat ss:Format="@"/>
+  </Style>
+  <Style ss:ID="s77">
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss"/>
+   <Interior/>
+   <NumberFormat ss:Format="@"/>
+  </Style>
+  <Style ss:ID="s78">
+   <NumberFormat ss:Format="@"/>
+  </Style>
+  <Style ss:ID="s79">
+   <Borders/>
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss"/>
+   <Interior/>
+   <NumberFormat ss:Format="@"/>
+  </Style>
+  <Style ss:ID="s80">
+   <Borders>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="3"/>
+   </Borders>
+   <Interior ss:Color="#CCFFCC" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s81">
+   <Borders>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="3"/>
+   </Borders>
+  </Style>
+ </Styles>
+ <Worksheet ss:Name="cars">
+  <Table ss:ExpandedColumnCount="31" ss:ExpandedRowCount="202" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s62" ss:DefaultColumnWidth="51.857142857142854"
+   ss:DefaultRowHeight="12.214285714285715">
+   <Column ss:StyleID="s63" ss:Width="194.14285714285717"/>
+   <Column ss:StyleID="s63" ss:AutoFitWidth="0" ss:Width="153.85714285714286"/>
+   <Column ss:StyleID="s62" ss:Width="31.714285714285715"/>
+   <Column ss:StyleID="s62" ss:Width="82.714285714285708" ss:Span="1"/>
+   <Column ss:Index="6" ss:StyleID="s62" ss:Width="61.714285714285708"/>
+   <Column ss:StyleID="s62" ss:Width="87.857142857142861"/>
+   <Column ss:StyleID="s62" ss:Width="99"/>
+   <Column ss:StyleID="s62" ss:Width="66"/>
+   <Column ss:StyleID="s62" ss:Width="73.714285714285708"/>
+   <Column ss:StyleID="s62" ss:Width="82.714285714285708"/>
+   <Column ss:StyleID="s62" ss:Width="83.142857142857139"/>
+   <Column ss:StyleID="s62" ss:Width="102.85714285714286"/>
+   <Column ss:StyleID="s62" ss:Width="66"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="84"/>
+   <Column ss:StyleID="s62" ss:Width="92.142857142857139"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="84" ss:Span="7"/>
+   <Column ss:Index="25" ss:StyleID="s62" ss:Width="250.71428571428572"/>
+   <Column ss:StyleID="s62" ss:Width="552.85714285714289"/>
+   <Column ss:StyleID="s62" ss:Width="109.71428571428571"/>
+   <Column ss:StyleID="s62" ss:Width="114"/>
+   <Column ss:StyleID="s62" ss:Width="69"/>
+   <Column ss:StyleID="s64" ss:Width="191.14285714285714"/>
+   <Column ss:StyleID="s64" ss:Width="180.85714285714286"/>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s65">
+    <Cell><Data ss:Type="String">sysname</Data></Cell>
+    <Cell><Data ss:Type="String">unit_sysname</Data></Cell>
+    <Cell><Data ss:Type="String">mass</Data></Cell>
+    <Cell><Data ss:Type="String">max_acceleration</Data></Cell>
+    <Cell><Data ss:Type="String">max_deceleration</Data></Cell>
+    <Cell><Data ss:Type="String">max_velocity</Data></Cell>
+    <Cell><Data ss:Type="String">deceleration_factor</Data></Cell>
+    <Cell><Data ss:Type="String">max_reverse_velocity</Data></Cell>
+    <Cell><Data ss:Type="String">angle_velocity</Data></Cell>
+    <Cell><Data ss:Type="String">max_vert_angle</Data></Cell>
+    <Cell><Data ss:Type="String">max_trailer_angle</Data></Cell>
+    <Cell><Data ss:Type="String">max_wheel_angle</Data></Cell>
+    <Cell><Data ss:Type="String">max_oscillation_angle</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">turn_radius</Data></Cell>
+    <Cell><Data ss:Type="String">fuel_consumption</Data></Cell>
+    <Cell><Data ss:Type="String">supply_consumption</Data></Cell>
+    <Cell><Data ss:Type="String">people_capacity</Data></Cell>
+    <Cell><Data ss:Type="String">spares</Data></Cell>
+    <Cell><Data ss:Type="String">capacity_ammo_recharger</Data></Cell>
+    <Cell><Data ss:Type="String">fuel_tank_capacity</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">supply_cost</Data><Comment
+      ss:Author="Dmitriy Babkin"><ss:Data
+       xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Face="Tahoma"
+         x:CharSet="204" x:Family="Swiss" html:Size="9" html:Color="#000000">Dmitriy Babkin:</Font></B><Font
+        html:Face="Tahoma" x:CharSet="204" x:Family="Swiss" html:Size="9"
+        html:Color="#000000">&#10;Сколько суплая получит игрок, если разберет юнит</Font></ss:Data></Comment></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">perks</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">vision_radius</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">sprite_type</Data></Cell>
+    <Cell><Data ss:Type="String">mesh</Data></Cell>
+    <Cell><Data ss:Type="String">modules</Data></Cell>
+    <Cell><Data ss:Type="String">voices</Data></Cell>
+    <Cell><Data ss:Type="String">exhaust_points</Data></Cell>
+    <Cell><Data ss:Type="String">exhaust_effect</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">tech_pic</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">garrison_pic</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">lgn_platform_speed_upgrade</Data></Cell>
+    <Cell><Data ss:Type="String">Lgn_platform</Data></Cell>
+    <Cell ss:Index="6" ss:StyleID="s69"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:Index="8" ss:StyleID="s69"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:Index="26" ss:StyleID="s70"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">hamvee_damaged</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_hamvee</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s71"><Data ss:Type="String">*0.5</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">*0.5</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">*0.5</Data></Cell>
+    <Cell ss:StyleID="s71"/>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">*0.5</Data></Cell>
+    <Cell ss:StyleID="s71"/>
+    <Cell ss:StyleID="s71"/>
+    <Cell ss:StyleID="s71"/>
+    <Cell ss:StyleID="s71"/>
+    <Cell ss:Index="15" ss:StyleID="s72"><Data ss:Type="String">*1.5</Data></Cell>
+    <Cell ss:StyleID="s72"/>
+    <Cell ss:Index="25" ss:StyleID="s73"><Data ss:Type="String">models/vehicles/fnd_humvee_chassis_damaged.model</Data></Cell>
+    <Cell ss:StyleID="s70"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">hamvee_script_slow</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_hamvee</Data></Cell>
+    <Cell ss:Index="6"><Data ss:Type="String">*0.45</Data></Cell>
+    <Cell ss:Index="17"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:Index="26" ss:StyleID="s70"><Data ss:Type="String">hamvee_tracks_script,hamvee_engine_script,hamvee_base,hamvee_cargo,hamvee_gun</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">hamvee_old_camo</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_hamvee</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s71"/>
+    <Cell ss:StyleID="s71"/>
+    <Cell ss:StyleID="s71"/>
+    <Cell ss:StyleID="s71"/>
+    <Cell ss:StyleID="s71"/>
+    <Cell ss:StyleID="s71"/>
+    <Cell ss:StyleID="s71"/>
+    <Cell ss:StyleID="s71"/>
+    <Cell ss:StyleID="s71"/>
+    <Cell ss:Index="15" ss:StyleID="s72"/>
+    <Cell ss:StyleID="s72"/>
+    <Cell ss:Index="25" ss:StyleID="s73"><Data ss:Type="String">models/vehicles/fnd_humvee_chassis_desert.model</Data></Cell>
+    <Cell ss:StyleID="s70"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">stryker_old_camo</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_stryker</Data></Cell>
+    <Cell ss:Index="25" ss:StyleID="s73"><Data ss:Type="String">models/vehicles/fnd_stryker_chassis_desert.model</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">stryker_damaged</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_stryker</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s71"><Data ss:Type="String">*0.5</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">*0.5</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">*0.5</Data></Cell>
+    <Cell ss:StyleID="s71"/>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">*0.5</Data></Cell>
+    <Cell ss:StyleID="s71"/>
+    <Cell ss:StyleID="s71"/>
+    <Cell ss:StyleID="s71"/>
+    <Cell ss:StyleID="s71"/>
+    <Cell ss:Index="15" ss:StyleID="s72"><Data ss:Type="String">*1.5</Data></Cell>
+    <Cell ss:StyleID="s72"/>
+    <Cell ss:Index="25" ss:StyleID="s73"><Data ss:Type="String">models/vehicles/fnd_stryker_chassis_damaged.model</Data></Cell>
+    <Cell ss:StyleID="s70"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">lgn_platform_script_no_pass</Data></Cell>
+    <Cell><Data ss:Type="String">Lgn_platform</Data></Cell>
+    <Cell ss:Index="17"><Data ss:Type="Number">0</Data></Cell>
+    <Cell ss:Index="26" ss:StyleID="s70"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">HEMTT_server</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_HEMTT_passenger</Data></Cell>
+    <Cell ss:Index="17"><Data ss:Type="Number">0</Data></Cell>
+    <Cell ss:Index="25" ss:StyleID="s73"><Data ss:Type="String">models/vehicles/hemtt_server.model</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">m978_truck_tracks,m978_truck_engine,m978_server_cargo,m978_truck_base</Data></Cell>
+    <Cell ss:Index="30" ss:StyleID="s75"><Data ss:Type="String">vehicles_icons_small\fnd_hemmit_server</Data></Cell>
+    <Cell ss:StyleID="s75"><Data ss:Type="String">vehicles_icons_big\fnd_hemmit_server</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">HEMTT_server_deadcrew</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_HEMTT_passenger</Data></Cell>
+    <Cell ss:Index="17"><Data ss:Type="Number">0</Data></Cell>
+    <Cell ss:Index="25" ss:StyleID="s73"><Data ss:Type="String">models/vehicles/hemtt_server.model</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">m978_server_deadcrew_tracks;m978_server_deadcrew_engine;m978_server_deadcrew_base;m978_server_deadcrew_cargo</Data></Cell>
+    <Cell ss:Index="30" ss:StyleID="s75"><Data ss:Type="String">vehicles_icons_small\fnd_hemmit_server</Data></Cell>
+    <Cell ss:StyleID="s75"><Data ss:Type="String">vehicles_icons_big\fnd_hemmit_server</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">HEMTT_server_nocrew</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_HEMTT_passenger</Data></Cell>
+    <Cell ss:Index="17"><Data ss:Type="Number">0</Data></Cell>
+    <Cell><Data ss:Type="Number">0</Data></Cell>
+    <Cell ss:Index="22"><Data ss:Type="String">noCrew</Data></Cell>
+    <Cell><Data ss:Type="Number">200</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="String">round</Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="String">models/vehicles/hemtt_server.model</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">m978_server_nocrew_tracks;m978_server_nocrew_engine;m978_server_nocrew_base;m978_server_nocrew_cargo</Data></Cell>
+    <Cell ss:Index="30" ss:StyleID="s75"><Data ss:Type="String">vehicles_icons_small\fnd_hemmit_server</Data></Cell>
+    <Cell ss:StyleID="s75"><Data ss:Type="String">vehicles_icons_big\fnd_hemmit_server</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">HEMTT_EWS</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_HEMTT_passenger</Data></Cell>
+    <Cell ss:Index="17"><Data ss:Type="Number">0</Data></Cell>
+    <Cell ss:Index="22" ss:StyleID="s76"><Data ss:Type="String">tractor,noRefuel</Data></Cell>
+    <Cell ss:StyleID="s77"/>
+    <Cell ss:StyleID="s77"/>
+    <Cell ss:StyleID="s73"><Data ss:Type="String">models/vehicles/hemtt_radar.model</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">m978_truck_tracks,m978_ews_engine,m978_ews_cargo,m978_ews_base</Data></Cell>
+    <Cell ss:Index="30" ss:StyleID="s75"><Data ss:Type="String">vehicles_icons_small\fnd_hemmit_radar</Data></Cell>
+    <Cell ss:StyleID="s75"><Data ss:Type="String">vehicles_icons_big\fnd_hemmit_radar</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">HEMTT_EWS_script</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_HEMTT_passenger</Data></Cell>
+    <Cell ss:Index="17"><Data ss:Type="Number">0</Data></Cell>
+    <Cell ss:Index="22" ss:StyleID="s76"><Data ss:Type="String">tractor,noRefuel</Data></Cell>
+    <Cell ss:StyleID="s77"/>
+    <Cell ss:StyleID="s77"/>
+    <Cell ss:StyleID="s73"><Data ss:Type="String">models/vehicles/hemtt_radar.model</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">m978_truck_tracks,m978_ews_engine_script,m978_ews_cargo_script,m978_ews_base_script</Data></Cell>
+    <Cell ss:Index="30" ss:StyleID="s75"><Data ss:Type="String">vehicles_icons_small\fnd_hemmit_radar</Data></Cell>
+    <Cell ss:StyleID="s75"><Data ss:Type="String">vehicles_icons_big\fnd_hemmit_radar</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">HEMTT_fuel_damaged</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_HEMTT_fuel</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s71"><Data ss:Type="String">*0.5</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">*0.5</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">*0.5</Data></Cell>
+    <Cell ss:StyleID="s71"/>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">*0.5</Data></Cell>
+    <Cell ss:StyleID="s71"/>
+    <Cell ss:StyleID="s71"/>
+    <Cell ss:StyleID="s71"/>
+    <Cell ss:StyleID="s71"/>
+    <Cell ss:Index="15" ss:StyleID="s72"><Data ss:Type="String">*1.5</Data></Cell>
+    <Cell ss:StyleID="s72"/>
+    <Cell ss:Index="20"><Data ss:Type="Number">587</Data></Cell>
+    <Cell ss:Index="22" ss:StyleID="s76"/>
+    <Cell ss:StyleID="s77"/>
+    <Cell ss:StyleID="s77"/>
+    <Cell ss:StyleID="s73"><Data ss:Type="String">models/vehicles/hemtt_fuel_damaged.model</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">HEMTT_ammunition_damaged</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_HEMTT_ammunition</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s71"><Data ss:Type="String">*0.5</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">*0.5</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">*0.5</Data></Cell>
+    <Cell ss:StyleID="s71"/>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">*0.5</Data></Cell>
+    <Cell ss:StyleID="s71"/>
+    <Cell ss:StyleID="s71"/>
+    <Cell ss:StyleID="s71"/>
+    <Cell ss:StyleID="s71"/>
+    <Cell ss:Index="15" ss:StyleID="s72"><Data ss:Type="String">*1.5</Data></Cell>
+    <Cell ss:StyleID="s72"/>
+    <Cell ss:Index="22" ss:StyleID="s76"/>
+    <Cell ss:StyleID="s77"/>
+    <Cell ss:StyleID="s77"/>
+    <Cell ss:StyleID="s73"><Data ss:Type="String">models/vehicles/hemtt_ammunition_damaged.model</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">res_guntruck_engine_upgrade</Data></Cell>
+    <Cell><Data ss:Type="String">Res_guntruck</Data></Cell>
+    <Cell ss:Index="4"><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell ss:Index="8"><Data ss:Type="String">*1.1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">res_guntruck_engine_upgrade_2</Data></Cell>
+    <Cell><Data ss:Type="String">Res_guntruck</Data></Cell>
+    <Cell ss:Index="4"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell ss:Index="8"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell ss:Index="15"><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell><Data ss:Type="String">*1.1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">res_guntruck_engine_upgrade_3</Data></Cell>
+    <Cell><Data ss:Type="String">Res_guntruck</Data></Cell>
+    <Cell ss:Index="4"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:Index="8"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:Index="15"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell><Data ss:Type="String">*1.15</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">res_guntruck_engine_efficiency_upgrade</Data></Cell>
+    <Cell><Data ss:Type="String">Res_guntruck</Data></Cell>
+    <Cell ss:Index="15" ss:StyleID="s78"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="String">*0.8</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">res_guntruck_engine_efficiency_upgrade_2</Data></Cell>
+    <Cell><Data ss:Type="String">Res_guntruck</Data></Cell>
+    <Cell ss:Index="4"><Data ss:Type="String">*0.95</Data></Cell>
+    <Cell><Data ss:Type="String">*0.95</Data></Cell>
+    <Cell><Data ss:Type="String">*0.95</Data></Cell>
+    <Cell ss:Index="8"><Data ss:Type="String">*0.95</Data></Cell>
+    <Cell ss:Index="15" ss:StyleID="s78"><Data ss:Type="String">*0.75</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="String">*0.75</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">res_guntruck_engine_efficiency_upgrade_3</Data></Cell>
+    <Cell><Data ss:Type="String">Res_guntruck</Data></Cell>
+    <Cell ss:Index="4"><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell ss:Index="8"><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell ss:Index="15" ss:StyleID="s78"><Data ss:Type="String">*0.7</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="String">*0.7</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">res_van_engine_upgrade</Data></Cell>
+    <Cell><Data ss:Type="String">Res_van</Data></Cell>
+    <Cell ss:Index="4"><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell ss:Index="8"><Data ss:Type="String">*1.1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">res_van_engine_upgrade_2</Data></Cell>
+    <Cell><Data ss:Type="String">Res_van</Data></Cell>
+    <Cell ss:Index="4"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell ss:Index="8"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell ss:Index="15"><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell><Data ss:Type="String">*1.1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">res_van_engine_upgrade_3</Data></Cell>
+    <Cell><Data ss:Type="String">Res_van</Data></Cell>
+    <Cell ss:Index="4"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:Index="8"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:Index="15"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell><Data ss:Type="String">*1.15</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">res_van_engine_efficiency_upgrade</Data></Cell>
+    <Cell><Data ss:Type="String">Res_van</Data></Cell>
+    <Cell ss:Index="15" ss:StyleID="s78"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="String">*0.8</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">res_van_engine_efficiency_upgrade_2</Data></Cell>
+    <Cell><Data ss:Type="String">Res_van</Data></Cell>
+    <Cell ss:Index="4"><Data ss:Type="String">*0.95</Data></Cell>
+    <Cell><Data ss:Type="String">*0.95</Data></Cell>
+    <Cell><Data ss:Type="String">*0.95</Data></Cell>
+    <Cell ss:Index="8"><Data ss:Type="String">*0.95</Data></Cell>
+    <Cell ss:Index="15" ss:StyleID="s78"><Data ss:Type="String">*0.75</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="String">*0.75</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">res_van_engine_efficiency_upgrade_3</Data></Cell>
+    <Cell><Data ss:Type="String">Res_van</Data></Cell>
+    <Cell ss:Index="4"><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell ss:Index="8"><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell ss:Index="15" ss:StyleID="s78"><Data ss:Type="String">*0.7</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="String">*0.7</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">res_truck_engine_upgrade</Data></Cell>
+    <Cell><Data ss:Type="String">Res_truck_tractor</Data></Cell>
+    <Cell ss:Index="4"><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell ss:Index="8"><Data ss:Type="String">*1.1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">res_truck_engine_upgrade_2</Data></Cell>
+    <Cell><Data ss:Type="String">Res_truck_tractor</Data></Cell>
+    <Cell ss:Index="4"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell ss:Index="8"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell ss:Index="15"><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell><Data ss:Type="String">*1.1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">res_truck_engine_upgrade_3</Data></Cell>
+    <Cell><Data ss:Type="String">Res_truck_tractor</Data></Cell>
+    <Cell ss:Index="4"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:Index="8"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:Index="15"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell><Data ss:Type="String">*1.15</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">res_truck_engine_efficiency_upgrade</Data></Cell>
+    <Cell><Data ss:Type="String">Res_truck_tractor</Data></Cell>
+    <Cell ss:Index="15" ss:StyleID="s78"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="String">*0.8</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">res_truck_engine_efficiency_upgrade_2</Data></Cell>
+    <Cell><Data ss:Type="String">Res_truck_tractor</Data></Cell>
+    <Cell ss:Index="4"><Data ss:Type="String">*0.95</Data></Cell>
+    <Cell><Data ss:Type="String">*0.95</Data></Cell>
+    <Cell><Data ss:Type="String">*0.95</Data></Cell>
+    <Cell ss:Index="8"><Data ss:Type="String">*0.95</Data></Cell>
+    <Cell ss:Index="15" ss:StyleID="s78"><Data ss:Type="String">*0.75</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="String">*0.75</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">res_truck_engine_efficiency_upgrade_3</Data></Cell>
+    <Cell><Data ss:Type="String">Res_truck_tractor</Data></Cell>
+    <Cell ss:Index="4"><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell ss:Index="8"><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell ss:Index="15" ss:StyleID="s78"><Data ss:Type="String">*0.7</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="String">*0.7</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">truck_transport_engine_upgrade</Data></Cell>
+    <Cell><Data ss:Type="String">truck_transport</Data></Cell>
+    <Cell ss:Index="4"><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell ss:Index="8"><Data ss:Type="String">*1.1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">truck_transport_engine_upgrade_2</Data></Cell>
+    <Cell><Data ss:Type="String">truck_transport</Data></Cell>
+    <Cell ss:Index="4"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell ss:Index="8"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell ss:Index="15"><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell><Data ss:Type="String">*1.1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">truck_transport_engine_upgrade_3</Data></Cell>
+    <Cell><Data ss:Type="String">truck_transport</Data></Cell>
+    <Cell ss:Index="4"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:Index="8"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:Index="15"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell><Data ss:Type="String">*1.15</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">truck_transport_engine_efficiency_upgrade</Data></Cell>
+    <Cell><Data ss:Type="String">truck_transport</Data></Cell>
+    <Cell ss:Index="15" ss:StyleID="s78"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="String">*0.8</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">truck_transport_engine_efficiency_upgrade_2</Data></Cell>
+    <Cell><Data ss:Type="String">truck_transport</Data></Cell>
+    <Cell ss:Index="4"><Data ss:Type="String">*0.95</Data></Cell>
+    <Cell><Data ss:Type="String">*0.95</Data></Cell>
+    <Cell><Data ss:Type="String">*0.95</Data></Cell>
+    <Cell ss:Index="8"><Data ss:Type="String">*0.95</Data></Cell>
+    <Cell ss:Index="15" ss:StyleID="s78"><Data ss:Type="String">*0.75</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="String">*0.75</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">truck_transport_engine_efficiency_upgrade_3</Data></Cell>
+    <Cell><Data ss:Type="String">truck_transport</Data></Cell>
+    <Cell ss:Index="4"><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell ss:Index="8"><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell ss:Index="15" ss:StyleID="s78"><Data ss:Type="String">*0.7</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="String">*0.7</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">truck_ammo_engine_upgrade</Data></Cell>
+    <Cell><Data ss:Type="String">truck_ammunition</Data></Cell>
+    <Cell ss:Index="4"><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell ss:Index="8"><Data ss:Type="String">*1.1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">truck_ammo_engine_upgrade_2</Data></Cell>
+    <Cell><Data ss:Type="String">truck_ammunition</Data></Cell>
+    <Cell ss:Index="4"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell ss:Index="8"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell ss:Index="15"><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell><Data ss:Type="String">*1.1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">truck_ammo_engine_upgrade_3</Data></Cell>
+    <Cell><Data ss:Type="String">truck_ammunition</Data></Cell>
+    <Cell ss:Index="4"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:Index="8"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:Index="15"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell><Data ss:Type="String">*1.15</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">truck_ammo_engine_efficiency_upgrade</Data></Cell>
+    <Cell><Data ss:Type="String">truck_ammunition</Data></Cell>
+    <Cell ss:Index="15" ss:StyleID="s78"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="String">*0.8</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">truck_ammo_engine_efficiency_upgrade_2</Data></Cell>
+    <Cell><Data ss:Type="String">truck_ammunition</Data></Cell>
+    <Cell ss:Index="4"><Data ss:Type="String">*0.95</Data></Cell>
+    <Cell><Data ss:Type="String">*0.95</Data></Cell>
+    <Cell><Data ss:Type="String">*0.95</Data></Cell>
+    <Cell ss:Index="8"><Data ss:Type="String">*0.95</Data></Cell>
+    <Cell ss:Index="15" ss:StyleID="s78"><Data ss:Type="String">*0.75</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="String">*0.75</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">truck_ammo_engine_efficiency_upgrade_3</Data></Cell>
+    <Cell><Data ss:Type="String">truck_ammunition</Data></Cell>
+    <Cell ss:Index="4"><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell ss:Index="8"><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell ss:Index="15" ss:StyleID="s78"><Data ss:Type="String">*0.7</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="String">*0.7</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">truck_fuel_engine_upgrade</Data></Cell>
+    <Cell><Data ss:Type="String">truck_fuel</Data></Cell>
+    <Cell ss:Index="4"><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell ss:Index="8"><Data ss:Type="String">*1.1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">truck_fuel_engine_upgrade_2</Data></Cell>
+    <Cell><Data ss:Type="String">truck_fuel</Data></Cell>
+    <Cell ss:Index="4"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell ss:Index="8"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell ss:Index="15"><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell><Data ss:Type="String">*1.1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">truck_fuel_engine_upgrade_3</Data></Cell>
+    <Cell><Data ss:Type="String">truck_fuel</Data></Cell>
+    <Cell ss:Index="4"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:Index="8"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:Index="15"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell><Data ss:Type="String">*1.15</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">truck_fuel_engine_efficiency_upgrade</Data></Cell>
+    <Cell><Data ss:Type="String">truck_fuel</Data></Cell>
+    <Cell ss:Index="15" ss:StyleID="s78"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="String">*0.8</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">truck_fuel_engine_efficiency_upgrade_2</Data></Cell>
+    <Cell><Data ss:Type="String">truck_fuel</Data></Cell>
+    <Cell ss:Index="4"><Data ss:Type="String">*0.95</Data></Cell>
+    <Cell><Data ss:Type="String">*0.95</Data></Cell>
+    <Cell><Data ss:Type="String">*0.95</Data></Cell>
+    <Cell ss:Index="8"><Data ss:Type="String">*0.95</Data></Cell>
+    <Cell ss:Index="15" ss:StyleID="s78"><Data ss:Type="String">*0.75</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="String">*0.75</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">truck_fuel_engine_efficiency_upgrade_3</Data></Cell>
+    <Cell><Data ss:Type="String">truck_fuel</Data></Cell>
+    <Cell ss:Index="4"><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell ss:Index="8"><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell ss:Index="15" ss:StyleID="s78"><Data ss:Type="String">*0.7</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="String">*0.7</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">stryker_engine_upgrade</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_stryker</Data></Cell>
+    <Cell ss:Index="4"><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell ss:Index="8"><Data ss:Type="String">*1.1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">stryker_engine_upgrade_2</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_stryker</Data></Cell>
+    <Cell ss:Index="4"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell ss:Index="8"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell ss:Index="15"><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell><Data ss:Type="String">*1.1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">stryker_engine_upgrade_3</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_stryker</Data></Cell>
+    <Cell ss:Index="4"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:Index="8"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:Index="15"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell><Data ss:Type="String">*1.15</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">stryker_engine_efficiency_upgrade</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_stryker</Data></Cell>
+    <Cell ss:Index="15" ss:StyleID="s78"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="String">*0.8</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">stryker_engine_efficiency_upgrade_2</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_stryker</Data></Cell>
+    <Cell ss:Index="4"><Data ss:Type="String">*0.95</Data></Cell>
+    <Cell><Data ss:Type="String">*0.95</Data></Cell>
+    <Cell><Data ss:Type="String">*0.95</Data></Cell>
+    <Cell ss:Index="8"><Data ss:Type="String">*0.95</Data></Cell>
+    <Cell ss:Index="15" ss:StyleID="s78"><Data ss:Type="String">*0.75</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="String">*0.75</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">stryker_engine_efficiency_upgrade_3</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_stryker</Data></Cell>
+    <Cell ss:Index="4"><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell ss:Index="8"><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell ss:Index="15" ss:StyleID="s78"><Data ss:Type="String">*0.7</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="String">*0.7</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">hamvee_engine_upgrade</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_hamvee</Data></Cell>
+    <Cell ss:Index="4"><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell ss:Index="8"><Data ss:Type="String">*1.1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">hamvee_engine_upgrade_2</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_hamvee</Data></Cell>
+    <Cell ss:Index="4"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell ss:Index="8"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell ss:Index="15"><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell><Data ss:Type="String">*1.1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">hamvee_engine_upgrade_3</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_hamvee</Data></Cell>
+    <Cell ss:Index="4"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:Index="8"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:Index="15"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell><Data ss:Type="String">*1.15</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">hamvee_engine_efficiency_upgrade</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_hamvee</Data></Cell>
+    <Cell ss:Index="15" ss:StyleID="s78"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="String">*0.8</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">hamvee_engine_efficiency_upgrade_2</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_hamvee</Data></Cell>
+    <Cell ss:Index="4"><Data ss:Type="String">*0.95</Data></Cell>
+    <Cell><Data ss:Type="String">*0.95</Data></Cell>
+    <Cell><Data ss:Type="String">*0.95</Data></Cell>
+    <Cell ss:Index="8"><Data ss:Type="String">*0.95</Data></Cell>
+    <Cell ss:Index="15" ss:StyleID="s78"><Data ss:Type="String">*0.75</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="String">*0.75</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">hamvee_engine_efficiency_upgrade_3</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_hamvee</Data></Cell>
+    <Cell ss:Index="4"><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell ss:Index="8"><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell ss:Index="15" ss:StyleID="s78"><Data ss:Type="String">*0.7</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="String">*0.7</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">hemtt_transport_engine_upgrade</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_HEMTT_passenger</Data></Cell>
+    <Cell ss:Index="4"><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell ss:Index="8"><Data ss:Type="String">*1.1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">hemtt_transport_engine_upgrade_2</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_HEMTT_passenger</Data></Cell>
+    <Cell ss:Index="4"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell ss:Index="8"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell ss:Index="15"><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell><Data ss:Type="String">*1.1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">hemtt_transport_engine_upgrade_3</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_HEMTT_passenger</Data></Cell>
+    <Cell ss:Index="4"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:Index="8"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:Index="15"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell><Data ss:Type="String">*1.15</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">hemtt_transport_engine_efficiency_upgrade</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_HEMTT_passenger</Data></Cell>
+    <Cell ss:Index="15" ss:StyleID="s78"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="String">*0.8</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">hemtt_transport_engine_efficiency_upgrade_2</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_HEMTT_passenger</Data></Cell>
+    <Cell ss:Index="4"><Data ss:Type="String">*0.95</Data></Cell>
+    <Cell><Data ss:Type="String">*0.95</Data></Cell>
+    <Cell><Data ss:Type="String">*0.95</Data></Cell>
+    <Cell ss:Index="8"><Data ss:Type="String">*0.95</Data></Cell>
+    <Cell ss:Index="15" ss:StyleID="s78"><Data ss:Type="String">*0.75</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="String">*0.75</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">hemtt_transport_engine_efficiency_upgrade_3</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_HEMTT_passenger</Data></Cell>
+    <Cell ss:Index="4"><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell ss:Index="8"><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell ss:Index="15" ss:StyleID="s78"><Data ss:Type="String">*0.7</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="String">*0.7</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">hemtt_ammo_engine_upgrade</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_HEMTT_ammunition</Data></Cell>
+    <Cell ss:Index="4"><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell ss:Index="8"><Data ss:Type="String">*1.1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">hemtt_ammo_engine_upgrade_2</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_HEMTT_ammunition</Data></Cell>
+    <Cell ss:Index="4"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell ss:Index="8"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell ss:Index="15"><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell><Data ss:Type="String">*1.1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">hemtt_ammo_engine_upgrade_3</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_HEMTT_ammunition</Data></Cell>
+    <Cell ss:Index="4"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:Index="8"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:Index="15"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell><Data ss:Type="String">*1.15</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">hemtt_ammo_engine_efficiency_upgrade</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_HEMTT_ammunition</Data></Cell>
+    <Cell ss:Index="15" ss:StyleID="s78"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="String">*0.8</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">hemtt_ammo_engine_efficiency_upgrade_2</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_HEMTT_ammunition</Data></Cell>
+    <Cell ss:Index="4"><Data ss:Type="String">*0.95</Data></Cell>
+    <Cell><Data ss:Type="String">*0.95</Data></Cell>
+    <Cell><Data ss:Type="String">*0.95</Data></Cell>
+    <Cell ss:Index="8"><Data ss:Type="String">*0.95</Data></Cell>
+    <Cell ss:Index="15" ss:StyleID="s78"><Data ss:Type="String">*0.75</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="String">*0.75</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">hemtt_ammo_engine_efficiency_upgrade_3</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_HEMTT_ammunition</Data></Cell>
+    <Cell ss:Index="4"><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell ss:Index="8"><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell ss:Index="15" ss:StyleID="s78"><Data ss:Type="String">*0.7</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="String">*0.7</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">hemtt_fuel_engine_upgrade</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_HEMTT_fuel</Data></Cell>
+    <Cell ss:Index="4"><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell ss:Index="8"><Data ss:Type="String">*1.1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">hemtt_fuel_engine_upgrade_2</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_HEMTT_fuel</Data></Cell>
+    <Cell ss:Index="4"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell ss:Index="8"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell ss:Index="15"><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell><Data ss:Type="String">*1.1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">hemtt_fuel_engine_upgrade_3</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_HEMTT_fuel</Data></Cell>
+    <Cell ss:Index="4"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:Index="8"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:Index="15"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell><Data ss:Type="String">*1.15</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">hemtt_fuel_engine_efficiency_upgrade</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_HEMTT_fuel</Data></Cell>
+    <Cell ss:Index="15" ss:StyleID="s78"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="String">*0.8</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">hemtt_fuel_engine_efficiency_upgrade_2</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_HEMTT_fuel</Data></Cell>
+    <Cell ss:Index="4"><Data ss:Type="String">*0.95</Data></Cell>
+    <Cell><Data ss:Type="String">*0.95</Data></Cell>
+    <Cell><Data ss:Type="String">*0.95</Data></Cell>
+    <Cell ss:Index="8"><Data ss:Type="String">*0.95</Data></Cell>
+    <Cell ss:Index="15" ss:StyleID="s78"><Data ss:Type="String">*0.75</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="String">*0.75</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">hemtt_fuel_engine_efficiency_upgrade_3</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_HEMTT_fuel</Data></Cell>
+    <Cell ss:Index="4"><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell ss:Index="8"><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell ss:Index="15" ss:StyleID="s78"><Data ss:Type="String">*0.7</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="String">*0.7</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">himars_engine_upgrade</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_HIMARS</Data></Cell>
+    <Cell ss:Index="4"><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell ss:Index="8"><Data ss:Type="String">*1.1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">himars_engine_upgrade_2</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_HIMARS</Data></Cell>
+    <Cell ss:Index="4"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell ss:Index="8"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell ss:Index="15"><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell><Data ss:Type="String">*1.1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">himars_engine_upgrade_3</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_HIMARS</Data></Cell>
+    <Cell ss:Index="4"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:Index="8"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:Index="15"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell><Data ss:Type="String">*1.15</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">himars_engine_efficiency_upgrade</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_HIMARS</Data></Cell>
+    <Cell ss:Index="15" ss:StyleID="s78"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="String">*0.8</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">himars_engine_efficiency_upgrade_2</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_HIMARS</Data></Cell>
+    <Cell ss:Index="4"><Data ss:Type="String">*0.95</Data></Cell>
+    <Cell><Data ss:Type="String">*0.95</Data></Cell>
+    <Cell><Data ss:Type="String">*0.95</Data></Cell>
+    <Cell ss:Index="8"><Data ss:Type="String">*0.95</Data></Cell>
+    <Cell ss:Index="15" ss:StyleID="s78"><Data ss:Type="String">*0.75</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="String">*0.75</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">himars_engine_efficiency_upgrade_3</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_HIMARS</Data></Cell>
+    <Cell ss:Index="4"><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell ss:Index="8"><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell ss:Index="15" ss:StyleID="s78"><Data ss:Type="String">*0.7</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="String">*0.7</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">int_guntruck_engine_upgrade</Data></Cell>
+    <Cell><Data ss:Type="String">Int_guntruck</Data></Cell>
+    <Cell ss:Index="4"><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell ss:Index="8"><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell ss:Index="16" ss:StyleID="s78"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">int_guntruck_engine_upgrade_2</Data></Cell>
+    <Cell><Data ss:Type="String">Int_guntruck</Data></Cell>
+    <Cell ss:Index="4"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell ss:Index="8"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell ss:Index="15"><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell><Data ss:Type="String">*1.1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">int_guntruck_engine_upgrade_3</Data></Cell>
+    <Cell><Data ss:Type="String">Int_guntruck</Data></Cell>
+    <Cell ss:Index="4"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:Index="8"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:Index="15"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell><Data ss:Type="String">*1.15</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">int_guntruck_engine_efficiency_upgrade</Data></Cell>
+    <Cell><Data ss:Type="String">Int_guntruck</Data></Cell>
+    <Cell ss:Index="15" ss:StyleID="s78"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="String">*0.8</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">int_guntruck_engine_efficiency_upgrade_2</Data></Cell>
+    <Cell><Data ss:Type="String">Int_guntruck</Data></Cell>
+    <Cell ss:Index="4"><Data ss:Type="String">*0.95</Data></Cell>
+    <Cell><Data ss:Type="String">*0.95</Data></Cell>
+    <Cell><Data ss:Type="String">*0.95</Data></Cell>
+    <Cell ss:Index="8"><Data ss:Type="String">*0.95</Data></Cell>
+    <Cell ss:Index="15" ss:StyleID="s78"><Data ss:Type="String">*0.75</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="String">*0.75</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">int_guntruck_engine_efficiency_upgrade_3</Data></Cell>
+    <Cell><Data ss:Type="String">Int_guntruck</Data></Cell>
+    <Cell ss:Index="4"><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell ss:Index="8"><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell ss:Index="15" ss:StyleID="s78"><Data ss:Type="String">*0.7</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="String">*0.7</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">panhard_engine_upgrade</Data></Cell>
+    <Cell><Data ss:Type="String">Cartel_panhard</Data></Cell>
+    <Cell ss:Index="4"><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell ss:Index="8"><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell ss:Index="16" ss:StyleID="s78"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">panhard_engine_upgrade_2</Data></Cell>
+    <Cell><Data ss:Type="String">Cartel_panhard</Data></Cell>
+    <Cell ss:Index="4"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell ss:Index="8"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell ss:Index="15"><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell><Data ss:Type="String">*1.1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">panhard_engine_upgrade_3</Data></Cell>
+    <Cell><Data ss:Type="String">Cartel_panhard</Data></Cell>
+    <Cell ss:Index="4"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:Index="8"><Data ss:Type="String">*1.2</Data></Cell>
+    <Cell ss:Index="15"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell><Data ss:Type="String">*1.15</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">panhard_engine_efficiency_upgrade</Data></Cell>
+    <Cell><Data ss:Type="String">Cartel_panhard</Data></Cell>
+    <Cell ss:Index="15" ss:StyleID="s78"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="String">*0.8</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">panhard_engine_efficiency_upgrade_2</Data></Cell>
+    <Cell><Data ss:Type="String">Cartel_panhard</Data></Cell>
+    <Cell ss:Index="4"><Data ss:Type="String">*0.95</Data></Cell>
+    <Cell><Data ss:Type="String">*0.95</Data></Cell>
+    <Cell><Data ss:Type="String">*0.95</Data></Cell>
+    <Cell ss:Index="8"><Data ss:Type="String">*0.95</Data></Cell>
+    <Cell ss:Index="15" ss:StyleID="s78"><Data ss:Type="String">*0.75</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="String">*0.75</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">panhard_engine_efficiency_upgrade_3</Data></Cell>
+    <Cell><Data ss:Type="String">Cartel_panhard</Data></Cell>
+    <Cell ss:Index="4"><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell ss:Index="8"><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell ss:Index="15" ss:StyleID="s78"><Data ss:Type="String">*0.7</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="String">*0.7</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">guntruck_hybrid_engine_upgrade</Data></Cell>
+    <Cell><Data ss:Type="String">Int_guntruck</Data></Cell>
+    <Cell><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell ss:Index="8"><Data ss:Type="String">*0.9</Data></Cell>
+    <Cell ss:Index="15" ss:StyleID="s78"/>
+    <Cell ss:StyleID="s78"><Data ss:Type="String">*0.7</Data></Cell>
+    <Cell ss:Index="22"><Data ss:Type="String">REMOVE noRefuel</Data></Cell>
+   </Row>
+   <Row ss:Index="102" ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">himars_spares_upgrade</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_HIMARS</Data></Cell>
+    <Cell ss:Index="18"><Data ss:Type="Number">750</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">hemtt_passenger_spares_upgrade</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_HEMTT_passenger</Data></Cell>
+    <Cell ss:Index="18"><Data ss:Type="Number">750</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">hemtt_ammunition_spares_upgrade</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_HEMTT_ammunition</Data></Cell>
+    <Cell ss:Index="18"><Data ss:Type="Number">750</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">hemtt_fuel_spares_upgrade</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_HEMTT_fuel</Data></Cell>
+    <Cell ss:Index="18"><Data ss:Type="Number">750</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">hamvee_spares_upgrade</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_hamvee</Data></Cell>
+    <Cell ss:Index="18"><Data ss:Type="Number">1250</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">stryker_spares_upgrade</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_stryker</Data></Cell>
+    <Cell ss:Index="18"><Data ss:Type="Number">1875</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">guntruck_spares_upgrade</Data></Cell>
+    <Cell><Data ss:Type="String">Res_guntruck</Data></Cell>
+    <Cell ss:Index="18"><Data ss:Type="Number">875</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">truck_tractor_spares_upgrade</Data></Cell>
+    <Cell><Data ss:Type="String">Res_truck_tractor</Data></Cell>
+    <Cell ss:Index="18"><Data ss:Type="Number">1250</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">van_spares_upgrade</Data></Cell>
+    <Cell><Data ss:Type="String">Res_van</Data></Cell>
+    <Cell ss:Index="18"><Data ss:Type="Number">875</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">heavy_platform_spares_upgrade</Data></Cell>
+    <Cell><Data ss:Type="String">Res_heavy_platform</Data></Cell>
+    <Cell ss:Index="18"><Data ss:Type="Number">2500</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">light_platform_spares_upgrade</Data></Cell>
+    <Cell><Data ss:Type="String">Res_light_platform</Data></Cell>
+    <Cell ss:Index="18"><Data ss:Type="Number">1250</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">passenger_trailer_spares_upgrade</Data></Cell>
+    <Cell><Data ss:Type="String">Res_passenger_trailer</Data></Cell>
+    <Cell ss:Index="18"><Data ss:Type="Number">1875</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">supply_station_trailer_spares_upgrade</Data></Cell>
+    <Cell><Data ss:Type="String">Res_supply_station_trailer</Data></Cell>
+    <Cell ss:Index="18"><Data ss:Type="Number">875</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">fuel_station_trailer_spares_upgrade</Data></Cell>
+    <Cell><Data ss:Type="String">Res_fuel_station_trailer</Data></Cell>
+    <Cell ss:Index="18"><Data ss:Type="Number">875</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">int_passenger_trailer_spares_upgrade</Data></Cell>
+    <Cell><Data ss:Type="String">Int_passenger_trailer</Data></Cell>
+    <Cell ss:Index="18"><Data ss:Type="Number">1875</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">int_guntruck_spares_upgrade</Data></Cell>
+    <Cell><Data ss:Type="String">Int_guntruck</Data></Cell>
+    <Cell ss:Index="18"><Data ss:Type="Number">875</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">truck_transport_spares_upgrade</Data></Cell>
+    <Cell><Data ss:Type="String">truck_transport</Data></Cell>
+    <Cell ss:Index="18"><Data ss:Type="Number">750</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">truck_ammunition_spares_upgrade</Data></Cell>
+    <Cell><Data ss:Type="String">truck_ammunition</Data></Cell>
+    <Cell ss:Index="18"><Data ss:Type="Number">750</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">truck_fuel_spares_upgrade</Data></Cell>
+    <Cell><Data ss:Type="String">truck_fuel</Data></Cell>
+    <Cell ss:Index="18"><Data ss:Type="Number">750</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">panhard_spares_upgrade</Data></Cell>
+    <Cell><Data ss:Type="String">Cartel_panhard</Data></Cell>
+    <Cell ss:Index="18"><Data ss:Type="Number">2500</Data></Cell>
+   </Row>
+   <Row ss:Index="123" ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">hemtt_fuel_capacity</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_HEMTT_fuel</Data></Cell>
+    <Cell ss:Index="20"><Data ss:Type="String">*1.1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">fuel_station_trailer_capacity</Data></Cell>
+    <Cell><Data ss:Type="String">Res_fuel_station_trailer</Data></Cell>
+    <Cell ss:Index="20"><Data ss:Type="String">*1.1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">truck_fuel_capacity</Data></Cell>
+    <Cell><Data ss:Type="String">truck_fuel</Data></Cell>
+    <Cell ss:Index="20"><Data ss:Type="String">*1.1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">hemtt_supply_capacity</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_HEMTT_ammunition</Data></Cell>
+    <Cell ss:Index="19"><Data ss:Type="String">*1.1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">supply_station_trailer_capacity</Data></Cell>
+    <Cell><Data ss:Type="String">Res_supply_station_trailer</Data></Cell>
+    <Cell ss:Index="19"><Data ss:Type="String">*1.1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">truck_ammunition_capacity</Data></Cell>
+    <Cell><Data ss:Type="String">truck_ammunition</Data></Cell>
+    <Cell ss:Index="19"><Data ss:Type="String">*1.1</Data></Cell>
+   </Row>
+   <Row ss:Index="130" ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">lgn_ammunition_selfdetonate_upgrade</Data></Cell>
+    <Cell><Data ss:Type="String">Lgn_platform_ammunition</Data></Cell>
+    <Cell ss:Index="22"><Data ss:Type="String">ADD selfDetonation</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">lgn_platform_selfdetonate_upgrade</Data></Cell>
+    <Cell><Data ss:Type="String">Lgn_platform</Data></Cell>
+    <Cell ss:Index="22"><Data ss:Type="String">ADD selfDetonation</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">lgn_ammunition_removedisable_upgrade</Data></Cell>
+    <Cell><Data ss:Type="String">Lgn_platform_ammunition</Data></Cell>
+    <Cell ss:Index="22"><Data ss:Type="String">REMOVE selfDisable</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">lgn_platform_removedisable_upgrade</Data></Cell>
+    <Cell><Data ss:Type="String">Lgn_platform</Data></Cell>
+    <Cell ss:Index="22"><Data ss:Type="String">REMOVE selfDisable</Data></Cell>
+   </Row>
+   <Row ss:Index="135" ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">lgn_platform_spares_upgrade</Data></Cell>
+    <Cell><Data ss:Type="String">Lgn_platform</Data></Cell>
+    <Cell ss:Index="18"><Data ss:Type="Number">2400</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">lgn_platform_repair_boost_upgrade</Data></Cell>
+    <Cell><Data ss:Type="String">Lgn_platform</Data></Cell>
+    <Cell ss:Index="22"><Data ss:Type="String">ADD acceleratedRepairing</Data></Cell>
+   </Row>
+   <Row ss:Index="138" ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">HEMTT_server_deadcrew_noimmobile</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_HEMTT_passenger</Data></Cell>
+    <Cell ss:Index="17"><Data ss:Type="Number">0</Data></Cell>
+    <Cell ss:Index="25" ss:StyleID="s73"><Data ss:Type="String">models/vehicles/hemtt_server.model</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">m978_server_deadcrew_noimmobile_tracks;m978_server_deadcrew_noimmobile_engine;m978_server_deadcrew_noimmobile_base;m978_server_deadcrew_noimmobile_cargo</Data></Cell>
+    <Cell ss:Index="30" ss:StyleID="s75"><Data ss:Type="String">vehicles_icons_small\fnd_hemmit_server</Data></Cell>
+    <Cell ss:StyleID="s75"><Data ss:Type="String">vehicles_icons_big\fnd_hemmit_server</Data></Cell>
+   </Row>
+   <Row ss:Index="140" ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">lav_at_spares_upgrade</Data></Cell>
+    <Cell><Data ss:Type="String">lav_at</Data></Cell>
+    <Cell ss:Index="18"><Data ss:Type="Number">1875</Data></Cell>
+    <Cell ss:Index="30" ss:StyleID="s75"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">lav_at_engine_upgrade</Data></Cell>
+    <Cell><Data ss:Type="String">lav_at</Data></Cell>
+    <Cell ss:Index="4"><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell ss:Index="8"><Data ss:Type="String">*1.1</Data></Cell>
+    <Cell ss:Index="30" ss:StyleID="s79"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">lav_at_engine_efficiency_upgrade</Data></Cell>
+    <Cell><Data ss:Type="String">lav_at</Data></Cell>
+    <Cell ss:Index="15" ss:StyleID="s78"><Data ss:Type="String">*0.8</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="String">*0.8</Data></Cell>
+   </Row>
+<Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">himars_spares_upgrade_v9</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_HIMARS</Data></Cell>
+    <Cell ss:Index="18"><Data ss:Type="Number">1800</Data></Cell>
+   </Row>
+<Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">hemtt_passenger_spares_upgrade_v9</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_HEMTT_passenger</Data></Cell>
+    <Cell ss:Index="18"><Data ss:Type="Number">1800</Data></Cell>
+   </Row>
+<Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">hemtt_ammunition_spares_upgrade_v9</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_HEMTT_ammunition</Data></Cell>
+    <Cell ss:Index="18"><Data ss:Type="Number">1800</Data></Cell>
+   </Row>
+<Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">hemtt_fuel_spares_upgrade_v9</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_HEMTT_fuel</Data></Cell>
+    <Cell ss:Index="18"><Data ss:Type="Number">1800</Data></Cell>
+   </Row>
+<Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">hamvee_spares_upgrade_v9</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_hamvee</Data></Cell>
+    <Cell ss:Index="18"><Data ss:Type="Number">3000</Data></Cell>
+   </Row>
+<Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">stryker_spares_upgrade_v9</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_stryker</Data></Cell>
+    <Cell ss:Index="18"><Data ss:Type="Number">4500</Data></Cell>
+   </Row>
+<Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">guntruck_spares_upgrade_v9</Data></Cell>
+    <Cell><Data ss:Type="String">Res_guntruck</Data></Cell>
+    <Cell ss:Index="18"><Data ss:Type="Number">2100</Data></Cell>
+   </Row>
+<Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">truck_tractor_spares_upgrade_v9</Data></Cell>
+    <Cell><Data ss:Type="String">Res_truck_tractor</Data></Cell>
+    <Cell ss:Index="18"><Data ss:Type="Number">3000</Data></Cell>
+   </Row>
+<Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">van_spares_upgrade_v9</Data></Cell>
+    <Cell><Data ss:Type="String">Res_van</Data></Cell>
+    <Cell ss:Index="18"><Data ss:Type="Number">2100</Data></Cell>
+   </Row>
+<Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">heavy_platform_spares_upgrade_v9</Data></Cell>
+    <Cell><Data ss:Type="String">Res_heavy_platform</Data></Cell>
+    <Cell ss:Index="18"><Data ss:Type="Number">6000</Data></Cell>
+   </Row>
+<Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">light_platform_spares_upgrade_v9</Data></Cell>
+    <Cell><Data ss:Type="String">Res_light_platform</Data></Cell>
+    <Cell ss:Index="18"><Data ss:Type="Number">3000</Data></Cell>
+   </Row>
+<Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">passenger_trailer_spares_upgrade_v9</Data></Cell>
+    <Cell><Data ss:Type="String">Res_passenger_trailer</Data></Cell>
+    <Cell ss:Index="18"><Data ss:Type="Number">4500</Data></Cell>
+   </Row>
+<Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">supply_station_trailer_spares_upgrade_v9</Data></Cell>
+    <Cell><Data ss:Type="String">Res_supply_station_trailer</Data></Cell>
+    <Cell ss:Index="18"><Data ss:Type="Number">2100</Data></Cell>
+   </Row>
+<Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">fuel_station_trailer_spares_upgrade_v9</Data></Cell>
+    <Cell><Data ss:Type="String">Res_fuel_station_trailer</Data></Cell>
+    <Cell ss:Index="18"><Data ss:Type="Number">2100</Data></Cell>
+   </Row>
+<Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">int_passenger_trailer_spares_upgrade_v9</Data></Cell>
+    <Cell><Data ss:Type="String">Int_passenger_trailer</Data></Cell>
+    <Cell ss:Index="18"><Data ss:Type="Number">4500</Data></Cell>
+   </Row>
+<Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">int_guntruck_spares_upgrade_v9</Data></Cell>
+    <Cell><Data ss:Type="String">Int_guntruck</Data></Cell>
+    <Cell ss:Index="18"><Data ss:Type="Number">2100</Data></Cell>
+   </Row>
+<Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">truck_transport_spares_upgrade_v9</Data></Cell>
+    <Cell><Data ss:Type="String">truck_transport</Data></Cell>
+    <Cell ss:Index="18"><Data ss:Type="Number">1800</Data></Cell>
+   </Row>
+<Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">truck_ammunition_spares_upgrade_v9</Data></Cell>
+    <Cell><Data ss:Type="String">truck_ammunition</Data></Cell>
+    <Cell ss:Index="18"><Data ss:Type="Number">1800</Data></Cell>
+   </Row>
+<Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">truck_fuel_spares_upgrade_v9</Data></Cell>
+    <Cell><Data ss:Type="String">truck_fuel</Data></Cell>
+    <Cell ss:Index="18"><Data ss:Type="Number">1800</Data></Cell>
+   </Row>
+<Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">panhard_spares_upgrade_v9</Data></Cell>
+    <Cell><Data ss:Type="String">Cartel_panhard</Data></Cell>
+    <Cell ss:Index="18"><Data ss:Type="Number">6000</Data></Cell>
+   </Row>
+<Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">lgn_platform_spares_upgrade_v9</Data></Cell>
+    <Cell><Data ss:Type="String">Lgn_platform</Data></Cell>
+    <Cell ss:Index="18"><Data ss:Type="Number">5760</Data></Cell>
+   </Row>
+<Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">lav_at_spares_upgrade_v9</Data></Cell>
+    <Cell><Data ss:Type="String">lav_at</Data></Cell>
+    <Cell ss:Index="18"><Data ss:Type="Number">4500</Data></Cell>
+    <Cell ss:Index="30" ss:StyleID="s75"/>
+   </Row>
+<Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">res_guntruck_engine_upgrade_boost1v9</Data></Cell>
+    <Cell><Data ss:Type="String">Res_guntruck</Data></Cell>
+    <Cell ss:Index="4"><Data ss:Type="String">*1.8</Data></Cell>
+    <Cell><Data ss:Type="String">*1.8</Data></Cell>
+    <Cell><Data ss:Type="String">*1.8</Data></Cell>
+    <Cell ss:Index="8"><Data ss:Type="String">*1.8</Data></Cell>
+    <Cell ss:Index="15"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell><Data ss:Type="String">*1.15</Data></Cell>
+   </Row>
+<Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">res_guntruck_engine_upgrade_boost2v9</Data></Cell>
+    <Cell><Data ss:Type="String">Res_guntruck</Data></Cell>
+    <Cell ss:Index="4"><Data ss:Type="String">*2.4</Data></Cell>
+    <Cell><Data ss:Type="String">*2.4</Data></Cell>
+    <Cell><Data ss:Type="String">*2.4</Data></Cell>
+    <Cell ss:Index="8"><Data ss:Type="String">*2.4</Data></Cell>
+    <Cell ss:Index="15"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell><Data ss:Type="String">*1.15</Data></Cell>
+   </Row>
+<Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">res_van_engine_upgrade_boost1v9</Data></Cell>
+    <Cell><Data ss:Type="String">Res_van</Data></Cell>
+    <Cell ss:Index="4"><Data ss:Type="String">*1.8</Data></Cell>
+    <Cell><Data ss:Type="String">*1.8</Data></Cell>
+    <Cell><Data ss:Type="String">*1.8</Data></Cell>
+    <Cell ss:Index="8"><Data ss:Type="String">*1.8</Data></Cell>
+    <Cell ss:Index="15"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell><Data ss:Type="String">*1.15</Data></Cell>
+   </Row>
+<Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">res_van_engine_upgrade_boost2v9</Data></Cell>
+    <Cell><Data ss:Type="String">Res_van</Data></Cell>
+    <Cell ss:Index="4"><Data ss:Type="String">*2.4</Data></Cell>
+    <Cell><Data ss:Type="String">*2.4</Data></Cell>
+    <Cell><Data ss:Type="String">*2.4</Data></Cell>
+    <Cell ss:Index="8"><Data ss:Type="String">*2.4</Data></Cell>
+    <Cell ss:Index="15"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell><Data ss:Type="String">*1.15</Data></Cell>
+   </Row>
+<Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">res_truck_engine_upgrade_boost1v9</Data></Cell>
+    <Cell><Data ss:Type="String">Res_truck_tractor</Data></Cell>
+    <Cell ss:Index="4"><Data ss:Type="String">*1.8</Data></Cell>
+    <Cell><Data ss:Type="String">*1.8</Data></Cell>
+    <Cell><Data ss:Type="String">*1.8</Data></Cell>
+    <Cell ss:Index="8"><Data ss:Type="String">*1.8</Data></Cell>
+    <Cell ss:Index="15"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell><Data ss:Type="String">*1.15</Data></Cell>
+   </Row>
+<Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">res_truck_engine_upgrade_boost2v9</Data></Cell>
+    <Cell><Data ss:Type="String">Res_truck_tractor</Data></Cell>
+    <Cell ss:Index="4"><Data ss:Type="String">*2.4</Data></Cell>
+    <Cell><Data ss:Type="String">*2.4</Data></Cell>
+    <Cell><Data ss:Type="String">*2.4</Data></Cell>
+    <Cell ss:Index="8"><Data ss:Type="String">*2.4</Data></Cell>
+    <Cell ss:Index="15"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell><Data ss:Type="String">*1.15</Data></Cell>
+   </Row>
+<Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">truck_transport_engine_upgrade_boost1v9</Data></Cell>
+    <Cell><Data ss:Type="String">truck_transport</Data></Cell>
+    <Cell ss:Index="4"><Data ss:Type="String">*1.8</Data></Cell>
+    <Cell><Data ss:Type="String">*1.8</Data></Cell>
+    <Cell><Data ss:Type="String">*1.8</Data></Cell>
+    <Cell ss:Index="8"><Data ss:Type="String">*1.8</Data></Cell>
+    <Cell ss:Index="15"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell><Data ss:Type="String">*1.15</Data></Cell>
+   </Row>
+<Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">truck_transport_engine_upgrade_boost2v9</Data></Cell>
+    <Cell><Data ss:Type="String">truck_transport</Data></Cell>
+    <Cell ss:Index="4"><Data ss:Type="String">*2.4</Data></Cell>
+    <Cell><Data ss:Type="String">*2.4</Data></Cell>
+    <Cell><Data ss:Type="String">*2.4</Data></Cell>
+    <Cell ss:Index="8"><Data ss:Type="String">*2.4</Data></Cell>
+    <Cell ss:Index="15"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell><Data ss:Type="String">*1.15</Data></Cell>
+   </Row>
+<Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">truck_ammo_engine_upgrade_boost1v9</Data></Cell>
+    <Cell><Data ss:Type="String">truck_ammunition</Data></Cell>
+    <Cell ss:Index="4"><Data ss:Type="String">*1.8</Data></Cell>
+    <Cell><Data ss:Type="String">*1.8</Data></Cell>
+    <Cell><Data ss:Type="String">*1.8</Data></Cell>
+    <Cell ss:Index="8"><Data ss:Type="String">*1.8</Data></Cell>
+    <Cell ss:Index="15"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell><Data ss:Type="String">*1.15</Data></Cell>
+   </Row>
+<Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">truck_ammo_engine_upgrade_boost2v9</Data></Cell>
+    <Cell><Data ss:Type="String">truck_ammunition</Data></Cell>
+    <Cell ss:Index="4"><Data ss:Type="String">*2.4</Data></Cell>
+    <Cell><Data ss:Type="String">*2.4</Data></Cell>
+    <Cell><Data ss:Type="String">*2.4</Data></Cell>
+    <Cell ss:Index="8"><Data ss:Type="String">*2.4</Data></Cell>
+    <Cell ss:Index="15"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell><Data ss:Type="String">*1.15</Data></Cell>
+   </Row>
+<Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">truck_fuel_engine_upgrade_boost1v9</Data></Cell>
+    <Cell><Data ss:Type="String">truck_fuel</Data></Cell>
+    <Cell ss:Index="4"><Data ss:Type="String">*1.8</Data></Cell>
+    <Cell><Data ss:Type="String">*1.8</Data></Cell>
+    <Cell><Data ss:Type="String">*1.8</Data></Cell>
+    <Cell ss:Index="8"><Data ss:Type="String">*1.8</Data></Cell>
+    <Cell ss:Index="15"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell><Data ss:Type="String">*1.15</Data></Cell>
+   </Row>
+<Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">truck_fuel_engine_upgrade_boost2v9</Data></Cell>
+    <Cell><Data ss:Type="String">truck_fuel</Data></Cell>
+    <Cell ss:Index="4"><Data ss:Type="String">*2.4</Data></Cell>
+    <Cell><Data ss:Type="String">*2.4</Data></Cell>
+    <Cell><Data ss:Type="String">*2.4</Data></Cell>
+    <Cell ss:Index="8"><Data ss:Type="String">*2.4</Data></Cell>
+    <Cell ss:Index="15"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell><Data ss:Type="String">*1.15</Data></Cell>
+   </Row>
+<Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">stryker_engine_upgrade_boost1v9</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_stryker</Data></Cell>
+    <Cell ss:Index="4"><Data ss:Type="String">*1.8</Data></Cell>
+    <Cell><Data ss:Type="String">*1.8</Data></Cell>
+    <Cell><Data ss:Type="String">*1.8</Data></Cell>
+    <Cell ss:Index="8"><Data ss:Type="String">*1.8</Data></Cell>
+    <Cell ss:Index="15"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell><Data ss:Type="String">*1.15</Data></Cell>
+   </Row>
+<Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">stryker_engine_upgrade_boost2v9</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_stryker</Data></Cell>
+    <Cell ss:Index="4"><Data ss:Type="String">*2.4</Data></Cell>
+    <Cell><Data ss:Type="String">*2.4</Data></Cell>
+    <Cell><Data ss:Type="String">*2.4</Data></Cell>
+    <Cell ss:Index="8"><Data ss:Type="String">*2.4</Data></Cell>
+    <Cell ss:Index="15"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell><Data ss:Type="String">*1.15</Data></Cell>
+   </Row>
+<Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">hamvee_engine_upgrade_boost1v9</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_hamvee</Data></Cell>
+    <Cell ss:Index="4"><Data ss:Type="String">*1.8</Data></Cell>
+    <Cell><Data ss:Type="String">*1.8</Data></Cell>
+    <Cell><Data ss:Type="String">*1.8</Data></Cell>
+    <Cell ss:Index="8"><Data ss:Type="String">*1.8</Data></Cell>
+    <Cell ss:Index="15"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell><Data ss:Type="String">*1.15</Data></Cell>
+   </Row>
+<Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">hamvee_engine_upgrade_boost2v9</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_hamvee</Data></Cell>
+    <Cell ss:Index="4"><Data ss:Type="String">*2.4</Data></Cell>
+    <Cell><Data ss:Type="String">*2.4</Data></Cell>
+    <Cell><Data ss:Type="String">*2.4</Data></Cell>
+    <Cell ss:Index="8"><Data ss:Type="String">*2.4</Data></Cell>
+    <Cell ss:Index="15"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell><Data ss:Type="String">*1.15</Data></Cell>
+   </Row>
+<Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">hemtt_transport_engine_upgrade_boost1v9</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_HEMTT_passenger</Data></Cell>
+    <Cell ss:Index="4"><Data ss:Type="String">*1.8</Data></Cell>
+    <Cell><Data ss:Type="String">*1.8</Data></Cell>
+    <Cell><Data ss:Type="String">*1.8</Data></Cell>
+    <Cell ss:Index="8"><Data ss:Type="String">*1.8</Data></Cell>
+    <Cell ss:Index="15"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell><Data ss:Type="String">*1.15</Data></Cell>
+   </Row>
+<Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">hemtt_transport_engine_upgrade_boost2v9</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_HEMTT_passenger</Data></Cell>
+    <Cell ss:Index="4"><Data ss:Type="String">*2.4</Data></Cell>
+    <Cell><Data ss:Type="String">*2.4</Data></Cell>
+    <Cell><Data ss:Type="String">*2.4</Data></Cell>
+    <Cell ss:Index="8"><Data ss:Type="String">*2.4</Data></Cell>
+    <Cell ss:Index="15"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell><Data ss:Type="String">*1.15</Data></Cell>
+   </Row>
+<Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">hemtt_ammo_engine_upgrade_boost1v9</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_HEMTT_ammunition</Data></Cell>
+    <Cell ss:Index="4"><Data ss:Type="String">*1.8</Data></Cell>
+    <Cell><Data ss:Type="String">*1.8</Data></Cell>
+    <Cell><Data ss:Type="String">*1.8</Data></Cell>
+    <Cell ss:Index="8"><Data ss:Type="String">*1.8</Data></Cell>
+    <Cell ss:Index="15"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell><Data ss:Type="String">*1.15</Data></Cell>
+   </Row>
+<Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">hemtt_ammo_engine_upgrade_boost2v9</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_HEMTT_ammunition</Data></Cell>
+    <Cell ss:Index="4"><Data ss:Type="String">*2.4</Data></Cell>
+    <Cell><Data ss:Type="String">*2.4</Data></Cell>
+    <Cell><Data ss:Type="String">*2.4</Data></Cell>
+    <Cell ss:Index="8"><Data ss:Type="String">*2.4</Data></Cell>
+    <Cell ss:Index="15"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell><Data ss:Type="String">*1.15</Data></Cell>
+   </Row>
+<Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">hemtt_fuel_engine_upgrade_boost1v9</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_HEMTT_fuel</Data></Cell>
+    <Cell ss:Index="4"><Data ss:Type="String">*1.8</Data></Cell>
+    <Cell><Data ss:Type="String">*1.8</Data></Cell>
+    <Cell><Data ss:Type="String">*1.8</Data></Cell>
+    <Cell ss:Index="8"><Data ss:Type="String">*1.8</Data></Cell>
+    <Cell ss:Index="15"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell><Data ss:Type="String">*1.15</Data></Cell>
+   </Row>
+<Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">hemtt_fuel_engine_upgrade_boost2v9</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_HEMTT_fuel</Data></Cell>
+    <Cell ss:Index="4"><Data ss:Type="String">*2.4</Data></Cell>
+    <Cell><Data ss:Type="String">*2.4</Data></Cell>
+    <Cell><Data ss:Type="String">*2.4</Data></Cell>
+    <Cell ss:Index="8"><Data ss:Type="String">*2.4</Data></Cell>
+    <Cell ss:Index="15"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell><Data ss:Type="String">*1.15</Data></Cell>
+   </Row>
+<Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">himars_engine_upgrade_boost1v9</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_HIMARS</Data></Cell>
+    <Cell ss:Index="4"><Data ss:Type="String">*1.8</Data></Cell>
+    <Cell><Data ss:Type="String">*1.8</Data></Cell>
+    <Cell><Data ss:Type="String">*1.8</Data></Cell>
+    <Cell ss:Index="8"><Data ss:Type="String">*1.8</Data></Cell>
+    <Cell ss:Index="15"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell><Data ss:Type="String">*1.15</Data></Cell>
+   </Row>
+<Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">himars_engine_upgrade_boost2v9</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_HIMARS</Data></Cell>
+    <Cell ss:Index="4"><Data ss:Type="String">*2.4</Data></Cell>
+    <Cell><Data ss:Type="String">*2.4</Data></Cell>
+    <Cell><Data ss:Type="String">*2.4</Data></Cell>
+    <Cell ss:Index="8"><Data ss:Type="String">*2.4</Data></Cell>
+    <Cell ss:Index="15"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell><Data ss:Type="String">*1.15</Data></Cell>
+   </Row>
+<Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">int_guntruck_engine_upgrade_boost1v9</Data></Cell>
+    <Cell><Data ss:Type="String">Int_guntruck</Data></Cell>
+    <Cell ss:Index="4"><Data ss:Type="String">*1.8</Data></Cell>
+    <Cell><Data ss:Type="String">*1.8</Data></Cell>
+    <Cell><Data ss:Type="String">*1.8</Data></Cell>
+    <Cell ss:Index="8"><Data ss:Type="String">*1.8</Data></Cell>
+    <Cell ss:Index="15"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell><Data ss:Type="String">*1.15</Data></Cell>
+   </Row>
+<Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">int_guntruck_engine_upgrade_boost2v9</Data></Cell>
+    <Cell><Data ss:Type="String">Int_guntruck</Data></Cell>
+    <Cell ss:Index="4"><Data ss:Type="String">*2.4</Data></Cell>
+    <Cell><Data ss:Type="String">*2.4</Data></Cell>
+    <Cell><Data ss:Type="String">*2.4</Data></Cell>
+    <Cell ss:Index="8"><Data ss:Type="String">*2.4</Data></Cell>
+    <Cell ss:Index="15"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell><Data ss:Type="String">*1.15</Data></Cell>
+   </Row>
+<Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">panhard_engine_upgrade_boost1v9</Data></Cell>
+    <Cell><Data ss:Type="String">Cartel_panhard</Data></Cell>
+    <Cell ss:Index="4"><Data ss:Type="String">*1.8</Data></Cell>
+    <Cell><Data ss:Type="String">*1.8</Data></Cell>
+    <Cell><Data ss:Type="String">*1.8</Data></Cell>
+    <Cell ss:Index="8"><Data ss:Type="String">*1.8</Data></Cell>
+    <Cell ss:Index="15"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell><Data ss:Type="String">*1.15</Data></Cell>
+   </Row>
+<Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">panhard_engine_upgrade_boost2v9</Data></Cell>
+    <Cell><Data ss:Type="String">Cartel_panhard</Data></Cell>
+    <Cell ss:Index="4"><Data ss:Type="String">*2.4</Data></Cell>
+    <Cell><Data ss:Type="String">*2.4</Data></Cell>
+    <Cell><Data ss:Type="String">*2.4</Data></Cell>
+    <Cell ss:Index="8"><Data ss:Type="String">*2.4</Data></Cell>
+    <Cell ss:Index="15"><Data ss:Type="String">*1.15</Data></Cell>
+    <Cell><Data ss:Type="String">*1.15</Data></Cell>
+   </Row>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Header x:Data="&amp;Я"/>
+    <Footer x:Data="Page &amp;С"/>
+    <PageMargins x:Bottom="0.984251969" x:Left="0.78740157499999996"
+     x:Right="0.78740157499999996" x:Top="0.984251969"/>
+   </PageSetup>
+   <Unsynced/>
+   <Print>
+    <ValidPrinterInfo/>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>600</VerticalResolution>
+    <Gridlines/>
+   </Print>
+   <Selected/>
+   <FreezePanes/>
+   <FrozenNoSplit/>
+   <SplitHorizontal>1</SplitHorizontal>
+   <TopRowBottomPane>46</TopRowBottomPane>
+   <SplitVertical>1</SplitVertical>
+   <LeftColumnRightPane>1</LeftColumnRightPane>
+   <ActivePane>0</ActivePane>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+    </Pane>
+    <Pane>
+     <Number>1</Number>
+    </Pane>
+    <Pane>
+     <Number>2</Number>
+     <ActiveRow>1</ActiveRow>
+    </Pane>
+    <Pane>
+     <Number>0</Number>
+     <ActiveRow>71</ActiveRow>
+     <ActiveCol>7</ActiveCol>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="Лист2">
+  <Table ss:ExpandedColumnCount="4" ss:ExpandedRowCount="36" x:FullColumns="1"
+   x:FullRows="1" ss:DefaultColumnWidth="51.857142857142854"
+   ss:DefaultRowHeight="12.214285714285715">
+   <Row ss:AutoFitHeight="0"/>
+   <Row ss:Index="9" ss:AutoFitHeight="0">
+    <Cell ss:Index="4" ss:StyleID="s80"><Data ss:Type="String">new_guntrack_tracks,new_guntrack_engine,new_guntrack_base,new_guntrack_kpvt,new_guntrack_cargo</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="4" ss:StyleID="s80"><Data ss:Type="String">new_guntrack_tracks,new_guntrack_engine,new_guntrack_base,new_guntrack_gun,new_guntrack_cargo</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="4" ss:StyleID="s80"><Data ss:Type="String">new_guntrack_tracks,new_guntrack_engine,new_guntrack_base,new_guntrack_gun,new_guntrack_cargo</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="4" ss:StyleID="s80"><Data ss:Type="String">new_guntrack_tracks,new_guntrack_engine,new_guntrack_base,new_guntrack_gun_noarm,new_guntrack_cargo</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="4" ss:StyleID="s80"><Data ss:Type="String">new_guntrack_tracks,new_guntrack_engine,new_guntrack_base,new_guntrack_gun_noarm,new_guntrack_cargo</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="4" ss:StyleID="s80"><Data ss:Type="String">new_guntrack_tracks,new_guntrack_engine,new_guntrack_base,new_guntrack_gun_noarm,new_guntrack_cargo</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="4" ss:StyleID="s81"><Data ss:Type="String">new_guntrack_tracks,new_guntrack_engine,new_guntrack_base,new_guntrack_cargo</Data></Cell>
+   </Row>
+   <Row ss:Index="24" ss:AutoFitHeight="0">
+    <Cell ss:Index="4" ss:StyleID="s80"><Data ss:Type="String">new_guntrack01_tracks,new_guntrack01_engine,new_guntrack01_base,new_guntrack01_kpvt,new_guntrack01_cargo</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="4" ss:StyleID="s80"><Data ss:Type="String">new_guntrack01_tracks,new_guntrack01_engine,new_guntrack01_base,new_guntrack01_gun,new_guntrack01_cargo</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="4" ss:StyleID="s80"><Data ss:Type="String">new_guntrack01_tracks,new_guntrack01_engine,new_guntrack01_base,new_guntrack01_gun,new_guntrack01_cargo</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="4" ss:StyleID="s80"><Data ss:Type="String">new_guntrack01_tracks,new_guntrack01_engine,new_guntrack01_base,new_guntrack01_gun,new_guntrack01_cargo</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="4" ss:StyleID="s80"><Data ss:Type="String">new_guntrack01_tracks,new_guntrack01_engine,new_guntrack01_base,new_guntrack01_gun,new_guntrack01_cargo</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="4" ss:StyleID="s80"><Data ss:Type="String">new_guntrack01_tracks,new_guntrack01_engine,new_guntrack01_base,new_guntrack01_gun,new_guntrack01_cargo</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="4" ss:StyleID="s80"><Data ss:Type="String">new_guntrack01_tracks,new_guntrack01_engine,new_guntrack01_base,new_guntrack01_cargo</Data></Cell>
+   </Row>
+   <Row ss:Index="36" ss:AutoFitHeight="0">
+    <Cell ss:Index="4" ss:StyleID="s80"><Data ss:Type="String">new_guntrack01_tracks,new_guntrack01_engine,new_guntrack01_base,new_guntrack01_guntruck</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Header x:Margin="0.3"/>
+    <Footer x:Margin="0.3"/>
+    <PageMargins x:Bottom="0.75" x:Left="0.7" x:Right="0.7" x:Top="0.75"/>
+   </PageSetup>
+   <Unsynced/>
+   <TopRowVisible>6</TopRowVisible>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <ActiveRow>39</ActiveRow>
+     <ActiveCol>3</ActiveCol>
+     <RangeSelection>R40C4:R44C4</RangeSelection>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+</Workbook>

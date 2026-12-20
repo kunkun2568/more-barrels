@@ -1,0 +1,5 @@
+version	2							
+bashnya_minigun.turret01.sight01	sight	pyramid	0.464842 -0.0702825 0.151693	0 0 0 1	0.352203 0.0781008 0.0710057			
+bashnya_minigun.turret	module	box	-0.0498655 0.00433451 0.0534135	2.22045e-16 0 0 1	2.48708 1.65734 0.932341			
+bashnya_minigun.man01	man	man	-0.241046 0.0323556 -0.599825	2.22045e-16 0 0 1	1 1 1			
+bashnya_minigun.turret01.sight0102	sight	pyramid	0.464842 0.0597175 0.151693	0 0 0 1	0.352203 0.0781008 0.0710057			

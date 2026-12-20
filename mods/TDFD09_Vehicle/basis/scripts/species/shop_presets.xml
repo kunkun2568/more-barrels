@@ -1,0 +1,875 @@
+<?xml version="1.0"?>
+<?mso-application progid="Excel.Sheet"?>
+<Workbook xmlns="urn:schemas-microsoft-com:office:spreadsheet"
+ xmlns:o="urn:schemas-microsoft-com:office:office"
+ xmlns:x="urn:schemas-microsoft-com:office:excel"
+ xmlns:ss="urn:schemas-microsoft-com:office:spreadsheet"
+ xmlns:html="http://www.w3.org/TR/REC-html40">
+ <DocumentProperties xmlns="urn:schemas-microsoft-com:office:office">
+  <Author>Camboja</Author>
+  <LastAuthor>Test</LastAuthor>
+  <Created>2006-02-15T06:15:25Z</Created>
+  <LastSaved>2025-03-11T10:17:23Z</LastSaved>
+  <Company>Home</Company>
+  <Version>16.00</Version>
+ </DocumentProperties>
+ <OfficeDocumentSettings xmlns="urn:schemas-microsoft-com:office:office">
+  <AllowPNG/>
+ </OfficeDocumentSettings>
+ <ExcelWorkbook xmlns="urn:schemas-microsoft-com:office:excel">
+  <WindowHeight>12729</WindowHeight>
+  <WindowWidth>32767</WindowWidth>
+  <WindowTopX>32767</WindowTopX>
+  <WindowTopY>32767</WindowTopY>
+  <RefModeR1C1/>
+  <ProtectStructure>False</ProtectStructure>
+  <ProtectWindows>False</ProtectWindows>
+ </ExcelWorkbook>
+ <Styles>
+  <Style ss:ID="Default" ss:Name="Normal">
+   <Alignment ss:Vertical="Bottom"/>
+   <Borders/>
+   <Font ss:FontName="Arial Cyr" x:CharSet="204"/>
+   <Interior/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s62">
+   <NumberFormat/>
+  </Style>
+  <Style ss:ID="s63">
+   <Font ss:FontName="Arial Cyr" x:CharSet="204" ss:Color="#00CCFF"/>
+   <Interior ss:Color="#000080" ss:Pattern="Solid"/>
+   <NumberFormat/>
+  </Style>
+  <Style ss:ID="s64">
+   <Font ss:FontName="Arial Cyr" x:CharSet="204" ss:Color="#969696"/>
+   <NumberFormat/>
+  </Style>
+  <Style ss:ID="s65">
+   <Font ss:FontName="Arial Cyr" x:CharSet="204" ss:Color="#969696"/>
+   <Interior ss:Color="#FFFF00" ss:Pattern="Solid"/>
+   <NumberFormat/>
+  </Style>
+  <Style ss:ID="s66">
+   <Font ss:FontName="Arial Cyr" x:CharSet="204" ss:Color="#969696"/>
+   <Interior/>
+  </Style>
+  <Style ss:ID="s67">
+   <Font ss:FontName="Arial Cyr" x:CharSet="204" ss:Color="#969696"/>
+   <Interior/>
+   <NumberFormat/>
+  </Style>
+  <Style ss:ID="s68">
+   <Alignment ss:Vertical="Bottom"/>
+   <Font ss:FontName="Arial Cyr" x:CharSet="204" ss:Color="#969696"/>
+   <NumberFormat/>
+  </Style>
+  <Style ss:ID="s69">
+   <Alignment ss:Vertical="Bottom"/>
+   <Font ss:FontName="Arial Cyr" x:CharSet="204" ss:Color="#969696"/>
+   <Interior ss:Color="#FFFF00" ss:Pattern="Solid"/>
+   <NumberFormat/>
+  </Style>
+  <Style ss:ID="s70">
+   <Alignment ss:Vertical="Bottom"/>
+   <Font ss:FontName="Arial Cyr" x:CharSet="204" ss:Color="#969696"/>
+   <Interior/>
+   <NumberFormat/>
+  </Style>
+  <Style ss:ID="s71">
+   <Alignment ss:Vertical="Bottom"/>
+   <Font ss:FontName="Arial Cyr" x:CharSet="204" ss:Color="#969696"/>
+   <Interior/>
+  </Style>
+  <Style ss:ID="s72">
+   <Alignment ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Font ss:FontName="Arial Cyr" x:CharSet="204" ss:Color="#969696"/>
+   <NumberFormat/>
+  </Style>
+  <Style ss:ID="s73">
+   <Font ss:FontName="Arial Cyr" x:CharSet="204"/>
+   <Interior ss:Color="#FFFF00" ss:Pattern="Solid"/>
+   <NumberFormat/>
+  </Style>
+  <Style ss:ID="s74">
+   <Interior/>
+   <NumberFormat/>
+  </Style>
+  <Style ss:ID="s75">
+   <Interior/>
+  </Style>
+  <Style ss:ID="s76">
+   <Font ss:FontName="Arial Cyr" x:CharSet="204"/>
+   <Interior/>
+   <NumberFormat/>
+  </Style>
+  <Style ss:ID="s77">
+   <Alignment ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Interior/>
+   <NumberFormat/>
+  </Style>
+  <Style ss:ID="s78">
+   <Interior/>
+   <NumberFormat ss:Format="@"/>
+  </Style>
+  <Style ss:ID="s79">
+   <Alignment ss:Vertical="Bottom"/>
+   <Font ss:FontName="Arial Cyr" x:CharSet="204"/>
+   <Interior/>
+   <NumberFormat/>
+  </Style>
+  <Style ss:ID="s81">
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss"/>
+   <Interior ss:Color="#FFFF00" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s82">
+   <Borders/>
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss" ss:Color="#000000"/>
+   <Interior/>
+  </Style>
+  <Style ss:ID="s83">
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss" ss:Color="#FFFFFF"/>
+   <Interior/>
+  </Style>
+ </Styles>
+ <Worksheet ss:Name="Описание типов боксов">
+  <Table ss:ExpandedColumnCount="8" ss:ExpandedRowCount="136" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s62" ss:DefaultColumnWidth="51"
+   ss:DefaultRowHeight="12.535714285714285">
+   <Column ss:StyleID="s62" ss:Width="150"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="267"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="297"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="409.71428571428572"/>
+   <Column ss:StyleID="s62" ss:Width="288.85714285714283"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="379.71428571428572"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="327"/>
+   <Column ss:StyleID="s62" ss:Width="94.714285714285708"/>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s63">
+    <Cell><Data ss:Type="String">sysname</Data></Cell>
+    <Cell><Data ss:Type="String">squads</Data></Cell>
+    <Cell><Data ss:Type="String">tanks</Data></Cell>
+    <Cell><Data ss:Type="String">cars</Data></Cell>
+    <Cell><Data ss:Type="String">helicopters</Data></Cell>
+    <Cell><Data ss:Type="String">inventory_items</Data></Cell>
+    <Cell><Data ss:Type="String">description</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s64">
+    <Cell ss:StyleID="s65"><Data ss:Type="String">test_shop_squad</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">Res_militia:5, Res_rpg_squad</Data></Cell>
+    <Cell ss:StyleID="s66"/>
+    <Cell ss:StyleID="s67"/>
+    <Cell ss:StyleID="s67"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s64">
+    <Cell ss:StyleID="s65"><Data ss:Type="String">test_shop_tech</Data></Cell>
+    <Cell ss:StyleID="s67"/>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">Fnd_bradley, Fnd_bradley@brd_plasma</Data></Cell>
+    <Cell ss:StyleID="s67"/>
+    <Cell ss:StyleID="s67"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="13.285714285714286" ss:StyleID="s68">
+    <Cell ss:StyleID="s69"><Data ss:Type="String">test_shop_all</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Fnd_rangers:8, Fnd_infantry:8, Fnd_missile_squad, Fnd_snipers</Data></Cell>
+    <Cell ss:StyleID="s71"/>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Res_van, Int_guntruck:5, Res_heavy_platform, Res_light_platform, Res_guntruck, Fnd_hamvee, truck_transport, truck_ammunition, truck_fuel,Res_fuel_station_trailer,Res_supply_station_trailer,Res_passenger_trailer</Data></Cell>
+    <Cell ss:StyleID="s70"/>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">mounted_atgm_launcher_item:8,mounted_recoilless_gun_item:8,mounted_minigun_item:20,mounted_gl_mk19_item:8,mounted_plasma_hmg_item:8,light_platform_howitzer_item:8,light_rotary_cannon_item:8,light_plasma_cannon_item:8,heavy_platform_howitzer_item:8,heavy_twinplasma_cannon_item:8,heavy_plasma_cannon_item:8,heavy_rotary_cannon_item:8,heavy_railcannon_item:8,mount_slot_item:8,light_platform_howitzer_slot_item:8,heavy_platform_howitzer_slot_item:8,junk_armor_item:8,res_guntruck_steel_armor_item:8,junk_armor_item:8,res_van_steel_armor_item:8,hamvee_steel_armor_item:8,hamvee_cartel_armor_item:16,inf_NGSW-R_item:8,inf_plasma_mg_item:8,inf_LWMMG_item:8,inf_plasma_shotgun_item:8,inf_hkmp5_item:8,inf_laser_sniper_item:8,inf_barret_item:8,inf_plasma_rifle_item:8,inf_NGSW-R_item:8,inf_m4_item:8,fnd_bradley_blocks_armor_item:8,fnd_bradley_ceramic_armor_item:8,junk_armor_item:8,fnd_bradley_carbon_armor_item:8,dozer_steel_armor_item:8,td09_engine_boost1_item:32,td09_engine_boost2_item:32,td09_ammo_x3_item:32,td09_spares_x3_item:32,td09_composite_armor_1_item:32,td09_composite_armor_2_item:32,td09_situational_card_item:32,fnd_abrams_twin120_item:32,fnd_abrams_triple120_item:32,fnd_abrams_quad120_item:32,td09_twin_minigun_item:32,td09_bradley_triple25_item:32,td09_light_howitzer_triple_item:32,td09_light_howitzer_quad_item:32,td09_heavy_howitzer_triple_item:32,td09_heavy_howitzer_quad_item:32,td09_twin_gl_mk19_item:32</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s73"><Data ss:Type="String">taos_shop_1</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s75"><Data ss:Type="String">Fnd_bradley, Fnd_m113</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">Res_guntruck@Res_guntruck_steel_recoilless, Fnd_hamvee@Hamvee_gl_mk19, Res_truck_tractor@Res_truck_tractor_hmg</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell><Data ss:Type="String">hamvee_steel_armor_item:8,inf_plasma_rifle_item:8,inf_barret_item:8,mount_slot_item:8,light_platform_howitzer_slot_item:8,light_platform_howitzer_item:8,mounted_atgm_launcher_item:8,mounted_plasma_recoilless_gun_item:8,res_van_steel_armor_item:8,tow_slot_item:8,m113_carbon_armor_item:8,res_guntruck_engine_efficiency_upgrade_item:8,res_van_engine_efficiency_upgrade_item:8,m113_engine_efficiency_upgrade_item:8,td09_engine_boost1_item:32,td09_engine_boost2_item:32,td09_ammo_x3_item:32,td09_spares_x3_item:32,td09_composite_armor_1_item:32,td09_composite_armor_2_item:32,td09_situational_card_item:32,fnd_abrams_twin120_item:32,fnd_abrams_triple120_item:32,fnd_abrams_quad120_item:32,td09_twin_minigun_item:32,td09_bradley_triple25_item:32,td09_light_howitzer_triple_item:32,td09_light_howitzer_quad_item:32,td09_heavy_howitzer_triple_item:32,td09_heavy_howitzer_quad_item:32,td09_twin_gl_mk19_item:32</Data></Cell>
+    <Cell><Data ss:Type="String">Магазин в Таосе при первом визите после Абикью/3а</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s73"><Data ss:Type="String">taos_shop_2</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s75"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">Fnd_stryker, Res_truck_tractor@Res_truck_tractor_plasma_recoilless_gun</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell><Data ss:Type="String">hamvee_steel_armor_item:8,mount_slot_item:8,inf_plasma_shotgun_item:8,tow_slot_item:8,bradley_engine_upgrade_item:8,m113_engine_upgrade_item:8,heavy_twinplasma_cannon_item:8,res_truck_steel_armor_item:8,pass_trailer_steel_armor_item:8,inf_plasma_mg_item:8,fnd_stryker_carbon_armor_item:8,fnd_bradley_carbon_armor_item:8,inf_fmg172_item:8,stryker_engine_efficiency_upgrade_item:8,hemtt_engine_efficiency_upgrade_item:8,hamvee_engine_efficiency_upgrade_item:8,res_guntruck_engine_efficiency_upgrade_item:8,res_van_engine_efficiency_upgrade_item:8,m113_engine_efficiency_upgrade_item:8,hemtt_engine_upgrade_item:8,td09_engine_boost1_item:32,td09_engine_boost2_item:32,td09_ammo_x3_item:32,td09_spares_x3_item:32,td09_composite_armor_1_item:32,td09_composite_armor_2_item:32,td09_situational_card_item:32,fnd_abrams_twin120_item:32,fnd_abrams_triple120_item:32,fnd_abrams_quad120_item:32,td09_twin_minigun_item:32,td09_bradley_triple25_item:32,td09_light_howitzer_triple_item:32,td09_light_howitzer_quad_item:32,td09_heavy_howitzer_triple_item:32,td09_heavy_howitzer_quad_item:32,td09_twin_gl_mk19_item:32</Data></Cell>
+    <Cell><Data ss:Type="String">Магазин в Таосе, если строим дорогу, но не отдавали КАЗ</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s73"><Data ss:Type="String">taos_shop_3</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">Fnd_bradley,Fnd_m113@m113_plasma_hmg,Res_dozer@dozer_steel_armor</Data></Cell>
+    <Cell ss:StyleID="s76"><Data ss:Type="String">Fnd_hamvee@Hamvee_gl_mk19, Res_truck_tractor@Res_truck_tractor_hmg,Res_passenger_trailer,Fnd_stryker, Res_truck_tractor@Res_truck_tractor_plasma_recoilless_gun</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell><Data ss:Type="String">mount_slot_item:8,light_plasma_cannon_item:8,abrams_engine_upgrade_item:8,hamvee_engine_upgrade_item:8,dozer_engine_upgrade_item:8,m113_carbon_armor_item:8,hamvee_steel_armor_item:8,mount_slot_item:8,inf_plasma_shotgun_item:8,tow_slot_item:8,bradley_engine_upgrade_item:8,m113_engine_upgrade_item:8,heavy_twinplasma_cannon_item:8,res_truck_steel_armor_item:8,pass_trailer_steel_armor_item:8,inf_plasma_mg_item:8,fnd_bradley_blocks_armor_item:8,fnd_stryker_carbon_armor_item:8,fnd_bradley_carbon_armor_item:8,inf_fmg172_item:8,abrams_engine_efficiency_upgrade_item:8,bradley_engine_efficiency_upgrade_item:8,stryker_engine_efficiency_upgrade_item:8,hemtt_engine_efficiency_upgrade_item:8,hamvee_engine_efficiency_upgrade_item:8,res_guntruck_engine_efficiency_upgrade_item:8,res_van_engine_efficiency_upgrade_item:8,m113_engine_efficiency_upgrade_item:8,res_truck_engine_upgrade_item:8,dozer_engine_upgrade_item:8,abrams_smoke_gl_item:8,td09_engine_boost1_item:32,td09_engine_boost2_item:32,td09_ammo_x3_item:32,td09_spares_x3_item:32,td09_composite_armor_1_item:32,td09_composite_armor_2_item:32,td09_situational_card_item:32,fnd_abrams_twin120_item:32,fnd_abrams_triple120_item:32,fnd_abrams_quad120_item:32,td09_twin_minigun_item:32,td09_bradley_triple25_item:32,td09_light_howitzer_triple_item:32,td09_light_howitzer_quad_item:32,td09_heavy_howitzer_triple_item:32,td09_heavy_howitzer_quad_item:32,td09_twin_gl_mk19_item:32</Data></Cell>
+    <Cell><Data ss:Type="String">Магазин в Таосе, если отдали КАЗ на 4-й миссии</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s73"><Data ss:Type="String">albuquerque_shop</Data></Cell>
+    <Cell ss:StyleID="s75"><Data ss:Type="String">Res_militia:3, Res_rpg_squad:3, Res_heavy_weapon_squad:2, Res_technicians:3, Res_marksmans:2, Res_guerillas:1</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">Res_dozer:2</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">Res_guntruck:3, Res_truck_tractor:2,Res_van:2,Res_light_platform:2,Res_supply_station_trailer,Res_passenger_trailer,Res_fuel_station_trailer</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">pass_trailer_cannon_slot_item:8,mount_slot_item:16,inf_m4_item:12,light_platform_howitzer_slot_item:8,junk_armor_item:12,light_rotary_cannon_item:8,light_platform_howitzer_item:8,res_guntruck_steel_armor_item:8,mounted_recoilless_gun_item:8,dozer_engine_upgrade_item:8,res_truck_engine_upgrade_item:8,pass_trailer_steel_armor_item:8,res_van_steel_armor_item:8,res_truck_steel_armor_Item:8,dozer_steel_armor_item:8,mounted_gl_mk19_item:8,inf_hkmp5_item:8,inf_barret_item;pass_trailer_cannon_slot_item;inf_rpg7_item:8,res_guntruck_engine_efficiency_upgrade_item:8,res_van_engine_efficiency_upgrade_item:8,res_truck_engine_upgrade_item:8,dozer_engine_upgrade_item:8,res_heavy_platform_smoke_gl_item:8,res_guntruck_smoke_gl_item:8,mounted_minigun_item:8,td09_engine_boost1_item:32,td09_engine_boost2_item:32,td09_ammo_x3_item:32,td09_spares_x3_item:32,td09_composite_armor_1_item:32,td09_composite_armor_2_item:32,td09_situational_card_item:32,fnd_abrams_twin120_item:32,fnd_abrams_triple120_item:32,fnd_abrams_quad120_item:32,td09_twin_minigun_item:32,td09_bradley_triple25_item:32,td09_light_howitzer_triple_item:32,td09_light_howitzer_quad_item:32,td09_heavy_howitzer_triple_item:32,td09_heavy_howitzer_quad_item:32,td09_twin_gl_mk19_item:32</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">Ассортимент Альбукерке после 4-й миссии</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s73"><Data ss:Type="String">res_sup_base_0</Data></Cell>
+    <Cell ss:StyleID="s75"><Data ss:Type="String">Res_militia:2, Res_rpg_squad:1, Res_heavy_weapon_squad:2, Res_technicians:2, Res_guerillas:1</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">Res_van,Res_guntruck:2,Res_light_platform,Res_heavy_platform</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell><Data ss:Type="String">junk_armor_item:8,mount_slot_item:8,inf_m4_item:8,pass_trailer_cannon_slot_item:8,res_guntruck_steel_armor_item:8,res_guntruck_engine_upgrade_item:8,inf_rpg7_item:8,mounted_gl_mk19_item:8,res_guntruck_smoke_gl_item:8,td09_engine_boost1_item:32,td09_engine_boost2_item:32,td09_ammo_x3_item:32,td09_spares_x3_item:32,td09_composite_armor_1_item:32,td09_composite_armor_2_item:32,td09_situational_card_item:32,fnd_abrams_twin120_item:32,fnd_abrams_triple120_item:32,fnd_abrams_quad120_item:32,td09_twin_minigun_item:32,td09_bradley_triple25_item:32,td09_light_howitzer_triple_item:32,td09_light_howitzer_quad_item:32,td09_heavy_howitzer_triple_item:32,td09_heavy_howitzer_quad_item:32,td09_twin_gl_mk19_item:32</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">Ассортимент Базы Резистанса после Абикью</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s73"><Data ss:Type="String">res_sup_base_1</Data></Cell>
+    <Cell ss:StyleID="s75"><Data ss:Type="String">Res_militia:2, Res_rpg_squad:2, Res_heavy_weapon_squad:2, Res_technicians:2,Res_marksmans:4</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">Res_van,Res_guntruck:2,Res_light_platform,Res_supply_station_trailer,Res_fuel_station_trailer,Res_heavy_platform</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell><Data ss:Type="String">junk_armor_item:12,mount_slot_item:8,inf_m4_item:8,light_rotary_cannon_item:8,mounted_minigun_item:8,res_guntruck_steel_armor_item:8,heavy_platform_steel_armor_item:8,res_van_engine_upgrade_item:8,m113_engine_upgrade_item:8,m113_carbon_armor_item:8,res_guntruck_engine_efficiency_upgrade_item:8,res_van_engine_efficiency_upgrade_item:8,res_truck_engine_efficiency_upgrade_item:8,res_light_platform_smoke_gl_item:8,res_guntruck_smoke_gl_item:8,td09_engine_boost1_item:32,td09_engine_boost2_item:32,td09_ammo_x3_item:32,td09_spares_x3_item:32,td09_composite_armor_1_item:32,td09_composite_armor_2_item:32,td09_situational_card_item:32,fnd_abrams_twin120_item:32,fnd_abrams_triple120_item:32,fnd_abrams_quad120_item:32,td09_twin_minigun_item:32,td09_bradley_triple25_item:32,td09_light_howitzer_triple_item:32,td09_light_howitzer_quad_item:32,td09_heavy_howitzer_triple_item:32,td09_heavy_howitzer_quad_item:32,td09_twin_gl_mk19_item:32</Data></Cell>
+    <Cell><Data ss:Type="String">Ассортимент в Абикью после 4-й миссии, если захватили Абикью.</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s64">
+    <Cell ss:StyleID="s65"><Data ss:Type="String">vega_1_r</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">Res_militia:2, Res_rpg_squad:2, Res_heavy_weapon_squad, Res_technicians:2, Res_guerillas</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">Res_dozer:1</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">Res_guntruck@Res_guntruck_steel_recoilless, Res_light_platform, Res_truck_tractor,Res_passenger_trailer,Res_heavy_platform</Data></Cell>
+    <Cell ss:StyleID="s67"/>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">mount_slot_item:8,inf_m4_item:8,light_platform_howitzer_slot_item:8,light_platform_howitzer_item:8,junk_armor_item:8,td09_engine_boost1_item:32,td09_engine_boost2_item:32,td09_ammo_x3_item:32,td09_spares_x3_item:32,td09_composite_armor_1_item:32,td09_composite_armor_2_item:32,td09_situational_card_item:32,fnd_abrams_twin120_item:32,fnd_abrams_triple120_item:32,fnd_abrams_quad120_item:32,td09_twin_minigun_item:32,td09_bradley_triple25_item:32,td09_light_howitzer_triple_item:32,td09_light_howitzer_quad_item:32,td09_heavy_howitzer_triple_item:32,td09_heavy_howitzer_quad_item:32,td09_twin_gl_mk19_item:32</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s64">
+    <Cell ss:StyleID="s65"><Data ss:Type="String">vega_1_m</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">Res_militia:2, Res_rpg_squad:2, Fnd_infantry, Fnd_engineers, Fnd_car_crew</Data></Cell>
+    <Cell ss:StyleID="s67"/>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">Res_guntruck@Res_guntruck_steel_recoilless, Res_light_platform, Fnd_hamvee@Hamvee_gl_mk19_steel_armor,Fnd_hamvee,Fnd_stryker,Fnd_m113</Data></Cell>
+    <Cell ss:StyleID="s67"/>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">mount_slot_item:8,inf_m4_item:8,light_platform_howitzer_slot_item:8,light_platform_howitzer_item:8,inf_barret_item:8,inf_NGSW-R_item:8,inf_LWMMG_item:8,res_guntruck_steel_armor_item:8,mounted_minigun_item:8,td09_engine_boost1_item:32,td09_engine_boost2_item:32,td09_ammo_x3_item:32,td09_spares_x3_item:32,td09_composite_armor_1_item:32,td09_composite_armor_2_item:32,td09_situational_card_item:32,fnd_abrams_twin120_item:32,fnd_abrams_triple120_item:32,fnd_abrams_quad120_item:32,td09_twin_minigun_item:32,td09_bradley_triple25_item:32,td09_light_howitzer_triple_item:32,td09_light_howitzer_quad_item:32,td09_heavy_howitzer_triple_item:32,td09_heavy_howitzer_quad_item:32,td09_twin_gl_mk19_item:32</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s73"><Data ss:Type="String">tortuga_1</Data></Cell>
+    <Cell ss:StyleID="s75"><Data ss:Type="String">Res_militia:2, Res_rpg_squad:2, Res_heavy_weapon_squad, Res_technicians:2,Res_guerillas, Res_marksmans:2,Mercenaries:2</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">Res_dozer@dozer_hmg_steel_upgrade</Data></Cell>
+    <Cell ss:StyleID="s75"><Data ss:Type="String">Cartel_panhard,Fnd_hamvee@Hamvee_recoilless_cartel_armor,Fnd_hamvee@Hamvee_gl_mk19_cartel_armor,truck_transport@truck_transport_cartel_armor,Res_passenger_trailer</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">Res_Iroquois</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">junk_armor_item:20,mounted_gl_mk19_item:8,mounted_minigun_item:8,mount_slot_item:8,inf_m4_item:12,inf_NGSW-R_item:8,inf_barret_item:8,inf_lwmmg_item:8,inf_hkmp5_item:8,hamvee_cartel_armor_item:8,truck_engine_upgrade_item:8,m113_engine_upgrade_item:8,inf_rpg7_item:2;inf_smaw_item,truck_engine_upgrade_item:8,pass_trailer_steel_armor_item:8,dozer_engine_upgrade_item:8,pass_trailer_cannon_slot_item:8,res_guntruck_engine_efficiency_upgrade_item:8,res_van_engine_efficiency_upgrade_item:8,res_truck_engine_efficiency_upgrade_item:8,dozer_engine_efficiency_upgrade_item:8,truck_engine_efficiency_upgrade_item:8,res_light_platform_smoke_gl_item:8,res_guntruck_smoke_gl_item:8,res_guntruck_steel_armor_item:8,td09_engine_boost1_item:32,td09_engine_boost2_item:32,td09_ammo_x3_item:32,td09_spares_x3_item:32,td09_composite_armor_1_item:32,td09_composite_armor_2_item:32,td09_situational_card_item:32,fnd_abrams_twin120_item:32,fnd_abrams_triple120_item:32,fnd_abrams_quad120_item:32,td09_twin_minigun_item:32,td09_bradley_triple25_item:32,td09_light_howitzer_triple_item:32,td09_light_howitzer_quad_item:32,td09_heavy_howitzer_triple_item:32,td09_heavy_howitzer_quad_item:32,td09_twin_gl_mk19_item:32</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">Ассортимент Тортуги после 5-й миссии</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s73"><Data ss:Type="String">tortuga_2</Data></Cell>
+    <Cell ss:StyleID="s75"><Data ss:Type="String">Res_militia:4, Res_rpg_squad:4, Res_heavy_weapon_squad:2, Res_technicians:5, Res_guerillas:2, Res_marksmans:2,Mercenaries</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">Res_dozer@dozer_hmg_steel_upgrade</Data></Cell>
+    <Cell ss:StyleID="s75"><Data ss:Type="String">Cartel_panhard,Fnd_hamvee@Hamvee_recoilless_cartel_armor,Fnd_hamvee@Hamvee_gl_mk19_cartel_armor,truck_transport@truck_transport_cartel_armor,Res_light_platform, Res_heavy_platform,Res_van,Res_guntruck:2,Res_passenger_trailer</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">Res_Iroquois</Data></Cell>
+    <Cell ss:StyleID="s77"><Data ss:Type="String">mounted_gl_mk19_item:8,mounted_minigun_item:8,mount_slot_item:8,inf_m4_item:12,inf_NGSW-R_item:8,inf_barret_item:8,inf_hkmp5_item:8,hamvee_cartel_armor_item:8,truck_engine_upgrade_item:8,m113_engine_upgrade_item:8,junk_armor_item:20,light_rotary_cannon_item:8,heavy_platform_steel_armor_item:8,res_van_engine_upgrade_item:8,inf_rpg7_item:8,inf_smaw_item:8,heavy_platform_howitzer_item:8,heavy_platform_howitzer_slot_item:8,pass_trailer_steel_armor_item:8,dozer_engine_upgrade_item:8,pass_trailer_cannon_slot_item:8,res_guntruck_engine_efficiency_upgrade_item:8,res_van_engine_efficiency_upgrade_item:8,res_truck_engine_efficiency_upgrade_item:8,dozer_engine_efficiency_upgrade_item:8,truck_engine_efficiency_upgrade_item:8,hamvee_engine_efficiency_upgrade_item:8,res_heavy_platform_smoke_gl_item:8,res_guntruck_smoke_gl_item:8,res_guntruck_steel_armor_item:8,td09_engine_boost1_item:32,td09_engine_boost2_item:32,td09_ammo_x3_item:32,td09_spares_x3_item:32,td09_composite_armor_1_item:32,td09_composite_armor_2_item:32,td09_situational_card_item:32,fnd_abrams_twin120_item:32,fnd_abrams_triple120_item:32,fnd_abrams_quad120_item:32,td09_twin_minigun_item:32,td09_bradley_triple25_item:32,td09_light_howitzer_triple_item:32,td09_light_howitzer_quad_item:32,td09_heavy_howitzer_triple_item:32,td09_heavy_howitzer_quad_item:32,td09_twin_gl_mk19_item:32</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">Ассортимент Тортуги после Мостов(5а миссии)</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s73"><Data ss:Type="String">tortuga_3</Data></Cell>
+    <Cell ss:StyleID="s75"><Data ss:Type="String">Res_militia:4, Res_rpg_squad:4, Res_heavy_weapon_squad:2, Res_technicians:5, Res_guerillas:2, Res_marksmans:2,Mercenaries</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">Res_dozer@dozer_hmg_steel_upgrade</Data></Cell>
+    <Cell ss:StyleID="s75"><Data ss:Type="String">Cartel_panhard,Fnd_hamvee@Hamvee_hmg_cartel_armor:3,truck_transport@truck_transport_cartel_armor,Res_light_platform:2, Res_heavy_platform,Res_van:3,Res_guntruck:4, Res_truck_tractor:2, Res_fuel_station_trailer,Res_supply_station_trailer,Res_passenger_trailer</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">Res_Iroquois</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">mounted_gl_mk19_item:8,mounted_minigun_item:8,mount_slot_item:12,inf_m4_item:12,inf_:8,inf_NGSW-R_item:8,inf_barret_item:8,inf_hkmp5_item:8,truck_engine_upgrade_item:8,junk_armor_item:20,light_rotary_cannon_item:8,heavy_platform_steel_armor_item:8,res_van_engine_upgrade_item:8,res_truck_engine_upgrade_item:8,light_platform_howitzer_item:8,light_platform_howitzer_item:8,heavy_platform_howitzer_item:8,res_truck_steel_armor_item:8,res_guntruck_steel_armor_item:8,res_van_steel_armor_item:8,pass_trailer_steel_armor_item:8,light_platform_howitzer_slot_item:8,heavy_platform_howitzer_slot_item:8,mounted_recoilless_gun_item:8,mounted_minigun_item:8,mounted_gl_mk19_item:8,hamvee_engine_upgrade_item:8,pass_trailer_cannon_slot_item:8,dozer_steel_armor_item:8,res_guntruck_engine_efficiency_upgrade_item:8,res_van_engine_efficiency_upgrade_item:8,res_truck_engine_efficiency_upgrade_item:8,dozer_engine_efficiency_upgrade_item:8,truck_engine_efficiency_upgrade_item:8,hamvee_engine_efficiency_upgrade_item:8,res_heavy_platform_smoke_gl_item:8,res_light_platform_smoke_gl_item:8,res_guntruck_smoke_gl_item:8,res_guntruck_engine_upgrade_item:8,inf_lwmmg_item:8,td09_engine_boost1_item:32,td09_engine_boost2_item:32,td09_ammo_x3_item:32,td09_spares_x3_item:32,td09_composite_armor_1_item:32,td09_composite_armor_2_item:32,td09_situational_card_item:32,fnd_abrams_twin120_item:32,fnd_abrams_triple120_item:32,fnd_abrams_quad120_item:32,td09_twin_minigun_item:32,td09_bradley_triple25_item:32,td09_light_howitzer_triple_item:32,td09_light_howitzer_quad_item:32,td09_heavy_howitzer_triple_item:32,td09_heavy_howitzer_quad_item:32,td09_twin_gl_mk19_item:32</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">Ассортимент Тортуги после Чихуа(6 миссии)</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s64">
+    <Cell ss:StyleID="s65"><Data ss:Type="String">vega_2_r</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">Res_militia:2, Res_rpg_squad:2, Res_heavy_weapon_squad, Res_technicians:2, Res_guerillas</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">Res_dozer:1</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">Res_guntruck@Res_guntruck_steel_recoilless, Res_light_platform, Res_truck_tractor,Res_passenger_trailer,Res_heavy_platform</Data></Cell>
+    <Cell ss:StyleID="s67"/>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">mount_slot_item:8,inf_m4_item:8,light_platform_howitzer_slot_item:8,light_platform_howitzer_item:8,junk_armor_item:8,pass_trailer_steel_armor_item:8,td09_engine_boost1_item:32,td09_engine_boost2_item:32,td09_ammo_x3_item:32,td09_spares_x3_item:32,td09_composite_armor_1_item:32,td09_composite_armor_2_item:32,td09_situational_card_item:32,fnd_abrams_twin120_item:32,fnd_abrams_triple120_item:32,fnd_abrams_quad120_item:32,td09_twin_minigun_item:32,td09_bradley_triple25_item:32,td09_light_howitzer_triple_item:32,td09_light_howitzer_quad_item:32,td09_heavy_howitzer_triple_item:32,td09_heavy_howitzer_quad_item:32,td09_twin_gl_mk19_item:32</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s64">
+    <Cell ss:StyleID="s65"><Data ss:Type="String">vega_2_m</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">Res_militia:2, Res_rpg_squad:2, Fnd_infantry, Fnd_engineers, Fnd_car_crew</Data></Cell>
+    <Cell ss:StyleID="s67"/>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">Res_guntruck@Res_guntruck_steel_recoilless, Res_light_platform, Fnd_hamvee@Hamvee_gl_mk19_steel_armor,Fnd_hamvee,Fnd_stryker,Fnd_m113</Data></Cell>
+    <Cell ss:StyleID="s67"/>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">mount_slot_item:8,inf_m4_item:8,light_platform_howitzer_slot_item:8,light_platform_howitzer_item:8,inf_barret_item:8,inf_NGSW-R_item:8,inf_LWMMG_item:8,res_guntruck_steel_armor_item:8,mounted_minigun_item:8,pass_trailer_steel_armor_item:8,td09_engine_boost1_item:32,td09_engine_boost2_item:32,td09_ammo_x3_item:32,td09_spares_x3_item:32,td09_composite_armor_1_item:32,td09_composite_armor_2_item:32,td09_situational_card_item:32,fnd_abrams_twin120_item:32,fnd_abrams_triple120_item:32,fnd_abrams_quad120_item:32,td09_twin_minigun_item:32,td09_bradley_triple25_item:32,td09_light_howitzer_triple_item:32,td09_light_howitzer_quad_item:32,td09_heavy_howitzer_triple_item:32,td09_heavy_howitzer_quad_item:32,td09_twin_gl_mk19_item:32</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s73"><Data ss:Type="String">resistance_camp</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">Res_militia:3, Res_rpg_squad:2, Res_heavy_weapon_squad:2, Res_technicians:2, Res_guerillas, Res_marksmans</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">Res_dozer@dozer_hmg_steel_upgrade</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">Res_guntruck@Res_guntruck_steel_gl_mk19, Res_guntruck@Res_guntruck_junk_minigun,Res_passenger_trailer@Res_pass_trailer_recoilless_gun,Res_truck_tractor, Res_heavy_platform,Res_light_platform:2,Res_van:2</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell><Data ss:Type="String">mount_slot_item:8,inf_m4_item:8,light_platform_howitzer_slot_item:8,light_platform_howitzer_item:8,res_guntruck_steel_armor_item:8,mounted_minigun_item:8,heavy_rotary_cannon_item:8,light_rotary_cannon_item:8,inf_lwmmg_item:8,mounted_gl_mk19_item:8,res_van_steel_armor_item:8,junk_armor_item:8,inf_hkmp5_item:8,pass_trailer_cannon_slot_item:8,inf_fmg172_item:8,pass_trailer_cage_steel_armor_item:8,heavy_platform_cage_steel_armor_item:8,res_guntruck_engine_efficiency_upgrade_item:8,res_van_engine_efficiency_upgrade_item:8,res_truck_engine_upgrade_item:8,dozer_engine_upgrade_item:8,res_heavy_platform_smoke_gl_item:8,res_light_platform_smoke_gl_item:12,res_guntruck_smoke_gl_item:12,heavy_platform_howitzer_slot_item:8,pass_trailer_steel_armor_item:8,res_truck_cage_steel_armor_item:8,dozer_cage_steel_armor_item:8,res_guntruck_engine_upgrade_item:8,res_van_engine_upgrade_item:8,mounted_recoilless_gun_item:8,heavy_platform_howitzer_item:8,td09_engine_boost1_item:32,td09_engine_boost2_item:32,td09_ammo_x3_item:32,td09_spares_x3_item:32,td09_composite_armor_1_item:32,td09_composite_armor_2_item:32,td09_situational_card_item:32,fnd_abrams_twin120_item:32,fnd_abrams_triple120_item:32,fnd_abrams_quad120_item:32,td09_twin_minigun_item:32,td09_bradley_triple25_item:32,td09_light_howitzer_triple_item:32,td09_light_howitzer_quad_item:32,td09_heavy_howitzer_triple_item:32,td09_heavy_howitzer_quad_item:32,td09_twin_gl_mk19_item:32</Data></Cell>
+    <Cell><Data ss:Type="String">Ассортимент лагеря Мувмента после 11-й миссии</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s73"><Data ss:Type="String">integrators_main_1</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">Fnd_m113,Res_dozer</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">Res_guntruck@Res_guntruck_junk_plasma_hmg,Res_light_platform@Res_light_plt_plasma,Res_guntruck@Res_guntruck_steel_recoilless, Fnd_hamvee@Hamvee_gl_mk19, Res_truck_tractor@Res_truck_tractor_hmg,Res_passenger_trailer, Res_heavy_platform@Res_heavy_plt_twinplasma</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">fnd_stryker_carbon_armor_item:8,m113_carbon_armor_item:8,mounted_minigun_item:8,inf_plasma_rifle_item:8,inf_plasma_shotgun_item:8,inf_plasma_mg_item:8,heavy_plasma_cannon_item:8,light_plasma_cannon_item:8,mounted_plasma_hmg_item:8,mounted_plasma_recoilless_gun_item:8,inf_plasma_rifle_item:8,inf_barret_item:8,mount_slot_item:8,light_platform_howitzer_slot_item:8,light_platform_howitzer_item:8,mounted_atgm_launcher_item:8,mounted_plasma_recoilless_gun_item:8,res_van_steel_armor_item:8,tow_slot_item:8,inf_smaw_item:8,truck_engine_upgrade_item:8,res_truck_cage_steel_armor_item:8,res_guntruck_engine_efficiency_upgrade_item:8,res_van_engine_efficiency_upgrade_item:8,res_truck_engine_efficiency_upgrade_item:8,dozer_engine_efficiency_upgrade_item:8,truck_engine_efficiency_upgrade_item:8,hamvee_engine_efficiency_upgrade_item:8,stryker_engine_efficiency_upgrade_item:8,m113_engine_efficiency_upgrade_item:8,abrams_smoke_gl_item:8,res_heavy_platform_smoke_gl_item:8,res_light_platform_smoke_gl_item:8,hamvee_steel_armor_item:8,m113_ceramic_armor_item:8,stryker_engine_upgrade_item:8,hemtt_engine_upgrade_item:8,m113_engine_upgrade_item:8,inf_lwmmg_item:8,td09_engine_boost1_item:32,td09_engine_boost2_item:32,td09_ammo_x3_item:32,td09_spares_x3_item:32,td09_composite_armor_1_item:32,td09_composite_armor_2_item:32,td09_situational_card_item:32,fnd_abrams_twin120_item:32,fnd_abrams_triple120_item:32,fnd_abrams_quad120_item:32,td09_twin_minigun_item:32,td09_bradley_triple25_item:32,td09_light_howitzer_triple_item:32,td09_light_howitzer_quad_item:32,td09_heavy_howitzer_triple_item:32,td09_heavy_howitzer_quad_item:32,td09_twin_gl_mk19_item:32</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">Ассортимент Лагеря Интеграторов при первом визите(после 5-й, 5а или 6-й миссии),а так же при повторном визите при нормальных отношениях с Интеграторами(например после Веги)</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s73"><Data ss:Type="String">integrators_main_2</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">Fnd_m113@m113_plasma_hmg,Res_dozer@dozer_steel_armor</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">Res_guntruck@Res_guntruck_junk_plasma_hmg,Res_light_platform@Res_light_plt_plasma, Res_heavy_platform@Res_heavy_plt_twinplasma,Fnd_stryker</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">mount_slot_item:8,fnd_abrams_carbon_armor_item:8,fnd_bradley_blocks_armor_item:8,m113_ceramic_armor_item:8,fnd_stryker_carbon_armor_item:8,m113_carbon_armor_item:8,mounted_minigun_item:8,light_plasma_cannon_item:8,inf_plasma_rifle_item:12,inf_plasma_shotgun_item:8,inf_plasma_mg_item:8,tow_slot_item:8,bradley_engine_upgrade_item:8,m113_engine_upgrade_item:8,heavy_twinplasma_cannon_item:8,res_truck_cage_steel_armor_item:8,pass_trailer_cage_steel_armor_item:8,m113_carbon_armor_item:8,heavy_platform_cage_steel_armor_item:8,dozer_engine_upgrade_item:8,dozer_cage_steel_armor_item:8,light_platform_howitzer_slot_item:8,light_platform_howitzer_item:8,mounted_atgm_launcher_item:8,mounted_plasma_recoilless_gun_item:8,fnd_bradley_blocks_armor_item:8,res_van_steel_armor_item:8,fnd_stryker_carbon_armor_item:8,inf_fmg172_item:8,inf_smaw_item:8,abrams_engine_upgrade_item:8,bradley_engine_upgrade_item:8,hemtt_engine_upgrade_item:8,truck_engine_upgrade_item:8,heavy_plasma_cannon_item:8,heavy_rotary_cannon_item:8,inf_laser_sniper_item:8,res_guntruck_engine_efficiency_upgrade_item:8,res_van_engine_efficiency_upgrade_item:8,res_truck_engine_efficiency_upgrade_item:8,dozer_engine_efficiency_upgrade_item:8,truck_engine_efficiency_upgrade_item:8,hamvee_engine_efficiency_upgrade_item:8,stryker_engine_efficiency_upgrade_item:8,bradley_engine_efficiency_upgrade_item:8,m113_engine_efficiency_upgrade_item:8,abrams_engine_efficiency_upgrade_item:8,abrams_smoke_gl_item:8,res_heavy_platform_smoke_gl_item:8,res_light_platform_smoke_gl_item:8,res_guntruck_smoke_gl_item:8,hamvee_steel_armor_item:8,stryker_engine_upgrade_item:8,td09_engine_boost1_item:32,td09_engine_boost2_item:32,td09_ammo_x3_item:32,td09_spares_x3_item:32,td09_composite_armor_1_item:32,td09_composite_armor_2_item:32,td09_situational_card_item:32,fnd_abrams_twin120_item:32,fnd_abrams_triple120_item:32,fnd_abrams_quad120_item:32,td09_twin_minigun_item:32,td09_bradley_triple25_item:32,td09_light_howitzer_triple_item:32,td09_light_howitzer_quad_item:32,td09_heavy_howitzer_triple_item:32,td09_heavy_howitzer_quad_item:32,td09_twin_gl_mk19_item:32</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">Ассортимент Лагеря Интеграторов при повторном визите при хороших отношениях с Интеграторами(после Веги, например). </Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s73"><Data ss:Type="String">integrators_main_2a</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">Fnd_m113@m113_plasma_hmg,Res_dozer@dozer_steel_armor</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">Res_guntruck@Res_guntruck_junk_plasma_hmg,Res_light_platform@Res_light_plt_plasma, Res_heavy_platform@Res_heavy_plt_twinplasma,Fnd_stryker</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">mount_slot_item:8,fnd_abrams_carbon_armor_item:8,fnd_bradley_blocks_armor_item:8,m113_ceramic_armor_item:8,fnd_stryker_carbon_armor_item:8,m113_carbon_armor_item:8,mounted_minigun_item:8,light_plasma_cannon_item:8,inf_plasma_rifle_item:12,inf_plasma_shotgun_item:8,inf_plasma_mg_item:8,tow_slot_item:8,bradley_engine_upgrade_item:8,m113_engine_upgrade_item:8,heavy_twinplasma_cannon_item:8,res_truck_cage_steel_armor_item:8,pass_trailer_cage_steel_armor_item:8,m113_carbon_armor_item:8,heavy_platform_cage_steel_armor_item:8,dozer_engine_upgrade_item:8,dozer_cage_steel_armor_item:8,light_platform_howitzer_slot_item:8,light_platform_howitzer_item:8,mounted_atgm_launcher_item:8,mounted_plasma_recoilless_gun_item:8,fnd_bradley_blocks_armor_item:8,res_van_steel_armor_item:8,fnd_stryker_carbon_armor_item:8,inf_fmg172_item:8,inf_smaw_item:8,abrams_engine_upgrade_item:8,bradley_engine_upgrade_item:8,hemtt_engine_upgrade_item:8,truck_engine_upgrade_item:8,heavy_plasma_cannon_item:8,heavy_rotary_cannon_item:8,inf_laser_sniper_item:8,abrams_active_protection_system_item:8,res_guntruck_engine_efficiency_upgrade_item:8,res_van_engine_efficiency_upgrade_item:8,res_truck_engine_efficiency_upgrade_item:8,dozer_engine_efficiency_upgrade_item:8,truck_engine_efficiency_upgrade_item:8,hamvee_engine_efficiency_upgrade_item:8,stryker_engine_efficiency_upgrade_item:8,bradley_engine_efficiency_upgrade_item:8,m113_engine_efficiency_upgrade_item:8,abrams_engine_efficiency_upgrade_item:8,abrams_smoke_gl_item:8,res_heavy_platform_smoke_gl_item:8,res_light_platform_smoke_gl_item:8,res_guntruck_smoke_gl_item:8,hamvee_steel_armor_item:8,stryker_engine_upgrade_item:8,td09_engine_boost1_item:32,td09_engine_boost2_item:32,td09_ammo_x3_item:32,td09_spares_x3_item:32,td09_composite_armor_1_item:32,td09_composite_armor_2_item:32,td09_situational_card_item:32,fnd_abrams_twin120_item:32,fnd_abrams_triple120_item:32,fnd_abrams_quad120_item:32,td09_twin_minigun_item:32,td09_bradley_triple25_item:32,td09_light_howitzer_triple_item:32,td09_light_howitzer_quad_item:32,td09_heavy_howitzer_triple_item:32,td09_heavy_howitzer_quad_item:32,td09_twin_gl_mk19_item:32</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">Ассортимент Лагеря Интеграторов при повторном визите при хороших отношениях с Интеграторами и при условии, что мы отдали интеграторами КАЗ на 4-й миссии. </Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="12.75">
+    <Cell ss:StyleID="s73"><Data ss:Type="String">integrators_main_3</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">Fnd_m113@m113_hmg_carbon,Res_dozer@dozer_cage_steel_armor</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">Res_light_platform@Res_light_plt_plasma, Res_heavy_platform@Res_heavy_plt_cage_steel_cannon&amp;hmg,Fnd_stryker@Stryker_ceramic_hmg,</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s78"><Data ss:Type="String">fnd_abrams_carbon_armor_item:8,fnd_bradley_blocks_armor_item:8,m113_ceramic_armor_item:8,fnd_stryker_carbon_armor_item:8,m113_carbon_armor_item:8,mounted_minigun_item:8,light_plasma_cannon_item:8,mount_slot_item:12,inf_plasma_rifle_item:12,inf_plasma_shotgun_item:8,inf_plasma_mg_item:8,tow_slot_item:8,bradley_engine_upgrade_item:8,m113_engine_upgrade_item:8,heavy_twinplasma_cannon_item:8,res_truck_cage_steel_armor_item:8,pass_trailer_cage_steel_armor_item:8,m113_carbon_armor_item:8,heavy_platform_cage_steel_armor_item:8,dozer_engine_upgrade_item:8,dozer_cage_steel_armor_item:8,light_platform_howitzer_slot_item:8,light_platform_howitzer_item:8,mounted_atgm_launcher_item:8,mounted_plasma_recoilless_gun_item:8,fnd_bradley_carbon_armor_item:8,res_van_steel_armor_item:8,fnd_stryker_carbon_armor_item:8,inf_fmg172_item:16,inf_smaw_item:8,abrams_engine_upgrade_item:8,bradley_engine_upgrade_item:8,m109_engine_upgrade_item:8,hemtt_engine_upgrade_item:8,fnd_abrams_ceramic_armor_item:8,fnd_bradley_carbon_armor_item:8,heavy_plasma_cannon_item:8,inf_laser_sniper_item:8,inf_laser_sniper_item:8,heavy_rotary_cannon_item:8,abrams_smoke_gl_item:8,res_heavy_platform_smoke_gl_item:8,res_light_platform_smoke_gl_item:8,res_guntruck_smoke_gl_item:8,hamvee_steel_armor_item:8,fnd_bradley_ceramic_armor_item:8,fnd_stryker_ceramic_armor_item:8,stryker_engine_upgrade_item:8,hamvee_engine_upgrade_item:8,himars_engine_upgrade_item:8,mounted_plasma_hmg_item:8,td09_engine_boost1_item:32,td09_engine_boost2_item:32,td09_ammo_x3_item:32,td09_spares_x3_item:32,td09_composite_armor_1_item:32,td09_composite_armor_2_item:32,td09_situational_card_item:32,fnd_abrams_twin120_item:32,fnd_abrams_triple120_item:32,fnd_abrams_quad120_item:32,td09_twin_minigun_item:32,td09_bradley_triple25_item:32,td09_light_howitzer_triple_item:32,td09_light_howitzer_quad_item:32,td09_heavy_howitzer_triple_item:32,td09_heavy_howitzer_quad_item:32,td09_twin_gl_mk19_item:32</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">Ассортимент Лагеря Интеграторов после Мэдробота(если не отдали Шерман)</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="12.75">
+    <Cell ss:StyleID="s73"><Data ss:Type="String">integrators_main_4</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">Fnd_m113@m113_hmg_carbon,Res_dozer@dozer_cage_steel_armor</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">Res_light_platform@Res_light_plt_plasma, Res_heavy_platform@Res_heavy_plt_cage_steel_cannon&amp;hmg,Res_heavy_platform@Res_heavy_plt_railcannon,Fnd_stryker@Stryker_ceramic_hmg,</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">fnd_abrams_carbon_armor_item:8,fnd_bradley_blocks_armor_item:8,m113_ceramic_armor_item:8,fnd_stryker_carbon_armor_item:8,m113_carbon_armor_item:8,mounted_minigun_item:8,light_plasma_cannon_item:8,mount_slot_item:12,inf_plasma_rifle_item:12,inf_plasma_shotgun_item:8,inf_plasma_mg_item:8,tow_slot_item:8,bradley_engine_upgrade_item:8,m113_engine_upgrade_item:8,heavy_twinplasma_cannon_item:8,res_truck_cage_steel_armor_item:8,pass_trailer_cage_steel_armor_item:8,m113_carbon_armor_item:8,heavy_platform_cage_steel_armor_item:8,dozer_engine_upgrade_item:8,dozer_cage_steel_armor_item:8,light_platform_howitzer_slot_item:8,light_platform_howitzer_item:8,mounted_atgm_launcher_item:8,mounted_plasma_recoilless_gun_item:8,fnd_bradley_carbon_armor_item:8,res_van_steel_armor_item:8,fnd_stryker_carbon_armor_item:8,inf_fmg172_item:16,inf_smaw_item:8,abrams_engine_upgrade_item:8,bradley_engine_upgrade_item:8,m109_engine_upgrade_item:8,hemtt_engine_upgrade_item:8,fnd_abrams_ceramic_armor_item:8,fnd_bradley_carbon_armor_item:8,heavy_plasma_cannon_item:8,inf_laser_sniper_item:8,inf_laser_sniper_item:8,heavy_rotary_cannon_item:8,abrams_smoke_gl_item:8,res_heavy_platform_smoke_gl_item:8,res_light_platform_smoke_gl_item:8,res_guntruck_smoke_gl_item:8,hamvee_steel_armor_item:8,fnd_bradley_ceramic_armor_item:8,fnd_stryker_ceramic_armor_item:8,stryker_engine_upgrade_item:8,hamvee_engine_upgrade_item:8,himars_engine_upgrade_item:8,mounted_plasma_hmg_item:8,td09_engine_boost1_item:32,td09_engine_boost2_item:32,td09_ammo_x3_item:32,td09_spares_x3_item:32,td09_composite_armor_1_item:32,td09_composite_armor_2_item:32,td09_situational_card_item:32,fnd_abrams_twin120_item:32,fnd_abrams_triple120_item:32,fnd_abrams_quad120_item:32,td09_twin_minigun_item:32,td09_bradley_triple25_item:32,td09_light_howitzer_triple_item:32,td09_light_howitzer_quad_item:32,td09_heavy_howitzer_triple_item:32,td09_heavy_howitzer_quad_item:32,td09_twin_gl_mk19_item:32</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">Ассортимент Лагеря Интеграторов после Мэдробота(если отдали Шерман)</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s73"><Data ss:Type="String">res_forward_post_0</Data></Cell>
+    <Cell ss:StyleID="s75"><Data ss:Type="String">Res_militia:2, Res_rpg_squad:1, Res_heavy_weapon_squad:1, Res_technicians:2,Mercenaries:3</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">Res_van,Res_guntruck:2,Res_light_platform,Res_truck_tractor@Res_truck_tractor_cage_steel_hmg</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell><Data ss:Type="String">dozer_cage_steel_armor_item:8,res_truck_cage_steel_armor_item:8,dozer_engine_upgrade_item:8,junk_armor_item:8,mount_slot_item:8,inf_m4_item:8,pass_trailer_cannon_slot_item:8,res_guntruck_steel_armor_item:8,res_guntruck_engine_upgrade_item:8,inf_rpg7_item:8,pass_trailer_steel_armor_item:8,res_van_engine_efficiency_upgrade_item:8,res_truck_engine_upgrade_item:8,dozer_engine_upgrade_item:8,res_guntruck_smoke_gl_item:8,res_van_steel_armor_item:8,heavy_platform_steel_armor_item:8,res_truck_steel_armor_item:8,res_van_engine_upgrade_item:8,light_rotary_cannon_item:8,td09_engine_boost1_item:32,td09_engine_boost2_item:32,td09_ammo_x3_item:32,td09_spares_x3_item:32,td09_composite_armor_1_item:32,td09_composite_armor_2_item:32,td09_situational_card_item:32,fnd_abrams_twin120_item:32,fnd_abrams_triple120_item:32,fnd_abrams_quad120_item:32,td09_twin_minigun_item:32,td09_bradley_triple25_item:32,td09_light_howitzer_triple_item:32,td09_light_howitzer_quad_item:32,td09_heavy_howitzer_triple_item:32,td09_heavy_howitzer_quad_item:32,td09_twin_gl_mk19_item:32</Data></Cell>
+    <Cell><Data ss:Type="String">Ассортимент Амарилло(после 7-й миссии)</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s73"><Data ss:Type="String">integrators_scavengers_1</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">Fnd_m113</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">Fnd_hamvee</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">mount_slot_item:8,fnd_bradley_blocks_armor_item:8,fnd_bradley_carbon_armor_item:8,m113_ceramic_armor_item:8,fnd_stryker_carbon_armor_item:8,m113_carbon_armor_item:8,mounted_minigun_item:8,light_plasma_cannon_item:8,inf_plasma_rifle_item:8,inf_plasma_shotgun_item:8,inf_plasma_mg_item:8,tow_slot_item:8,bradley_engine_upgrade_item:8,m113_engine_upgrade_item:8,heavy_twinplasma_cannon_item:8,mounted_atgm_launcher_item:8,mounted_plasma_recoilless_gun_item:8,fnd_stryker_carbon_armor_item:8,inf_fmg172_item:8,inf_smaw_item:8,abrams_engine_upgrade_item:8,bradley_engine_upgrade_item:8,hemtt_engine_upgrade_item:8,m109_engine_efficiency_upgrade_item:8,truck_engine_efficiency_upgrade_item:8,hamvee_engine_efficiency_upgrade_item:8,stryker_engine_efficiency_upgrade_item:8,bradley_engine_efficiency_upgrade_item:8,m113_engine_efficiency_upgrade_item:8,abrams_engine_efficiency_upgrade_item:8,hemtt_engine_efficiency_upgrade_item:8,abrams_smoke_gl_item:8,fnd_abrams_carbon_armor_item:8,stryker_engine_upgrade_item:8,himars_engine_upgrade_item:8,m109_engine_upgrade_item:8,inf_lwmmg_item:8,td09_engine_boost1_item:32,td09_engine_boost2_item:32,td09_ammo_x3_item:32,td09_spares_x3_item:32,td09_composite_armor_1_item:32,td09_composite_armor_2_item:32,td09_situational_card_item:32,fnd_abrams_twin120_item:32,fnd_abrams_triple120_item:32,fnd_abrams_quad120_item:32,td09_twin_minigun_item:32,td09_bradley_triple25_item:32,td09_light_howitzer_triple_item:32,td09_light_howitzer_quad_item:32,td09_heavy_howitzer_triple_item:32,td09_heavy_howitzer_quad_item:32,td09_twin_gl_mk19_item:32</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">Ассортимент лагеря мусорщиков после Оклахомы при нормальных отношениях</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s73"><Data ss:Type="String">integrators_scavengers_2</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">Fnd_m113,Res_dozer@dozer_cage_steel_armor</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">Fnd_stryker, Fnd_hamvee:2</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">fnd_bradley_blocks_armor_item:8,m113_ceramic_armor_item:8,fnd_stryker_carbon_armor_item:8,m113_carbon_armor_item:8,mounted_minigun_item:8,light_plasma_cannon_item:8,mount_slot_item:12,inf_plasma_rifle_item:12,inf_plasma_shotgun_item:8,inf_plasma_mg_item:8,tow_slot_item:8,bradley_engine_upgrade_item:12,m113_engine_upgrade_item:8,heavy_twinplasma_cannon_item:8,mounted_atgm_launcher_item:8,mounted_plasma_recoilless_gun_item:8,fnd_bradley_carbon_armor_item:8,fnd_stryker_carbon_armor_item:8,inf_fmg172_item:16,inf_smaw_item:8,abrams_engine_upgrade_item:8,bradley_engine_upgrade_item:8,m109_engine_upgrade_item:8,hemtt_engine_upgrade_item:8,fnd_abrams_ceramic_armor_item:8,fnd_bradley_carbon_armor_item:8,inf_laser_sniper_item:8,himars_engine_efficiency_upgrade_item:8,m109_engine_efficiency_upgrade_item:8,stryker_engine_efficiency_upgrade_item:8,abrams_engine_efficiency_upgrade_item:8,bradley_engine_efficiency_upgrade_item:8,truck_engine_efficiency_upgrade_item:8,hamvee_engine_efficiency_upgrade_item:8,bradley_engine_efficiency_upgrade_item:8,m113_engine_efficiency_upgrade_item:8,abrams_engine_efficiency_upgrade_item:8,hemtt_engine_efficiency_upgrade_item:8,abrams_smoke_gl_item:8,res_heavy_platform_smoke_gl_item:8,res_light_platform_smoke_gl_item:8,res_guntruck_engine_efficiency_upgrade_item:8,light_platform_howitzer_slot_item:8,hamvee_steel_armor_item:8,fnd_abrams_carbon_armor_item:8,stryker_engine_upgrade_item:8,hamvee_engine_upgrade_item:8,himars_engine_upgrade_item:8,inf_lwmmg_item:8,td09_engine_boost1_item:32,td09_engine_boost2_item:32,td09_ammo_x3_item:32,td09_spares_x3_item:32,td09_composite_armor_1_item:32,td09_composite_armor_2_item:32,td09_situational_card_item:32,fnd_abrams_twin120_item:32,fnd_abrams_triple120_item:32,fnd_abrams_quad120_item:32,td09_twin_minigun_item:32,td09_bradley_triple25_item:32,td09_light_howitzer_triple_item:32,td09_light_howitzer_quad_item:32,td09_heavy_howitzer_triple_item:32,td09_heavy_howitzer_quad_item:32,td09_twin_gl_mk19_item:32</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">Ассортимент лагеря мусорщиков после Оклахомы при максимальных отношениях</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s73"><Data ss:Type="String">resistance_far_recon</Data></Cell>
+    <Cell ss:StyleID="s75"><Data ss:Type="String">Res_militia:1, Res_rpg_squad:1, Res_heavy_weapon_squad:1, Res_technicians:1,Res_guerillas, Res_marksmans</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">Res_van,Res_guntruck:2,Res_light_platform</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell><Data ss:Type="String">junk_armor_item:8,mount_slot_item:8,inf_m4_item:8,res_guntruck_steel_armor_item:8,res_guntruck_engine_upgrade_item:8,inf_rpg7_item:8,mounted_gl_mk19_item:8,dozer_steel_armor_item:8,pass_trailer_cage_steel_armor_item:8,res_heavy_platform_smoke_gl_item:8,res_light_platform_smoke_gl_item:8,res_guntruck_smoke_gl_item:8,pass_trailer_cannon_slot_item:8,res_van_steel_armor_item:8,heavy_platform_steel_armor_item:8,res_truck_steel_armor_item:8,res_van_engine_upgrade_item:8,mounted_recoilless_gun_item:8,light_platform_howitzer_item:8,td09_engine_boost1_item:32,td09_engine_boost2_item:32,td09_ammo_x3_item:32,td09_spares_x3_item:32,td09_composite_armor_1_item:32,td09_composite_armor_2_item:32,td09_situational_card_item:32,fnd_abrams_twin120_item:32,fnd_abrams_triple120_item:32,fnd_abrams_quad120_item:32,td09_twin_minigun_item:32,td09_bradley_triple25_item:32,td09_light_howitzer_triple_item:32,td09_light_howitzer_quad_item:32,td09_heavy_howitzer_triple_item:32,td09_heavy_howitzer_quad_item:32,td09_twin_gl_mk19_item:32</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">Ассортимент Лагеря Глубокой Разведки Мувмента после посещения Амарилло(после 7-й миссии)</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s73"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s73"><Data ss:Type="String">resistance_dlc_shop_demo</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">Res_militia:5, Res_rpg_squad:5, Res_heavy_weapon_squad:5,Fnd_infantry:5,Fnd_rangers:5,Res_technicians:5,Res_marksmans:5,Fnd_car_crew:2,Fnd_tank_crew:2,Fnd_pilots</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">Fnd_abrams,Fnd_bradley,Fnd_m113:2,Res_dozer:3</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">Res_guntruck:2,Res_van:2,Res_truck_tractor:2,Res_light_platform:3,Res_heavy_platform:2,Res_passenger_trailer,Res_supply_station_trailer,Res_fuel_station_trailer,truck_transport:2,truck_ammunition:2,truck_fuel:2,Fnd_hamvee:2,Fnd_stryker:2</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">Mar_md500,Res_iroquois</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">mount_slot_item:20,tow_slot_item:8,light_platform_howitzer_slot_item:8,junk_armor_item:20,res_guntruck_smoke_gl_item:8,res_heavy_platform_smoke_gl_item:8,res_light_platform_smoke_gl_item:8,res_guntruck_engine_upgrade_item:8,res_van_engine_upgrade_item:8,res_truck_engine_upgrade_item:8,dozer_engine_upgrade_item:8,truck_engine_upgrade_item:8,stryker_engine_upgrade_item:8,hamvee_engine_upgrade_item:8,m113_engine_upgrade_item:8,res_guntruck_engine_efficiency_upgrade_item:8,res_van_engine_efficiency_upgrade_item:8,res_truck_engine_efficiency_upgrade_item:8,dozer_engine_efficiency_upgrade_item:8,truck_engine_efficiency_upgrade_item:8,stryker_engine_efficiency_upgrade_item:8,hamvee_engine_efficiency_upgrade_item:8,m113_engine_efficiency_upgrade_item:8,mounted_recoilless_gun_item:8,mounted_plasma_recoilless_gun_item:8,mounted_minigun_item:20,mounted_gl_mk19_item:8,mounted_plasma_hmg_item:8,light_platform_howitzer_item:8,light_rotary_cannon_item:8,light_plasma_cannon_item:8,heavy_twinplasma_cannon_item:8,heavy_rotary_cannon_item:8,md500_hidra_item:8,md500_hellfire_item:8,inf_m4_item:20,inf_NGSW-R_item:8,inf_plasma_rifle_item:8,inf_rpg7_item:20,inf_smaw_item:20,inf_fmg172_item:8,inf_barret_item:8,inf_hkmp5_item:20,inf_lwmmg_item:8,inf_plasma_mg_item:8,td09_engine_boost1_item:32,td09_engine_boost2_item:32,td09_ammo_x3_item:32,td09_spares_x3_item:32,td09_composite_armor_1_item:32,td09_composite_armor_2_item:32,td09_situational_card_item:32,fnd_abrams_twin120_item:32,fnd_abrams_triple120_item:32,fnd_abrams_quad120_item:32,td09_twin_minigun_item:32,td09_bradley_triple25_item:32,td09_light_howitzer_triple_item:32,td09_light_howitzer_quad_item:32,td09_heavy_howitzer_triple_item:32,td09_heavy_howitzer_quad_item:32,td09_twin_gl_mk19_item:32</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s73"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s73"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s73"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s73"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s73"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s73"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s73"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s73"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s73"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="s74"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s73"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="s74"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s73"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="s74"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s73"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="s74"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s73"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="s74"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s73"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="s74"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s73"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="s74"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s73"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="s74"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s73"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="s74"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s73"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="s74"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s73"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="s74"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s73"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="s74"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s73"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="s74"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s73"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="s74"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s73"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="s74"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s73"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="s74"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s73"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="s74"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s73"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="s74"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s73"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="s74"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s73"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s73"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s73"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s81"/>
+    <Cell ss:StyleID="s82"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s83"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s81"/>
+    <Cell ss:StyleID="s82"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s83"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s81"/>
+    <Cell ss:StyleID="s82"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s83"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s81"/>
+    <Cell ss:StyleID="s82"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s83"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s81"/>
+    <Cell ss:StyleID="s82"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s83"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s73"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s73"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s74"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s74"/><Cell ss:Index="3" ss:StyleID="s74"/><Cell ss:Index="4" ss:StyleID="s74"/><Cell ss:Index="5" ss:StyleID="s74"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s74"/><Cell ss:Index="3" ss:StyleID="s74"/><Cell ss:Index="4" ss:StyleID="s74"/><Cell ss:Index="5" ss:StyleID="s74"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s74"/><Cell ss:Index="3" ss:StyleID="s74"/><Cell ss:Index="4" ss:StyleID="s74"/><Cell ss:Index="5" ss:StyleID="s74"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s74"/><Cell ss:Index="3" ss:StyleID="s74"/><Cell ss:Index="4" ss:StyleID="s74"/><Cell ss:Index="5" ss:StyleID="s74"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s74"/><Cell ss:Index="3" ss:StyleID="s74"/><Cell ss:Index="4" ss:StyleID="s74"/><Cell ss:Index="5" ss:StyleID="s74"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s74"/><Cell ss:Index="3" ss:StyleID="s74"/><Cell ss:Index="4" ss:StyleID="s74"/><Cell ss:Index="5" ss:StyleID="s74"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s74"/><Cell ss:Index="3" ss:StyleID="s74"/><Cell ss:Index="4" ss:StyleID="s74"/><Cell ss:Index="5" ss:StyleID="s74"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s74"/><Cell ss:Index="3" ss:StyleID="s74"/><Cell ss:Index="4" ss:StyleID="s74"/><Cell ss:Index="5" ss:StyleID="s74"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s74"/><Cell ss:Index="3" ss:StyleID="s74"/><Cell ss:Index="4" ss:StyleID="s74"/><Cell ss:Index="5" ss:StyleID="s74"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s74"/><Cell ss:Index="3" ss:StyleID="s74"/><Cell ss:Index="4" ss:StyleID="s74"/><Cell ss:Index="5" ss:StyleID="s74"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s74"/><Cell ss:Index="3" ss:StyleID="s74"/><Cell ss:Index="4" ss:StyleID="s74"/><Cell ss:Index="5" ss:StyleID="s74"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s74"/><Cell ss:Index="3" ss:StyleID="s74"/><Cell ss:Index="4" ss:StyleID="s74"/><Cell ss:Index="5" ss:StyleID="s74"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s74"/><Cell ss:Index="3" ss:StyleID="s74"/><Cell ss:Index="4" ss:StyleID="s74"/><Cell ss:Index="5" ss:StyleID="s74"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s74"/><Cell ss:Index="3" ss:StyleID="s74"/><Cell ss:Index="4" ss:StyleID="s74"/><Cell ss:Index="5" ss:StyleID="s74"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s74"/><Cell ss:Index="3" ss:StyleID="s74"/><Cell ss:Index="4" ss:StyleID="s74"/><Cell ss:Index="5" ss:StyleID="s74"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s74"/><Cell ss:Index="3" ss:StyleID="s74"/><Cell ss:Index="4" ss:StyleID="s74"/><Cell ss:Index="5" ss:StyleID="s74"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s74"/><Cell ss:Index="3" ss:StyleID="s74"/><Cell ss:Index="4" ss:StyleID="s74"/><Cell ss:Index="5" ss:StyleID="s74"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s74"/><Cell ss:Index="3" ss:StyleID="s74"/><Cell ss:Index="4" ss:StyleID="s74"/><Cell ss:Index="5" ss:StyleID="s74"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s74"/><Cell ss:Index="3" ss:StyleID="s74"/><Cell ss:Index="4" ss:StyleID="s74"/><Cell ss:Index="5" ss:StyleID="s74"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s74"/><Cell ss:Index="3" ss:StyleID="s74"/><Cell ss:Index="4" ss:StyleID="s74"/><Cell ss:Index="5" ss:StyleID="s74"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s74"/><Cell ss:Index="3" ss:StyleID="s74"/><Cell ss:Index="4" ss:StyleID="s74"/><Cell ss:Index="5" ss:StyleID="s74"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s74"/><Cell ss:Index="3" ss:StyleID="s74"/><Cell ss:Index="4" ss:StyleID="s74"/><Cell ss:Index="5" ss:StyleID="s74"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s74"/><Cell ss:Index="3" ss:StyleID="s74"/><Cell ss:Index="4" ss:StyleID="s74"/><Cell ss:Index="5" ss:StyleID="s74"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s74"/><Cell ss:Index="3" ss:StyleID="s74"/><Cell ss:Index="4" ss:StyleID="s74"/><Cell ss:Index="5" ss:StyleID="s74"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s74"/><Cell ss:Index="3" ss:StyleID="s74"/><Cell ss:Index="4" ss:StyleID="s74"/><Cell ss:Index="5" ss:StyleID="s74"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s74"/><Cell ss:Index="3" ss:StyleID="s74"/><Cell ss:Index="4" ss:StyleID="s74"/><Cell ss:Index="5" ss:StyleID="s74"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s74"/><Cell ss:Index="3" ss:StyleID="s74"/><Cell ss:Index="4" ss:StyleID="s74"/><Cell ss:Index="5" ss:StyleID="s74"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s74"/><Cell ss:Index="3" ss:StyleID="s74"/><Cell ss:Index="4" ss:StyleID="s74"/><Cell ss:Index="5" ss:StyleID="s74"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s74"/><Cell ss:Index="3" ss:StyleID="s74"/><Cell ss:Index="4" ss:StyleID="s74"/><Cell ss:Index="5" ss:StyleID="s74"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s74"/><Cell ss:Index="3" ss:StyleID="s74"/><Cell ss:Index="4" ss:StyleID="s74"/><Cell ss:Index="5" ss:StyleID="s74"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s74"/><Cell ss:Index="3" ss:StyleID="s74"/><Cell ss:Index="4" ss:StyleID="s74"/><Cell ss:Index="5" ss:StyleID="s74"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s74"/><Cell ss:Index="3" ss:StyleID="s74"/><Cell ss:Index="4" ss:StyleID="s74"/><Cell ss:Index="5" ss:StyleID="s74"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s74"/><Cell ss:Index="3" ss:StyleID="s74"/><Cell ss:Index="4" ss:StyleID="s74"/><Cell ss:Index="5" ss:StyleID="s74"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s74"/><Cell ss:Index="3" ss:StyleID="s74"/><Cell ss:Index="4" ss:StyleID="s74"/><Cell ss:Index="5" ss:StyleID="s74"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s74"/><Cell ss:Index="3" ss:StyleID="s74"/><Cell ss:Index="4" ss:StyleID="s74"/><Cell ss:Index="5" ss:StyleID="s74"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s74"/><Cell ss:Index="3" ss:StyleID="s74"/><Cell ss:Index="4" ss:StyleID="s74"/><Cell ss:Index="5" ss:StyleID="s74"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s74"/><Cell ss:Index="3" ss:StyleID="s74"/><Cell ss:Index="4" ss:StyleID="s74"/><Cell ss:Index="5" ss:StyleID="s74"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s74"/><Cell ss:Index="3" ss:StyleID="s74"/><Cell ss:Index="4" ss:StyleID="s74"/><Cell ss:Index="5" ss:StyleID="s74"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s74"/><Cell ss:Index="3" ss:StyleID="s74"/><Cell ss:Index="4" ss:StyleID="s74"/><Cell ss:Index="5" ss:StyleID="s74"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s74"/><Cell ss:Index="3" ss:StyleID="s74"/><Cell ss:Index="4" ss:StyleID="s74"/><Cell ss:Index="5" ss:StyleID="s74"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s74"/><Cell ss:Index="3" ss:StyleID="s74"/><Cell ss:Index="4" ss:StyleID="s74"/><Cell ss:Index="5" ss:StyleID="s74"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s74"/><Cell ss:Index="3" ss:StyleID="s74"/><Cell ss:Index="4" ss:StyleID="s74"/><Cell ss:Index="5" ss:StyleID="s74"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s74"/><Cell ss:Index="3" ss:StyleID="s74"/><Cell ss:Index="4" ss:StyleID="s74"/><Cell ss:Index="5" ss:StyleID="s74"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s74"/><Cell ss:Index="3" ss:StyleID="s74"/><Cell ss:Index="4" ss:StyleID="s74"/><Cell ss:Index="5" ss:StyleID="s74"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s74"/><Cell ss:Index="3" ss:StyleID="s74"/><Cell ss:Index="4" ss:StyleID="s74"/><Cell ss:Index="5" ss:StyleID="s74"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s74"/><Cell ss:Index="3" ss:StyleID="s74"/><Cell ss:Index="4" ss:StyleID="s74"/><Cell ss:Index="5" ss:StyleID="s74"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s74"/><Cell ss:Index="3" ss:StyleID="s74"/><Cell ss:Index="4" ss:StyleID="s74"/><Cell ss:Index="5" ss:StyleID="s74"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s74"/><Cell ss:Index="3" ss:StyleID="s74"/><Cell ss:Index="4" ss:StyleID="s74"/><Cell ss:Index="5" ss:StyleID="s74"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s74"/><Cell ss:Index="3" ss:StyleID="s74"/><Cell ss:Index="4" ss:StyleID="s74"/><Cell ss:Index="5" ss:StyleID="s74"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s74"/><Cell ss:Index="3" ss:StyleID="s74"/><Cell ss:Index="4" ss:StyleID="s74"/><Cell ss:Index="5" ss:StyleID="s74"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s74"/><Cell ss:Index="3" ss:StyleID="s74"/><Cell ss:Index="4" ss:StyleID="s74"/><Cell ss:Index="5" ss:StyleID="s74"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s74"/><Cell ss:Index="3" ss:StyleID="s74"/><Cell ss:Index="4" ss:StyleID="s74"/><Cell ss:Index="5" ss:StyleID="s74"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s74"/><Cell ss:Index="3" ss:StyleID="s74"/><Cell ss:Index="4" ss:StyleID="s74"/><Cell ss:Index="5" ss:StyleID="s74"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s74"/><Cell ss:Index="3" ss:StyleID="s74"/><Cell ss:Index="4" ss:StyleID="s74"/><Cell ss:Index="5" ss:StyleID="s74"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s74"/><Cell ss:Index="3" ss:StyleID="s74"/><Cell ss:Index="4" ss:StyleID="s74"/><Cell ss:Index="5" ss:StyleID="s74"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s74"/><Cell ss:Index="3" ss:StyleID="s74"/><Cell ss:Index="4" ss:StyleID="s74"/><Cell ss:Index="5" ss:StyleID="s74"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s74"/><Cell ss:Index="3" ss:StyleID="s74"/><Cell ss:Index="4" ss:StyleID="s74"/><Cell ss:Index="5" ss:StyleID="s74"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s74"/><Cell ss:Index="3" ss:StyleID="s74"/><Cell ss:Index="4" ss:StyleID="s74"/><Cell ss:Index="5" ss:StyleID="s74"/>
+   </Row>
+   <Row ss:Index="136" ss:AutoFitHeight="0">
+    <Cell ss:Index="8" ss:StyleID="Default"/>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <PageMargins x:Bottom="0.984251969" x:Left="0.78740157499999996"
+     x:Right="0.78740157499999996" x:Top="0.984251969"/>
+   </PageSetup>
+   <Unsynced/>
+   <Print>
+    <ValidPrinterInfo/>
+    <PaperSizeIndex>9</PaperSizeIndex>
+    <HorizontalResolution>600</HorizontalResolution>
+    <VerticalResolution>600</VerticalResolution>
+   </Print>
+   <Selected/>
+   <FreezePanes/>
+   <FrozenNoSplit/>
+   <SplitHorizontal>1</SplitHorizontal>
+   <TopRowBottomPane>7</TopRowBottomPane>
+   <SplitVertical>1</SplitVertical>
+   <LeftColumnRightPane>1</LeftColumnRightPane>
+   <ActivePane>0</ActivePane>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+    </Pane>
+    <Pane>
+     <Number>1</Number>
+    </Pane>
+    <Pane>
+     <Number>2</Number>
+     <ActiveRow>1</ActiveRow>
+    </Pane>
+    <Pane>
+     <Number>0</Number>
+     <ActiveRow>19</ActiveRow>
+     <ActiveCol>3</ActiveCol>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+</Workbook>

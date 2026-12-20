@@ -1,0 +1,931 @@
+<?xml version="1.0"?>
+<?mso-application progid="Excel.Sheet"?>
+<Workbook xmlns="urn:schemas-microsoft-com:office:spreadsheet"
+ xmlns:o="urn:schemas-microsoft-com:office:office"
+ xmlns:x="urn:schemas-microsoft-com:office:excel"
+ xmlns:ss="urn:schemas-microsoft-com:office:spreadsheet"
+ xmlns:html="http://www.w3.org/TR/REC-html40">
+ <DocumentProperties xmlns="urn:schemas-microsoft-com:office:office">
+  <LastAuthor>Test</LastAuthor>
+  <Created>2005-02-26T16:04:39Z</Created>
+  <LastSaved>2025-02-21T13:23:19Z</LastSaved>
+  <Version>16.00</Version>
+ </DocumentProperties>
+ <OfficeDocumentSettings xmlns="urn:schemas-microsoft-com:office:office">
+  <Colors>
+   <Color>
+    <Index>16</Index>
+    <RGB>#8080FF</RGB>
+   </Color>
+   <Color>
+    <Index>17</Index>
+    <RGB>#802060</RGB>
+   </Color>
+   <Color>
+    <Index>18</Index>
+    <RGB>#FFFFC0</RGB>
+   </Color>
+   <Color>
+    <Index>19</Index>
+    <RGB>#A0E0E0</RGB>
+   </Color>
+   <Color>
+    <Index>20</Index>
+    <RGB>#600080</RGB>
+   </Color>
+   <Color>
+    <Index>22</Index>
+    <RGB>#0080C0</RGB>
+   </Color>
+   <Color>
+    <Index>23</Index>
+    <RGB>#C0C0FF</RGB>
+   </Color>
+   <Color>
+    <Index>33</Index>
+    <RGB>#69FFFF</RGB>
+   </Color>
+   <Color>
+    <Index>36</Index>
+    <RGB>#A6CAF0</RGB>
+   </Color>
+   <Color>
+    <Index>37</Index>
+    <RGB>#CC9CCC</RGB>
+   </Color>
+   <Color>
+    <Index>39</Index>
+    <RGB>#E3E3E3</RGB>
+   </Color>
+   <Color>
+    <Index>42</Index>
+    <RGB>#339933</RGB>
+   </Color>
+   <Color>
+    <Index>43</Index>
+    <RGB>#999933</RGB>
+   </Color>
+   <Color>
+    <Index>44</Index>
+    <RGB>#996633</RGB>
+   </Color>
+   <Color>
+    <Index>45</Index>
+    <RGB>#996666</RGB>
+   </Color>
+   <Color>
+    <Index>48</Index>
+    <RGB>#3333CC</RGB>
+   </Color>
+   <Color>
+    <Index>49</Index>
+    <RGB>#336666</RGB>
+   </Color>
+   <Color>
+    <Index>52</Index>
+    <RGB>#663300</RGB>
+   </Color>
+   <Color>
+    <Index>55</Index>
+    <RGB>#424242</RGB>
+   </Color>
+  </Colors>
+ </OfficeDocumentSettings>
+ <ExcelWorkbook xmlns="urn:schemas-microsoft-com:office:excel">
+  <WindowHeight>12146</WindowHeight>
+  <WindowWidth>32767</WindowWidth>
+  <WindowTopX>32767</WindowTopX>
+  <WindowTopY>32767</WindowTopY>
+  <RefModeR1C1/>
+  <ProtectStructure>False</ProtectStructure>
+  <ProtectWindows>False</ProtectWindows>
+ </ExcelWorkbook>
+ <Styles>
+  <Style ss:ID="Default" ss:Name="Normal">
+   <Alignment ss:Vertical="Bottom"/>
+   <Borders/>
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss"/>
+   <Interior/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s62">
+   <Alignment ss:Vertical="Bottom"/>
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss"/>
+  </Style>
+  <Style ss:ID="s63">
+   <Alignment ss:Vertical="Bottom"/>
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss" ss:Color="#FFFFFF"/>
+   <Interior ss:Color="#3333CC" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s64">
+   <Alignment ss:Vertical="Bottom"/>
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss" ss:Color="#CC99FF"/>
+   <Interior ss:Color="#000000" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s65">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Center"/>
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss"/>
+   <Interior/>
+  </Style>
+  <Style ss:ID="s66">
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss" ss:Color="#FFFFFF"/>
+   <Interior ss:Color="#3333CC" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s67">
+   <Alignment ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Interior/>
+  </Style>
+  <Style ss:ID="s68">
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s70">
+   <Alignment ss:Vertical="Bottom"/>
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss"/>
+   <Interior/>
+  </Style>
+  <Style ss:ID="s71">
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss"/>
+   <Interior ss:Color="#FFFF00" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s72">
+   <Alignment ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s73">
+   <Alignment ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s74">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Center"/>
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s75">
+   <Alignment ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss"/>
+   <Interior ss:Color="#FF0000" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s76">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Center" ss:WrapText="1"/>
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss"/>
+   <Interior ss:Color="#FF0000" ss:Pattern="Solid"/>
+  </Style>
+ </Styles>
+ <Worksheet ss:Name="trainings">
+  <Table ss:ExpandedColumnCount="4" ss:ExpandedRowCount="154" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s62" ss:DefaultColumnWidth="51"
+   ss:DefaultRowHeight="12.214285714285715">
+   <Column ss:StyleID="s63" ss:AutoFitWidth="0" ss:Width="163.71428571428572"/>
+   <Column ss:StyleID="s62" ss:Width="160.71428571428572"/>
+   <Column ss:StyleID="s62" ss:Width="1116"/>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s64">
+    <Cell><Data ss:Type="String">sysname</Data></Cell>
+    <Cell><Data ss:Type="String">content</Data></Cell>
+    <Cell><Data ss:Type="String">description</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s65">
+    <Cell ss:StyleID="s66"><Data ss:Type="String">technicians_can_drive_tank</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">Tank Olympics</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">&quot;I dreamed of driving tanks since childhood, but I didn't know how!&quot; After these courses, the squad will become a full-fledged tank crew of 4 people!</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s65">
+    <Cell ss:StyleID="s66"><Data ss:Type="String">can_drive_heli</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">Look, Ma, I'm a pilot!</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">Accelerated helicopter piloting courses. You are unlikely to become an ace after them, but at least you will learn to the basics to fly!</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="15" ss:StyleID="s65">
+    <Cell ss:StyleID="s66"><Data ss:Type="String">smoke_grenade</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">Smokescreen</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">How to use smoke grenades? This training answers the question. Allows the squad to use smoke grenades.</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s70">
+    <Cell ss:StyleID="s66"><Data ss:Type="String">heavy_smoke_grenade</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">Advanced smokescreen tactics</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">After this training the troops will be able to cover everything in smoke! Adds the ability to use improved smoke grenades with a larger area of effect and duration.</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s70">
+    <Cell ss:StyleID="s66"><Data ss:Type="String">hand_grenade</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">Grenade lobbing</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">What are grenades and how to use them, and why, after you have pulled the pin, it is important to throw it at the enemy. All these issues are covered in these courses! Allows the squad to use hand grenades.</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s70">
+    <Cell ss:StyleID="s66"><Data ss:Type="String">emp_grenade</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">EMP devices</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">You don't have to be a physicist to understand what an electromagnetic pulse is and how to use it for your own purposes! These courses allows the squad to use EMP grenades to temporarily disable Legion infantry and vehicles. Attention! To avoid equipment damage, you will have to hand over the forward air controller stuff.</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s70">
+    <Cell ss:StyleID="s66"><Data ss:Type="String">militia_quantity1</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">Operational coordination</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">Coordination! That's the key to victory for any squad on the battlefield. And good coordination also allows you to increase squad size by 1!</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s70">
+    <Cell ss:StyleID="s66"><Data ss:Type="String">militia_quantity2</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">Operational coordination</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">Advanced tactical courses, even more coordination, and even more squad! Increases the squad size by 1.</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s70">
+    <Cell ss:StyleID="s66"><Data ss:Type="String">ammo_multiplier</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">Powerlifter</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">A little extra physical exertion and now your fighters can carry even more ammunition with them!</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s70">
+    <Cell ss:StyleID="s66"><Data ss:Type="String">rpg_squad_quantity</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">Operational coordination</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">Coordination! That's the key to victory for any squad on the battlefield. And good coordination also allows you to increase squad size by 1!</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s70">
+    <Cell ss:StyleID="s66"><Data ss:Type="String">marksmans_quantity</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">Operational coordination</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">Coordination! That's the key to victory for any squad on the battlefield. And good coordination also allows you to increase squad size by 1!</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s70">
+    <Cell ss:StyleID="s66"><Data ss:Type="String">heavy_squad_quantity</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">Operational coordination</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">Coordination! That's the key to victory for any squad on the battlefield. And good coordination also allows you to increase squad size by 1!</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s70">
+    <Cell ss:StyleID="s66"><Data ss:Type="String">can_disarm_mines</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">Combat engineering</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">How can you detect and defuse mines before you blow up on them? After completing this training the squad will never detonate enemy mines and will be able to disarm them.</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s70">
+    <Cell ss:StyleID="s66"><Data ss:Type="String">can_hack_robots</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">Hacking courses</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">Quick programming courses! Allows you to hack Legion vehicles! Only vehicles temporarily disabled by an EMP grenade can be hacked. A hacked vehicle won't come under your control, but will stop attacking you and focus on your enemies.</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s70">
+    <Cell ss:StyleID="s66"><Data ss:Type="String">can_explode_reactors</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">Bombs on legs</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">Turning a machine's reactor into a mini-nuke? Can do! The courses will teach the squad to booby-trap Legion vehicles. Only legion vehicles temporarily disabled by an EMP grenade can be booby-trapped.</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="13.5" ss:StyleID="s70">
+    <Cell ss:StyleID="s66"><Data ss:Type="String">can_set_ai_mines</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">Anti-personnel minelaying</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">How to lay anti-personnel mines without sacrificing any limbs in the process. Everything about mines and working with them! After completing this training the squad will never detonate enemy mines and will be able to set anti-personnel mines.</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s70">
+    <Cell ss:StyleID="s66"><Data ss:Type="String">can_set_at_mines</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">Anti-tank minelaying</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">Do you like to arrange surprises? What can surprise the enemy more than an anti-tank mine in the way of the movement? This course will allow your squad to surprise enemies all the time by setting anti-tank mines! Bonus: your squad will never detonate any types of enemy mines.</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s70">
+    <Cell ss:StyleID="s66"><Data ss:Type="String">can_set_c4</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">Sabotage training</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">How to lay C4 correctly! How fast and far away from it should I run before blowing it up? These and other issues of using remote changes are covered in these training courses</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s70">
+    <Cell ss:StyleID="s66"><Data ss:Type="String">accelerated_aiming</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">Bullet rain</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">When 10 bullets hit you in 10 seconds, it's unpleasant. When 11 bullets hit you in 10 seconds, it's even worse! These courses will teach you how to shoot faster and make the enemy take more damage! The training course Increases unit fire rate by 10% </Data></Cell>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s70">
+    <Cell ss:StyleID="s66"><Data ss:Type="String">body_armor</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">Armored!</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">It is not difficult to put on a heavy bulletproof vest. It's hard to learn to live in it! These courses will teach you how to wear a heavy bulletproof vest as a second skin!: +20% hit points, -10% speed</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s70">
+    <Cell ss:StyleID="s66"><Data ss:Type="String">run_faster</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">Marathon runner</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">You can run, but can you run properly? This course will teach you improved running: +20% Speed</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s70">
+    <Cell ss:StyleID="s66"><Data ss:Type="String">hidden_observation</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">Chameleon</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">The most important thing for a survivalist is the ability to hide and observe! This will be taught in these courses. Stealth +20% in spectator mode (laying still)</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s70">
+    <Cell ss:StyleID="s66"><Data ss:Type="String">accelerated_deploy</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">Weapon lover</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">Let your weapon become an extension of your body! Disassemble and reassemble it with your eyes closed! Bring it to combat faster than others! Take these courses for weapon mastery! +20% to deploying speed</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s70">
+    <Cell ss:StyleID="s66"><Data ss:Type="String">accelerated_vehicle_deploy</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">Fast activity</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">Love your vehicle? Learn to bring it to combat ready as quickly as possible! +30% to vehicle deploying speed</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s70">
+    <Cell ss:StyleID="s66"><Data ss:Type="String">increased_damage</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">The relentless killer</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">Get to know your enemy for that efficient kill! Knowing target vulnerable points increases the inflicted damage! +10% damage</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s70">
+    <Cell ss:StyleID="s66"><Data ss:Type="String">universal_atgm</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">Steel birds killer</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">Do aircrafts annoy you? Do they prevent you from eating and sleeping, or reduce your combat effectiveness? This training course will allow you to get rid of annoying aircrafts forever! Ability to use AA missiles for your &quot;Man-portable ATGM system&quot;.</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s70">
+    <Cell ss:StyleID="s66"><Data ss:Type="String">rpg_additional_ammo_type</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">Rocketman</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">What types of supplies do grenade launchers have and how to use them correctly? Where to aim and what to click to kill an enemy, or even two? After these courses, you will be able to use High Explosive ammo for RPG and other grenade launchers against infantry in buildings</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s70">
+    <Cell ss:StyleID="s66"><Data ss:Type="String">accelerated_mining_demining</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">Fast sapper</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">Accelerate mine clearance without loss of quality and limbs! A unique course from the masters of their craft, who spent a lot of fingers to develop it! +30% mining-demining speed</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s70">
+    <Cell ss:StyleID="s66"><Data ss:Type="String">increased_vehicle_velocity</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">Extreme driver</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">Extreme driving courses will allow you to squeeze everything you can out of your car! +20% vehicle speed</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s70">
+    <Cell ss:StyleID="s66"><Data ss:Type="String">accelerated_vehicle_aiming</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">Best gunner</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">&quot;Don't sleep Gunner&quot;! How often have you heard this phrase? After these courses, those who told you so will bite their tongues! Increases vehicle rate of fire by 10%</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s70">
+    <Cell ss:StyleID="s66"><Data ss:Type="String">accelerated_repairing</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">Skillful hands</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">Repair the car quickly or efficiently? Why not both? Take this course for repair speed and efficientcy! +30% to vehicle repair speed</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="13.5" ss:StyleID="s70">
+    <Cell ss:StyleID="s66"><Data ss:Type="String">foragers_ability</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">Survivalist</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">Can you survive in the post-apocalyptic wilderness? Can you find food and water in the wild? Learn the skills of the survivalists to reduce squad dependence on the central supply! -20% supply consumption</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">additional_body_armor</Data></Cell>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">Even More Armored!</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">Even more advanced bulletproof vest wearing training. It will slightly improve your squad's wearing skill: +10% hit points, -5% speed</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">militia_machinegun_slot</Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="String">Machinegunner training</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">Didn't you think that your militia don't have enough firepower? With this training your militia squad will get a machinegunner that can bring a big headache to your enemy. </Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">additional_run_faster</Data></Cell>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">Enhanced Marathon runner</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">You can run properly, but can you run really fast? This course will teach you advanced running: +10% Speed</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">emp_grenade_big</Data></Cell>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">Heavy EMP devices</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">This training will teach your squad to use more advanced and heavier EMPs. Those have bigger radius and long last effect. </Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">technicians_vol</Data></Cell>
+    <Cell ss:StyleID="s75"><Data ss:Type="String">Volunteer</Data></Cell>
+    <Cell ss:StyleID="s76"><Data ss:Type="String">This squad wants to become a volunteer for new &quot;Augmented soldier&quot; program. It will lose all other trainings and will become available for augmentation upgrades.&#10;&#10;Increases squad members' armor for 300%.&#10;Gives an ability to rush towards enemies and fight them in melee.</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">rpg_vol</Data></Cell>
+    <Cell ss:StyleID="s75"><Data ss:Type="String">Volunteer</Data></Cell>
+    <Cell ss:StyleID="s76"><Data ss:Type="String">This squad wants to become a volunteer for new &quot;Augmented soldier&quot; program. It will lose all other trainings and will become available for augmentation upgrades.&#10;&#10;Increases squad members' armor for 300%.&#10;Gives an ability to rush towards enemies and fight them in melee.</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">marksmen_vol</Data></Cell>
+    <Cell ss:StyleID="s75"><Data ss:Type="String">Volunteer</Data></Cell>
+    <Cell ss:StyleID="s76"><Data ss:Type="String">This squad wants to become a volunteer for new &quot;Augmented soldier&quot; program. It will lose all other trainings and will become available for augmentation upgrades.&#10;&#10;Increases squad members' armor for 300%.&#10;Gives an ability to rush towards enemies and fight them in melee.</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">guerillas_vol</Data></Cell>
+    <Cell ss:StyleID="s75"><Data ss:Type="String">Volunteer</Data></Cell>
+    <Cell ss:StyleID="s76"><Data ss:Type="String">This squad wants to become a volunteer for new &quot;Augmented soldier&quot; program. It will lose all other trainings and will become available for augmentation upgrades.&#10;&#10;Increases squad members' armor for 300%.&#10;Gives an ability to rush towards enemies and fight them in melee.</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">hws_vol</Data></Cell>
+    <Cell ss:StyleID="s75"><Data ss:Type="String">Volunteer</Data></Cell>
+    <Cell ss:StyleID="s76"><Data ss:Type="String">This squad wants to become a volunteer for new &quot;Augmented soldier&quot; program. It will lose all other trainings and will become available for augmentation upgrades.&#10;&#10;Increases squad members' armor for 300%.&#10;Gives an ability to rush towards enemies and fight them in melee.</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="13.5">
+    <Cell><Data ss:Type="String">rangers_vol</Data></Cell>
+    <Cell ss:StyleID="s75"><Data ss:Type="String">Volunteer</Data></Cell>
+    <Cell ss:StyleID="s76"><Data ss:Type="String">This squad wants to become a volunteer for new &quot;Augmented soldier&quot; program. It will lose all other trainings and will become available for augmentation upgrades.&#10;&#10;Increases squad members' armor for 300%.&#10;Gives an ability to rush towards enemies and fight them in melee.</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="13.5">
+    <Cell><Data ss:Type="String">missile_vol</Data></Cell>
+    <Cell ss:StyleID="s75"><Data ss:Type="String">Volunteer</Data></Cell>
+    <Cell ss:StyleID="s76"><Data ss:Type="String">This squad wants to become a volunteer for new &quot;Augmented soldier&quot; program. It will lose all other trainings and will become available for augmentation upgrades.&#10;&#10;Increases squad members' armor for 300%.&#10;Gives an ability to rush towards enemies and fight them in melee.</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="13.5">
+    <Cell><Data ss:Type="String">engineers_vol</Data></Cell>
+    <Cell ss:StyleID="s75"><Data ss:Type="String">Volunteer</Data></Cell>
+    <Cell ss:StyleID="s76"><Data ss:Type="String">This squad wants to become a volunteer for new &quot;Augmented soldier&quot; program. It will lose all other trainings and will become available for augmentation upgrades.&#10;&#10;Increases squad members' armor for 300%.&#10;Gives an ability to rush towards enemies and fight them in melee.</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">snipers_vol</Data></Cell>
+    <Cell ss:StyleID="s75"><Data ss:Type="String">Volunteer</Data></Cell>
+    <Cell ss:StyleID="s76"><Data ss:Type="String">This squad wants to become a volunteer for new &quot;Augmented soldier&quot; program. It will lose all other trainings and will become available for augmentation upgrades.&#10;&#10;Increases squad members' armor for 300%.&#10;Gives an ability to rush towards enemies and fight them in melee.</Data></Cell>
+   </Row>
+<Row ss:AutoFitHeight="0"><Cell><Data ss:Type="String">td09_troop_card_1_driver</Data></Cell><Cell><Data ss:Type="String">Unit Card 1 - Master Driver</Data></Cell><Cell><Data ss:Type="String">Master Driver (Unit Card 1)&#10;Effect: can drive tanks and helicopters; faster vehicle weapon bursts, faster repairs, faster vehicle-weapon deployment; can carry C4 explosives.</Data></Cell></Row>
+<Row ss:AutoFitHeight="0"><Cell><Data ss:Type="String">td09_troop_card_2_tactics</Data></Cell><Cell><Data ss:Type="String">Unit Card 2 - Tactical Skills</Data></Cell><Cell><Data ss:Type="String">Tactical Skills (Unit Card 2)&#10;Adds: smoke grenade, heavy smoke, fragmentation grenade, electromagnetic pulse grenade, mine, anti-tank mine, C4 explosives.&#10;Grants: Engineer, Hacker, timed explosives, faster minelaying / clearing; mine detection 10.</Data></Cell></Row>
+<Row ss:AutoFitHeight="0"><Cell><Data ss:Type="String">td09_troop_card_3_survival</Data></Cell><Cell><Data ss:Type="String">Unit Card 3 - Survival &amp; Fitness</Data></Cell><Cell><Data ss:Type="String">Survival &amp; Fitness (Unit Card 3)&#10;Health ×1.5; movement speed ×1.68; stationary detection radius ×0.8 (harder to spot).&#10;Auto-heal: regenerates 8 HP/s starting 3 seconds after leaving combat.</Data></Cell></Row>
+<Row ss:AutoFitHeight="0"><Cell><Data ss:Type="String">td09_troop_card_4_firepower</Data></Cell><Cell><Data ss:Type="String">Unit Card 4 - Firepower</Data></Cell><Cell><Data ss:Type="String">Firepower (Unit Card 4)&#10;Effect: shorter weapon burst interval, increased weapon damage, faster weapon deployment, more ammunition types; can carry C4 explosives.</Data></Cell></Row>
+<Row ss:AutoFitHeight="0"><Cell><Data ss:Type="String">td09_troop_card_5_logistics</Data></Cell><Cell><Data ss:Type="String">Unit Card 5 - Logistics</Data></Cell><Cell><Data ss:Type="String">Logistics (Unit Card 5)&#10;Effect: supply consumption ×0.8; all ammunition carry capacity ×1.5.</Data></Cell></Row>
+<Row ss:AutoFitHeight="0"><Cell><Data ss:Type="String">td09_troop_card_5_logistics_militia</Data></Cell><Cell><Data ss:Type="String">Unit Card 5 - Logistics (Militia)</Data></Cell><Cell><Data ss:Type="String">Logistics - Militia version&#10;Effect: militia squad size 8 → 12; supply consumption ×0.8; all ammunition carry capacity ×1.5.</Data></Cell></Row>
+<Row ss:AutoFitHeight="0"><Cell><Data ss:Type="String">td09_troop_card_5_logistics_rpg</Data></Cell><Cell><Data ss:Type="String">Unit Card 5 - Logistics (RPG Squad)</Data></Cell><Cell><Data ss:Type="String">Logistics - RPG squad version&#10;Effect: RPG squad size 4 → 6; supply consumption ×0.8; all ammunition carry capacity ×1.5.</Data></Cell></Row>
+<Row ss:AutoFitHeight="0"><Cell><Data ss:Type="String">td09_troop_card_5_logistics_marksmans</Data></Cell><Cell><Data ss:Type="String">Unit Card 5 - Logistics (Marksmen)</Data></Cell><Cell><Data ss:Type="String">Logistics - Marksmen squad version&#10;Effect: marksmen squad size 2 → 3; supply consumption ×0.8; all ammunition carry capacity ×1.5.</Data></Cell></Row>
+<Row ss:AutoFitHeight="0"><Cell><Data ss:Type="String">td09_troop_card_5_logistics_heavy</Data></Cell><Cell><Data ss:Type="String">Unit Card 5 - Logistics (Heavy Weapons Squad)</Data></Cell><Cell><Data ss:Type="String">Logistics - Heavy Weapons squad version&#10;Effect: heavy weapons squad size 3 → 5; supply consumption ×0.8; all ammunition carry capacity ×1.5.</Data></Cell></Row>
+<Row ss:AutoFitHeight="0"><Cell><Data ss:Type="String">td09_troop_card_5_logistics_preacher</Data></Cell><Cell><Data ss:Type="String">Unit Card 5 - Logistics (Preacher Heavy Weapons Squad)</Data></Cell><Cell><Data ss:Type="String">Logistics - Preacher heavy weapons squad version&#10;Effect: Preacher heavy weapons squad size 3 → 5; supply consumption ×0.8; all ammunition carry capacity ×1.5.</Data></Cell></Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s70"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s70"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s70"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s70"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s70"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s70"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s70"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s70"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s70"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s70"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s70"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s70"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s70"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s70"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s70"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s70"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s70"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s70"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s70"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s70"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s70"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s70"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s70"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s70"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s70"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s70"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s70"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s70"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s70"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s70"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s70"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s70"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s70"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s70"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s70"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s70"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s70"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s70"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s70"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s70"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s70"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s70"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s70"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="2" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s70"/>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Header x:Data="&amp;Я"/>
+    <Footer x:Data="Page &amp;С"/>
+    <PageMargins x:Bottom="0.984251969" x:Left="0.78740157499999996"
+     x:Right="0.78740157499999996" x:Top="0.984251969"/>
+   </PageSetup>
+   <Unsynced/>
+   <Print>
+    <ValidPrinterInfo/>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>600</VerticalResolution>
+    <Gridlines/>
+   </Print>
+   <Selected/>
+   <FreezePanes/>
+   <FrozenNoSplit/>
+   <SplitHorizontal>1</SplitHorizontal>
+   <TopRowBottomPane>7</TopRowBottomPane>
+   <SplitVertical>1</SplitVertical>
+   <LeftColumnRightPane>1</LeftColumnRightPane>
+   <ActivePane>0</ActivePane>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+    </Pane>
+    <Pane>
+     <Number>1</Number>
+    </Pane>
+    <Pane>
+     <Number>2</Number>
+     <ActiveRow>1</ActiveRow>
+    </Pane>
+    <Pane>
+     <Number>0</Number>
+     <ActiveRow>12</ActiveRow>
+     <ActiveCol>2</ActiveCol>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+</Workbook>
