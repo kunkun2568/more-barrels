@@ -70,8 +70,14 @@ tools/      拆分构建脚本 / split builder scripts (reference; paths are loc
 - 全部数据基于官方 1.09.1231 pak 重建（见各模组内 `baseline_manifest.json`）。/ All data rebuilt from official 1.09.1231 game files.
 - 图标：武器图标为原版图标抠图 + 多份全彩复制；载具升级卡 7 张为本机 AI（ComfyFlash/H3）参考原版图片编辑生成；步兵五卡中 3 张为本机 AI 文生图剪影、2 张为代码绘制。宣传图左侧天启坦克为本机 AI 生成的插画，右侧为作者实机截图裁切。
 - Icons: weapon icons are cut out from vanilla icons and duplicated; the 7 vehicle cards were edited by a local AI image model (ComfyFlash/H3) using vanilla icons as reference; 3 of the 5 infantry cards are local AI text-to-image silhouettes and 2 are code-drawn. The Apocalypse tank on the poster is a local AI illustration; the tile wall is cut from the author's own gameplay screenshots.
+- 模型工具：Terminator Dark Fate Defiance Blender Plugin by rinvespap（1.0.4 更新 by Ank）。
+  Model tool: Terminator Dark Fate Defiance Blender Plugin by rinvespap (1.0.4 updates by Ank).
 - 页面文案与构建脚本由 AI 编程助手协助。 / Page copy and build tooling were written with AI coding assistance (disclosed on Nexus Mods).
 
 ## 许可 / License
 
-MIT — see `LICENSE`.
+[MITNC-1.0](https://github.com/the-shop/mitnc) (MIT + NO CLAUDE) — see `LICENSE`.
+
+MIT-style permissive terms for everyone, except Anthropic, PBC and its affiliates (no training/evaluation permission; text-and-data-mining rights reserved). Source-available, not an OSI-approved licence. SPDX: `LicenseRef-MITNC-1.0`.
+
+获取 / Game page: https://www.nexusmods.com/terminatordarkfatedefiance/mods/113
