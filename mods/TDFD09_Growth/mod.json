@@ -1,5 +1,5 @@
 {
-  "name": "终结者强化09 - 经验成长",
-  "description": "试制09 的“经验成长”包：exp_levels 27 行改值（升级经验门槛下调等）。只动 exp_levels.xml，文件与其他两包不重叠；可单独启用。",
+  "name": "多管火力 - 经验成长",
+  "description": "多管火力强化包（More Barrels v1.0.0）的“经验成长”包：升级经验门槛下调（27 个成长档位改值）。只动 exp_levels.xml，可单独启用。",
   "icon": "basis/mod_icon.dds"
 }

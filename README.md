@@ -1,4 +1,4 @@
-# Terminator Enhancement 09 — 终结者强化09
+# More Barrels — 多管火力强化包
 
 > 《终结者：黑暗命运-反抗》/ *Terminator: Dark Fate – Defiance* (Steam app 1839950)
 > 官方 1.09.1231 数据重建 · 3 个可独立启用的模组 · 多管火力 / 载具升级卡 / 部队五卡 / 经验成长
@@ -7,18 +7,18 @@
 
 ## 这是什么 / What is this
 
-**中文**：给《终结者：黑暗命运-反抗》做的整合强化模组「试制09」。在官方 1.09.1231 原版数据基础上重建，拆成 3 个文件互不重叠的模组：
+**中文**：给《终结者：黑暗命运-反抗》做的整合强化模组「多管火力强化包」。在官方 1.09.1231 原版数据基础上重建，拆成 3 个文件互不重叠的模组：
 想全都要就三个全勾（完整版），想要哪块就只勾哪块。
 
-**English**: *Terminator Enhancement 09* is a rebuilt enhancement pack for *Terminator: Dark Fate – Defiance*, based on official 1.09.1231 data. It is split into three file-disjoint mods. Enable all three for the full pack, or just the ones you want.
+**English**: *More Barrels* is a rebuilt enhancement pack for *Terminator: Dark Fate – Defiance*, based on official 1.09.1231 data. It is split into three file-disjoint mods. Enable all three for the full pack, or just the ones you want.
 
 ## 三个模组 / The three mods
 
 | 文件夹 / folder | 名称 / name | 内容 / contents |
 |---|---|---|
-| `mods/TDFD09_Vehicle` | 终结者强化09 - 载具与武器 / Vehicles & Weapons | **多管火力**（10 把新武器）、载具五类升级卡、商店 ×4、武器槽放宽 |
-| `mods/TDFD09_Infantry` | 终结者强化09 - 部队训练 / Infantry Training | 单位五卡、抵抗军专属后勤卡、回血强化、通用重武器槽 |
-| `mods/TDFD09_Growth` | 终结者强化09 - 经验成长 / Growth | 27 个成长档位改值，经验门槛下调 |
+| `mods/TDFD09_Vehicle` | 多管火力强化包 - 载具与武器 / Vehicles & Weapons | **多管火力**（10 把新武器）、载具五类升级卡、商店 ×4、武器槽放宽 |
+| `mods/TDFD09_Infantry` | 多管火力强化包 - 部队训练 / Infantry Training | 单位五卡、抵抗军专属后勤卡、回血强化、通用重武器槽 |
+| `mods/TDFD09_Growth` | 多管火力强化包 - 经验成长 / Growth | 27 个成长档位改值，经验门槛下调 |
 
 ### 多管火力（重点）Multi-barrel firepower (the highlight)
 
@@ -41,7 +41,7 @@ All vanilla items are kept; every new item has a new icon and full Chinese/Engli
 
 ## 安装 / Install
 
-1. 下载 `release/Terminator-Enhancement-09-v1.0.0.zip` 并解压 / Download and extract the release zip.
+1. 下载 `release/More-Barrels-v1.0.0.zip` 并解压 / Download and extract the release zip.
 2. 把 `TDFD09_Growth`、`TDFD09_Infantry`、`TDFD09_Vehicle` 三个文件夹放进游戏的 `mods\` 目录（和 `mod_example_1` 并列）。
    Copy the three folders into the game's `mods\` folder.
 3. 进游戏「模组 / Mods」菜单勾选想启用的包（可全选或任选），重启生效。

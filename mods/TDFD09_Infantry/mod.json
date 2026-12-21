@@ -1,5 +1,5 @@
 {
-  "name": "终结者强化09 - 部队训练",
-  "description": "试制09 的“部队训练”包：单位五卡（全能驾驶/战术技能/体能生存/火力专精/后勤协同）+ 抵抗军 5 张专属后勤卡、体能强化、自动回血（invs）。只动 infantry_training / squad_upgrades / invs / locale infantry_training。",
+  "name": "多管火力 - 部队训练",
+  "description": "多管火力强化包（More Barrels v1.0.0）的“部队训练”包：单位五卡（全能驾驶/战术技能/体能生存/火力专精/后勤协同）+ 抵抗军 5 张专属后勤卡、回血强化、7 个通用重武器槽。",
   "icon": "basis/mod_icon.dds"
 }
